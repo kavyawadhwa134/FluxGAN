@@ -1,0 +1,25 @@
+{
+  "cases_sha256": "6e340ea0855589acaaad1af39dfe2c6d6e5cfa2238cb4425e90213a3a179de7e",
+  "protocol_sha256": "28012088b71f3f7f8933f7f7fd1c1af99c46f27d15f2e1d2c738ffb6adec9110",
+  "pin_builder_sha256": "24a68a7b46633c5a5fd9dd86086b5142e7c061797f3056fe830a55c95ae06a8a",
+  "cross_section_index": "mcnp_endfb70/cross_sections.xml",
+  "cross_section_index_sha256": "c31a541e20ff2a22123731e5d7bfaa20fce0082fbf2018bb7561411f54a06270",
+  "runner_sha256": "47d7cd409a2d92a1741045e88974d0d283f38da323bb5c404adb5a6232dfc829",
+  "openmc_build": "OpenMC version 0.15.1\nGit SHA1: de8132a5a431660f5ff515cc7894ea0f283d3bec\nCopyright (c) 2011-2024 MIT, UChicago Argonne LLC, and contributors\nMIT/X license at <https://docs.openmc.org/en/latest/license.html>\nBuild type:            RelWithDebInfo\nCompiler ID:           AppleClang 16.0.0.16000026\nMPI enabled:           yes\nParallel HDF5 enabled: no\nPNG support:           yes\nDAGMC support:         no\nlibMesh support:       no\nMCPL support:          no\nNCrystal support:      no\nCoverage testing:      no\nProfiling flags:       no\nUWUW support:          no\n",
+  "batches": 65,
+  "inactive": 25,
+  "particles": 800,
+  "tracked_batches": [
+    30,
+    34,
+    38,
+    42,
+    46,
+    50,
+    54,
+    58
+  ],
+  "seed_base": 81170000,
+  "seeds_per_enrichment": 2,
+  "tracks_per_active_batch": 150
+}

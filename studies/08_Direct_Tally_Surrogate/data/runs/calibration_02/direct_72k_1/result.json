@@ -1,0 +1,28 @@
+{
+  "id": "calibration_02",
+  "split": "calibration",
+  "budget": "direct_72k",
+  "repetition": 1,
+  "seed": 892613962,
+  "active_histories": 72000,
+  "inactive_histories": 30000,
+  "targets": {
+    "fuel_thermal_flux": 3.4600566734250506,
+    "fuel_above_thermal_flux": 20.241924866130503,
+    "fuel_fission_rate_density": 1.2003718078201564
+  },
+  "se": {
+    "fuel_thermal_flux": 0.01761203688317996,
+    "fuel_above_thermal_flux": 0.042812091306025105,
+    "fuel_fission_rate_density": 0.005740117286614001
+  },
+  "k_effective": [
+    1.419058840039671,
+    0.003574346842428943
+  ],
+  "openmc_cpu_s": 7.09,
+  "query_cpu_s": 7.105224542,
+  "process_wall_s": 7.79,
+  "query_wall_s": 7.820554208010435,
+  "statepoint_runtime_s": 7.653689667
+}

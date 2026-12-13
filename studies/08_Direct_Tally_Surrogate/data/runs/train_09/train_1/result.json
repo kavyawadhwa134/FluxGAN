@@ -1,0 +1,28 @@
+{
+  "id": "train_09",
+  "split": "train",
+  "budget": "train",
+  "repetition": 1,
+  "seed": 892611032,
+  "active_histories": 60000,
+  "inactive_histories": 25000,
+  "targets": {
+    "fuel_thermal_flux": 2.8709084550627555,
+    "fuel_above_thermal_flux": 21.541731049959292,
+    "fuel_fission_rate_density": 1.2329833110812998
+  },
+  "se": {
+    "fuel_thermal_flux": 0.016296326587833077,
+    "fuel_above_thermal_flux": 0.04212235496179474,
+    "fuel_fission_rate_density": 0.006351274489977237
+  },
+  "k_effective": [
+    1.4409038342518687,
+    0.003926163247941711
+  ],
+  "openmc_cpu_s": 5.4799999999999995,
+  "query_cpu_s": 5.501319125,
+  "process_wall_s": 6.64,
+  "query_wall_s": 6.675218084012158,
+  "statepoint_runtime_s": 6.488234332999999
+}

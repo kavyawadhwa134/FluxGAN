@@ -1,0 +1,27 @@
+{
+  "target": "Fuel-volume-averaged energy-integrated track-length flux per source particle",
+  "units": "particle / (cm^2 source particle)",
+  "study": "Fresh-fuel reflective light-water pin with a fixed geometry and material temperatures",
+  "design": {
+    "train": 37,
+    "validation": 9,
+    "test": 30,
+    "edge": 5,
+    "test_blocks": 5,
+    "edge_scored_separately": true
+  },
+  "openmc": {
+    "batches": 100,
+    "inactive_batches": 20,
+    "train_validation_particles_per_batch": 1500,
+    "test_edge_particles_per_batch": 2500,
+    "train_validation_replicates": 2,
+    "test_edge_replicates": 3
+  },
+  "models": ["linear interpolation", "PCHIP", "Gaussian process", "supervised MLP", "conditional GAN"],
+  "prediction": "Expected point response at a new enrichment, with latent draws averaged for the neural models",
+  "selection": "Training data only for interpolators and Gaussian process. Training and validation blocks only for neural checkpoint selection.",
+  "evaluation": "Mean absolute error, root mean squared error, mean and worst absolute percentage error, signed bias, reference standard errors, individual test-block results, and paired leave-one-block sensitivity. Absolute numerical model rankings are descriptive for this benchmark.",
+  "interpolator_boundary": "Continue the nearest endpoint segment linearly for the linear baseline. Use native PCHIP extrapolation for PCHIP.",
+  "uncertainty": "Average independent OpenMC estimates and propagate their reported standard errors. Compare error to the Monte Carlo reference standard error without treating noise-adjusted errors as ground truth."
+}

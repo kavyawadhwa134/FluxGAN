@@ -1,2 +1,46 @@
 # FluxGAN
-FluxGAN leverages Generative Adversarial Networks (GANs) to provide a fast, computationally efficient surrogate model for neutron flux predictions in nuclear reactor physics, specifically designed to enhance the use of Monte Carlo simulations like OpenMC. By conditioning the flux generation on fuel enrichment, FluxGAN significantly reduces the computational cost, enabling faster, real-time decision-making without compromising accuracy.
+
+FluxGAN studies adversarial learning for neutron flux and short trajectory prediction. It uses continuous-energy OpenMC references for a fixed fresh-fuel light-water pin cell and compares each GAN with a matched model trained without its discriminator.
+
+[Discussion preprint](papers/fluxgan-validation/FluxGAN_Discussion_Preprint.pdf) · [GAN methods and results](studies/07_FluxGAN_Rebuild/README.md) · [Reproduction guide](docs/reproduction.md)
+
+## Clone and run a prediction
+
+Use Python 3.11–3.13. The bundled examples run on a CPU with the saved checkpoints. Regenerating reference simulations requires a separate OpenMC installation and continuous-energy nuclear data.
+
+    git clone https://github.com/kavyawadhwa134/FluxGAN.git
+    cd FluxGAN
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+
+Run the scalar GAN and the selected LSTM–GAN from the repository root.
+
+    mkdir -p outputs
+    python studies/07_FluxGAN_Rebuild/predict_flux.py --enrichment 3.55 3.85 4.10 --output outputs/flux_predictions.csv
+    python studies/07_FluxGAN_Rebuild/adversarial_study/predict.py --prefix studies/07_FluxGAN_Rebuild/example_observed_prefix.csv --enrichment 3.55 --output outputs/trajectory_predictions.csv
+
+The flux output is energy-integrated and volume-averaged over the fuel, per source particle. The trajectory script samples the next three recorded positions and energies from five observed states. Use a new output filename for each run.
+
+## Results
+
+| Experiment | Held-out result | Comparison |
+| --- | --- | --- |
+| Conditional GAN for scalar fuel flux | **0.169% MAPE** and **0.295% maximum error** at 12 in-range enrichments | Matched neural model 0.169% MAPE, Gaussian process 0.155%, median reference SE 0.209% |
+| LSTM–GAN for short trajectories | **0.3053 cm position RMSE** across 14,328 interior histories from 12 OpenMC runs | Joint energy score 0.176977 versus 0.176974 for the matched plain LSTM. The plain LSTM also gave lower variogram scores. |
+| Direct tally surrogate with OpenMC fallback | At 3% tolerance, both methods passed 24/24 in-range cases. Mean CPU time dropped from 3.37 to 0.97 s/query. | Separate Gaussian-process study. Projected crossover at 405 queries after training and calibration costs. |
+
+The measured GAN errors describe agreement with the OpenMC references under these study conditions. Neither GAN showed a measurable advantage over its matched model. [Scalar metrics](studies/07_FluxGAN_Rebuild/results/flux/metrics.csv) · [Trajectory follow-up](studies/07_FluxGAN_Rebuild/adversarial_study/README.md) · [Direct tally benchmark](studies/08_Direct_Tally_Surrogate/README.md)
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| [studies/01_Pin_Cell_Validation](studies/01_Pin_Cell_Validation/) | Shared OpenMC pin model, blocked enrichment study, scalar training references and archived accuracy audit |
+| [studies/07_FluxGAN_Rebuild](studies/07_FluxGAN_Rebuild/) | GAN inference and training, example inputs, prepared data, validated checkpoints and adversarial ablation |
+| [studies/08_Direct_Tally_Surrogate](studies/08_Direct_Tally_Surrogate/) | Separate three-tally Gaussian-process surrogate and cost comparison |
+| [papers/fluxgan-validation](papers/fluxgan-validation/) | Six-page paper, editable LaTeX, vector figure and table generator |
+| [docs/reproduction.md](docs/reproduction.md) | Exact snapshot replay, fresh-run setup and provenance |
+| [scripts/new_experiment.py](scripts/new_experiment.py) | Copies study code and case designs into a clean workspace outside the clone |
+
+The study directory names match the original archived run manifests. The older notebooks and checkpoint sweep are available at the [previous main commit](https://github.com/kavyawadhwa134/FluxGAN/tree/b6587ff690a1ba4d2991721868c5e6f91453e960). Raw HDF5 tracks and statepoints can be regenerated and are kept out of the repository.

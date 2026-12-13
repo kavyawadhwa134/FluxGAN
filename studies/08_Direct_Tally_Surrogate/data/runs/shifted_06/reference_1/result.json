@@ -1,0 +1,28 @@
+{
+  "id": "shifted_06",
+  "split": "shifted",
+  "budget": "reference",
+  "repetition": 1,
+  "seed": 892618772,
+  "active_histories": 96000,
+  "inactive_histories": 25000,
+  "targets": {
+    "fuel_thermal_flux": 4.183531523037762,
+    "fuel_above_thermal_flux": 23.051365693413214,
+    "fuel_fission_rate_density": 1.1400714971035706
+  },
+  "se": {
+    "fuel_thermal_flux": 0.01857571642129352,
+    "fuel_above_thermal_flux": 0.039476416562469224,
+    "fuel_fission_rate_density": 0.004722577339967663
+  },
+  "k_effective": [
+    1.337144256379804,
+    0.0033997946388700136
+  ],
+  "openmc_cpu_s": 14.360000000000001,
+  "query_cpu_s": 14.390142416000002,
+  "process_wall_s": 16.03,
+  "query_wall_s": 16.084810499916784,
+  "statepoint_runtime_s": 15.816013
+}

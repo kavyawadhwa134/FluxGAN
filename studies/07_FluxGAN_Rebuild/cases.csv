@@ -1,0 +1,15 @@
+case_id,enrichment_wt_pct,split
+pin_185,1.85,edge
+pin_205,2.05,train
+pin_225,2.25,train
+pin_250,2.50,train
+pin_270,2.70,validation
+pin_290,2.90,validation
+pin_305,3.05,train
+pin_330,3.30,train
+pin_355,3.55,test
+pin_385,3.85,test
+pin_410,4.10,test
+pin_435,4.35,train
+pin_465,4.65,train
+pin_495,4.95,train

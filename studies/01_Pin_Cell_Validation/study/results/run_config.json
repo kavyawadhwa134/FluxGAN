@@ -1,0 +1,20 @@
+{
+  "cases_sha256": "017d72c38287d2087c06808637d3b148177e95c5776c07d4f1069082b156c40f",
+  "protocol_sha256": "0a45c277bc45ea70321182442a55bd34ce7ca62b912ad210dbff126a7de7df1f",
+  "runner_sha256": "7d4c3468552be757c44903668f9e49d97ebf1d3933e3aa7cda01f2c5e79c078c",
+  "pin_model_sha256": "24a68a7b46633c5a5fd9dd86086b5142e7c061797f3056fe830a55c95ae06a8a",
+  "library_xml": "mcnp_endfb70/cross_sections.xml",
+  "library_xml_sha256": "c31a541e20ff2a22123731e5d7bfaa20fce0082fbf2018bb7561411f54a06270",
+  "openmc_version": "OpenMC version 0.15.1\nGit SHA1: de8132a5a431660f5ff515cc7894ea0f283d3bec\nCopyright (c) 2011-2024 MIT, UChicago Argonne LLC, and contributors\nMIT/X license at <https://docs.openmc.org/en/latest/license.html>\nBuild type:            RelWithDebInfo\nCompiler ID:           AppleClang 16.0.0.16000026\nMPI enabled:           yes\nParallel HDF5 enabled: no\nPNG support:           yes\nDAGMC support:         no\nlibMesh support:       no\nMCPL support:          no\nNCrystal support:      no\nCoverage testing:      no\nProfiling flags:       no\nUWUW support:          no",
+  "openmc_executable": "openmc",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "processor": "Apple M2",
+  "parallel_simulations": 6,
+  "threads_per_simulation": 1,
+  "batches": 100,
+  "inactive_batches": 20,
+  "train_validation_particles_per_batch": 1500,
+  "test_edge_particles_per_batch": 2500,
+  "train_validation_replicates": 2,
+  "test_edge_replicates": 3
+}

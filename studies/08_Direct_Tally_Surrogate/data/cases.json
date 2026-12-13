@@ -1,0 +1,632 @@
+[
+  {
+    "id": "train_01",
+    "split": "train",
+    "enrichment_wt_pct": 2.562024994064414,
+    "moderator_density_g_cm3": 0.8445300109162882,
+    "fuel_temperature_k": 713.6272563511043
+  },
+  {
+    "id": "train_02",
+    "split": "train",
+    "enrichment_wt_pct": 4.86776830976886,
+    "moderator_density_g_cm3": 0.934101376591254,
+    "fuel_temperature_k": 827.8654076612856
+  },
+  {
+    "id": "train_03",
+    "split": "train",
+    "enrichment_wt_pct": 3.91232900075934,
+    "moderator_density_g_cm3": 0.884995319467449,
+    "fuel_temperature_k": 456.3923132883809
+  },
+  {
+    "id": "train_04",
+    "split": "train",
+    "enrichment_wt_pct": 3.225504715674157,
+    "moderator_density_g_cm3": 0.8835787152999671,
+    "fuel_temperature_k": 706.0185985986188
+  },
+  {
+    "id": "train_05",
+    "split": "train",
+    "enrichment_wt_pct": 3.2723669488621527,
+    "moderator_density_g_cm3": 0.837848906567802,
+    "fuel_temperature_k": 746.4122672394412
+  },
+  {
+    "id": "train_06",
+    "split": "train",
+    "enrichment_wt_pct": 2.8825478481919093,
+    "moderator_density_g_cm3": 0.9651943987706184,
+    "fuel_temperature_k": 736.9120459008532
+  },
+  {
+    "id": "train_07",
+    "split": "train",
+    "enrichment_wt_pct": 2.7628646439573297,
+    "moderator_density_g_cm3": 0.8341065755620589,
+    "fuel_temperature_k": 696.8537538994574
+  },
+  {
+    "id": "train_08",
+    "split": "train",
+    "enrichment_wt_pct": 2.9915495251583963,
+    "moderator_density_g_cm3": 0.8269245229668635,
+    "fuel_temperature_k": 595.2673793706981
+  },
+  {
+    "id": "train_09",
+    "split": "train",
+    "enrichment_wt_pct": 4.492090259812333,
+    "moderator_density_g_cm3": 0.8217318494253452,
+    "fuel_temperature_k": 862.5802090127256
+  },
+  {
+    "id": "train_10",
+    "split": "train",
+    "enrichment_wt_pct": 4.075519581840345,
+    "moderator_density_g_cm3": 0.986127462491454,
+    "fuel_temperature_k": 802.1739236326545
+  },
+  {
+    "id": "train_11",
+    "split": "train",
+    "enrichment_wt_pct": 3.7482201070170422,
+    "moderator_density_g_cm3": 0.917409083079773,
+    "fuel_temperature_k": 501.27458956013413
+  },
+  {
+    "id": "train_12",
+    "split": "train",
+    "enrichment_wt_pct": 3.975291184477788,
+    "moderator_density_g_cm3": 0.9288591037726457,
+    "fuel_temperature_k": 665.3950586487796
+  },
+  {
+    "id": "train_13",
+    "split": "train",
+    "enrichment_wt_pct": 3.833205854206596,
+    "moderator_density_g_cm3": 0.9779991098018895,
+    "fuel_temperature_k": 484.59497968332505
+  },
+  {
+    "id": "train_14",
+    "split": "train",
+    "enrichment_wt_pct": 2.6317663063141254,
+    "moderator_density_g_cm3": 0.8992117465544696,
+    "fuel_temperature_k": 773.2521283611343
+  },
+  {
+    "id": "train_15",
+    "split": "train",
+    "enrichment_wt_pct": 4.62526211085342,
+    "moderator_density_g_cm3": 0.9773260004037386,
+    "fuel_temperature_k": 881.8850016935903
+  },
+  {
+    "id": "train_16",
+    "split": "train",
+    "enrichment_wt_pct": 3.651115603376041,
+    "moderator_density_g_cm3": 0.8631108146891062,
+    "fuel_temperature_k": 499.59522351625446
+  },
+  {
+    "id": "train_17",
+    "split": "train",
+    "enrichment_wt_pct": 4.3932965156561625,
+    "moderator_density_g_cm3": 0.869277844054559,
+    "fuel_temperature_k": 851.136122906051
+  },
+  {
+    "id": "train_18",
+    "split": "train",
+    "enrichment_wt_pct": 4.263048659348382,
+    "moderator_density_g_cm3": 0.9527314920137854,
+    "fuel_temperature_k": 757.7029075082362
+  },
+  {
+    "id": "train_19",
+    "split": "train",
+    "enrichment_wt_pct": 3.4030007296151603,
+    "moderator_density_g_cm3": 0.9702724784471841,
+    "fuel_temperature_k": 682.5150124041771
+  },
+  {
+    "id": "train_20",
+    "split": "train",
+    "enrichment_wt_pct": 4.567378323075229,
+    "moderator_density_g_cm3": 0.8688455171679574,
+    "fuel_temperature_k": 658.8052158557637
+  },
+  {
+    "id": "train_21",
+    "split": "train",
+    "enrichment_wt_pct": 3.135811250074225,
+    "moderator_density_g_cm3": 0.9595105431948313,
+    "fuel_temperature_k": 557.4805714515282
+  },
+  {
+    "id": "train_22",
+    "split": "train",
+    "enrichment_wt_pct": 3.5798098234148754,
+    "moderator_density_g_cm3": 0.8981651511624756,
+    "fuel_temperature_k": 849.2992728014331
+  },
+  {
+    "id": "train_23",
+    "split": "train",
+    "enrichment_wt_pct": 3.4987991083901524,
+    "moderator_density_g_cm3": 0.8530249958749943,
+    "fuel_temperature_k": 516.4337828651816
+  },
+  {
+    "id": "train_24",
+    "split": "train",
+    "enrichment_wt_pct": 2.65401960047784,
+    "moderator_density_g_cm3": 0.9963425314493817,
+    "fuel_temperature_k": 578.9810971931599
+  },
+  {
+    "id": "train_25",
+    "split": "train",
+    "enrichment_wt_pct": 3.381523237107287,
+    "moderator_density_g_cm3": 0.9900980792229566,
+    "fuel_temperature_k": 823.5133192246742
+  },
+  {
+    "id": "train_26",
+    "split": "train",
+    "enrichment_wt_pct": 4.110731811794849,
+    "moderator_density_g_cm3": 0.9190646465853203,
+    "fuel_temperature_k": 530.8641380766132
+  },
+  {
+    "id": "train_27",
+    "split": "train",
+    "enrichment_wt_pct": 4.174294409884993,
+    "moderator_density_g_cm3": 0.9235213186788709,
+    "fuel_temperature_k": 605.3742688999947
+  },
+  {
+    "id": "train_28",
+    "split": "train",
+    "enrichment_wt_pct": 3.0898154455335476,
+    "moderator_density_g_cm3": 0.9534407285530766,
+    "fuel_temperature_k": 567.3788623835344
+  },
+  {
+    "id": "train_29",
+    "split": "train",
+    "enrichment_wt_pct": 4.77622886211347,
+    "moderator_density_g_cm3": 0.9046495211609383,
+    "fuel_temperature_k": 793.1790542197115
+  },
+  {
+    "id": "train_30",
+    "split": "train",
+    "enrichment_wt_pct": 4.94134766447942,
+    "moderator_density_g_cm3": 0.9417362172718018,
+    "fuel_temperature_k": 890.6864509342724
+  },
+  {
+    "id": "train_31",
+    "split": "train",
+    "enrichment_wt_pct": 2.8069728958009765,
+    "moderator_density_g_cm3": 0.8746758210360447,
+    "fuel_temperature_k": 786.9413430886361
+  },
+  {
+    "id": "train_32",
+    "split": "train",
+    "enrichment_wt_pct": 4.327873945302007,
+    "moderator_density_g_cm3": 0.8552927403815702,
+    "fuel_temperature_k": 634.1905629293932
+  },
+  {
+    "id": "train_33",
+    "split": "train",
+    "enrichment_wt_pct": 3.7891431240276603,
+    "moderator_density_g_cm3": 0.944191957674012,
+    "fuel_temperature_k": 618.952575330537
+  },
+  {
+    "id": "train_34",
+    "split": "train",
+    "enrichment_wt_pct": 4.70576975824789,
+    "moderator_density_g_cm3": 0.910947430372148,
+    "fuel_temperature_k": 541.7922899259705
+  },
+  {
+    "id": "train_35",
+    "split": "train",
+    "enrichment_wt_pct": 4.794174847375214,
+    "moderator_density_g_cm3": 0.8489534265129325,
+    "fuel_temperature_k": 463.9712917028697
+  },
+  {
+    "id": "train_36",
+    "split": "train",
+    "enrichment_wt_pct": 2.939085930826796,
+    "moderator_density_g_cm3": 0.8918288853076605,
+    "fuel_temperature_k": 645.0851771510636
+  },
+  {
+    "id": "calibration_01",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.0005282268765465,
+    "moderator_density_g_cm3": 0.8223097134855055,
+    "fuel_temperature_k": 558.2886192136075
+  },
+  {
+    "id": "calibration_02",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.5361353575770504,
+    "moderator_density_g_cm3": 0.892210295826974,
+    "fuel_temperature_k": 457.62027345031566
+  },
+  {
+    "id": "calibration_03",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.745232847263173,
+    "moderator_density_g_cm3": 0.8460616483053448,
+    "fuel_temperature_k": 881.4080940167989
+  },
+  {
+    "id": "calibration_04",
+    "split": "calibration",
+    "enrichment_wt_pct": 4.2676428977433964,
+    "moderator_density_g_cm3": 0.8273979416441171,
+    "fuel_temperature_k": 702.4661654985401
+  },
+  {
+    "id": "calibration_05",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.035706939895662,
+    "moderator_density_g_cm3": 0.8378954364686235,
+    "fuel_temperature_k": 733.1732940303414
+  },
+  {
+    "id": "calibration_06",
+    "split": "calibration",
+    "enrichment_wt_pct": 4.91497991226373,
+    "moderator_density_g_cm3": 0.9910505234088421,
+    "fuel_temperature_k": 465.7722463632627
+  },
+  {
+    "id": "calibration_07",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.7717445426008913,
+    "moderator_density_g_cm3": 0.8527319859654262,
+    "fuel_temperature_k": 688.116782175262
+  },
+  {
+    "id": "calibration_08",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.041943822781005,
+    "moderator_density_g_cm3": 0.8887440885574933,
+    "fuel_temperature_k": 605.0758331758582
+  },
+  {
+    "id": "calibration_09",
+    "split": "calibration",
+    "enrichment_wt_pct": 2.6817522935044353,
+    "moderator_density_g_cm3": 0.8759085882664424,
+    "fuel_temperature_k": 800.9833763926202
+  },
+  {
+    "id": "calibration_10",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.527673107009552,
+    "moderator_density_g_cm3": 0.894763866326965,
+    "fuel_temperature_k": 670.8249780262545
+  },
+  {
+    "id": "calibration_11",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.647827385173836,
+    "moderator_density_g_cm3": 0.8440708897942888,
+    "fuel_temperature_k": 723.6386544102979
+  },
+  {
+    "id": "calibration_12",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.2214680961896685,
+    "moderator_density_g_cm3": 0.8821000309645849,
+    "fuel_temperature_k": 564.8702995783021
+  },
+  {
+    "id": "calibration_13",
+    "split": "calibration",
+    "enrichment_wt_pct": 2.6190040770218412,
+    "moderator_density_g_cm3": 0.9721190686407508,
+    "fuel_temperature_k": 723.967732171655
+  },
+  {
+    "id": "calibration_14",
+    "split": "calibration",
+    "enrichment_wt_pct": 4.104844566536768,
+    "moderator_density_g_cm3": 0.9816185617662603,
+    "fuel_temperature_k": 799.593389620663
+  },
+  {
+    "id": "calibration_15",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.351645767457719,
+    "moderator_density_g_cm3": 0.9641695889058282,
+    "fuel_temperature_k": 647.2039795840589
+  },
+  {
+    "id": "calibration_16",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.0174941894248835,
+    "moderator_density_g_cm3": 0.8459387590573011,
+    "fuel_temperature_k": 634.903161029957
+  },
+  {
+    "id": "calibration_17",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.547436957926064,
+    "moderator_density_g_cm3": 0.9198691440557951,
+    "fuel_temperature_k": 738.2351997924122
+  },
+  {
+    "id": "calibration_18",
+    "split": "calibration",
+    "enrichment_wt_pct": 4.886598277700838,
+    "moderator_density_g_cm3": 0.9034875868990228,
+    "fuel_temperature_k": 794.5662380088114
+  },
+  {
+    "id": "calibration_19",
+    "split": "calibration",
+    "enrichment_wt_pct": 2.6570486319257163,
+    "moderator_density_g_cm3": 0.8638146366055989,
+    "fuel_temperature_k": 763.9877341034589
+  },
+  {
+    "id": "calibration_20",
+    "split": "calibration",
+    "enrichment_wt_pct": 3.891895296434069,
+    "moderator_density_g_cm3": 0.8829564818294757,
+    "fuel_temperature_k": 756.1351976729916
+  },
+  {
+    "id": "interior_01",
+    "split": "interior",
+    "enrichment_wt_pct": 3.1443856866542053,
+    "moderator_density_g_cm3": 0.8739814552152025,
+    "fuel_temperature_k": 882.7954439618144
+  },
+  {
+    "id": "interior_02",
+    "split": "interior",
+    "enrichment_wt_pct": 3.7377156832325786,
+    "moderator_density_g_cm3": 0.958091313620092,
+    "fuel_temperature_k": 739.1951271920276
+  },
+  {
+    "id": "interior_03",
+    "split": "interior",
+    "enrichment_wt_pct": 4.490670117303317,
+    "moderator_density_g_cm3": 0.9206087031522273,
+    "fuel_temperature_k": 619.2418128174431
+  },
+  {
+    "id": "interior_04",
+    "split": "interior",
+    "enrichment_wt_pct": 3.974004563566342,
+    "moderator_density_g_cm3": 0.9464355198344022,
+    "fuel_temperature_k": 580.8164816789003
+  },
+  {
+    "id": "interior_05",
+    "split": "interior",
+    "enrichment_wt_pct": 3.768216455926427,
+    "moderator_density_g_cm3": 0.9843399965159192,
+    "fuel_temperature_k": 608.4667202878478
+  },
+  {
+    "id": "interior_06",
+    "split": "interior",
+    "enrichment_wt_pct": 4.309367041007082,
+    "moderator_density_g_cm3": 0.8905851451710126,
+    "fuel_temperature_k": 633.435371468713
+  },
+  {
+    "id": "interior_07",
+    "split": "interior",
+    "enrichment_wt_pct": 4.582265453561986,
+    "moderator_density_g_cm3": 0.8751917097881408,
+    "fuel_temperature_k": 792.4154386226182
+  },
+  {
+    "id": "interior_08",
+    "split": "interior",
+    "enrichment_wt_pct": 3.809384893859926,
+    "moderator_density_g_cm3": 0.9683393714679723,
+    "fuel_temperature_k": 708.400979018591
+  },
+  {
+    "id": "interior_09",
+    "split": "interior",
+    "enrichment_wt_pct": 2.630697648998202,
+    "moderator_density_g_cm3": 0.9848262117318592,
+    "fuel_temperature_k": 827.2655824080161
+  },
+  {
+    "id": "interior_10",
+    "split": "interior",
+    "enrichment_wt_pct": 4.462255354439747,
+    "moderator_density_g_cm3": 0.8499459361147409,
+    "fuel_temperature_k": 695.074165620163
+  },
+  {
+    "id": "interior_11",
+    "split": "interior",
+    "enrichment_wt_pct": 3.1609762415151006,
+    "moderator_density_g_cm3": 0.8837633250687896,
+    "fuel_temperature_k": 864.3209771358111
+  },
+  {
+    "id": "interior_12",
+    "split": "interior",
+    "enrichment_wt_pct": 3.22678069176611,
+    "moderator_density_g_cm3": 0.9239790328858553,
+    "fuel_temperature_k": 669.5169137649173
+  },
+  {
+    "id": "interior_13",
+    "split": "interior",
+    "enrichment_wt_pct": 4.042208448295436,
+    "moderator_density_g_cm3": 0.8345764053979373,
+    "fuel_temperature_k": 461.79320684907907
+  },
+  {
+    "id": "interior_14",
+    "split": "interior",
+    "enrichment_wt_pct": 3.4413108138373225,
+    "moderator_density_g_cm3": 0.8595457613502712,
+    "fuel_temperature_k": 749.6201830808741
+  },
+  {
+    "id": "interior_15",
+    "split": "interior",
+    "enrichment_wt_pct": 4.899597233163675,
+    "moderator_density_g_cm3": 0.9245408034760686,
+    "fuel_temperature_k": 850.7898846102178
+  },
+  {
+    "id": "interior_16",
+    "split": "interior",
+    "enrichment_wt_pct": 3.4657394868539795,
+    "moderator_density_g_cm3": 0.9469659250724063,
+    "fuel_temperature_k": 875.5666700008564
+  },
+  {
+    "id": "interior_17",
+    "split": "interior",
+    "enrichment_wt_pct": 4.517724462013351,
+    "moderator_density_g_cm3": 0.8953292865649859,
+    "fuel_temperature_k": 859.7653760242888
+  },
+  {
+    "id": "interior_18",
+    "split": "interior",
+    "enrichment_wt_pct": 4.515204370979353,
+    "moderator_density_g_cm3": 0.8655045106671473,
+    "fuel_temperature_k": 702.7283518307344
+  },
+  {
+    "id": "interior_19",
+    "split": "interior",
+    "enrichment_wt_pct": 3.2182822874952306,
+    "moderator_density_g_cm3": 0.909924494612741,
+    "fuel_temperature_k": 464.2387755447039
+  },
+  {
+    "id": "interior_20",
+    "split": "interior",
+    "enrichment_wt_pct": 3.621431696620168,
+    "moderator_density_g_cm3": 0.9937903523878096,
+    "fuel_temperature_k": 586.5176656340844
+  },
+  {
+    "id": "interior_21",
+    "split": "interior",
+    "enrichment_wt_pct": 4.250894616061174,
+    "moderator_density_g_cm3": 0.8303289371816487,
+    "fuel_temperature_k": 770.669246131079
+  },
+  {
+    "id": "interior_22",
+    "split": "interior",
+    "enrichment_wt_pct": 4.762509046383152,
+    "moderator_density_g_cm3": 0.8406200214471665,
+    "fuel_temperature_k": 895.9234880344284
+  },
+  {
+    "id": "interior_23",
+    "split": "interior",
+    "enrichment_wt_pct": 4.277579932226027,
+    "moderator_density_g_cm3": 0.8458727812885986,
+    "fuel_temperature_k": 648.1629996439771
+  },
+  {
+    "id": "interior_24",
+    "split": "interior",
+    "enrichment_wt_pct": 4.0153066524620655,
+    "moderator_density_g_cm3": 0.8826016945587492,
+    "fuel_temperature_k": 830.9771119478629
+  },
+  {
+    "id": "shifted_01",
+    "split": "shifted",
+    "enrichment_wt_pct": 3.402931983817996,
+    "moderator_density_g_cm3": 0.6918885326454343,
+    "fuel_temperature_k": 673.3476252636558
+  },
+  {
+    "id": "shifted_02",
+    "split": "shifted",
+    "enrichment_wt_pct": 2.612592180156294,
+    "moderator_density_g_cm3": 0.7890925458980635,
+    "fuel_temperature_k": 549.0439495930614
+  },
+  {
+    "id": "shifted_03",
+    "split": "shifted",
+    "enrichment_wt_pct": 2.788035536544725,
+    "moderator_density_g_cm3": 0.7757272574178192,
+    "fuel_temperature_k": 844.7450657521058
+  },
+  {
+    "id": "shifted_04",
+    "split": "shifted",
+    "enrichment_wt_pct": 4.44038175559872,
+    "moderator_density_g_cm3": 0.7327028217377128,
+    "fuel_temperature_k": 663.3114247941256
+  },
+  {
+    "id": "shifted_05",
+    "split": "shifted",
+    "enrichment_wt_pct": 3.037856989686803,
+    "moderator_density_g_cm3": 0.7115415980690896,
+    "fuel_temperature_k": 490.2771601567777
+  },
+  {
+    "id": "shifted_06",
+    "split": "shifted",
+    "enrichment_wt_pct": 2.763454637452571,
+    "moderator_density_g_cm3": 0.7625637915096768,
+    "fuel_temperature_k": 829.9088858663732
+  },
+  {
+    "id": "shifted_07",
+    "split": "shifted",
+    "enrichment_wt_pct": 4.683631987519607,
+    "moderator_density_g_cm3": 0.7526502821645872,
+    "fuel_temperature_k": 706.2210435882519
+  },
+  {
+    "id": "shifted_08",
+    "split": "shifted",
+    "enrichment_wt_pct": 2.631110171407318,
+    "moderator_density_g_cm3": 0.7878741282324513,
+    "fuel_temperature_k": 855.777678016057
+  },
+  {
+    "id": "shifted_09",
+    "split": "shifted",
+    "enrichment_wt_pct": 4.410318944276792,
+    "moderator_density_g_cm3": 0.6931231952170546,
+    "fuel_temperature_k": 740.932975762401
+  },
+  {
+    "id": "shifted_10",
+    "split": "shifted",
+    "enrichment_wt_pct": 4.983718908525901,
+    "moderator_density_g_cm3": 0.7217726368248657,
+    "fuel_temperature_k": 659.5636073181713
+  }
+]

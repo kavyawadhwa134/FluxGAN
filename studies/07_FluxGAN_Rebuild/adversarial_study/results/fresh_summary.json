@@ -1,0 +1,50 @@
+{
+  "selected_gan": "legacy_capped",
+  "model_lock_sha256": "52de8b1084472441fbae7df72f60fd8da869a2c7f3e77f0783292d8995201a33",
+  "fresh_windows_sha256": "76323b7e9e36ff728f054ff301259cc267e5b8e284bee2d87058973824060efb",
+  "interior_histories": 14328,
+  "edge_histories": 4773,
+  "transport_runs": 16,
+  "comparisons": {
+    "raw": {
+      "energy_score": {
+        "mean_gan_minus_control": 3.434208338148892e-06,
+        "interior_enrichments": 6,
+        "gan_better_enrichments": 3,
+        "descriptive_enrichment_bootstrap_95pct_range": [
+          -7.874969742260873e-05,
+          8.740221528569236e-05
+        ]
+      },
+      "variogram_score": {
+        "mean_gan_minus_control": 9.487852366873994e-05,
+        "interior_enrichments": 6,
+        "gan_better_enrichments": 0,
+        "descriptive_enrichment_bootstrap_95pct_range": [
+          6.204927194630727e-05,
+          0.0001297157141380012
+        ]
+      }
+    },
+    "calibrated": {
+      "energy_score": {
+        "mean_gan_minus_control": 0.0002080264821415767,
+        "interior_enrichments": 6,
+        "gan_better_enrichments": 0,
+        "descriptive_enrichment_bootstrap_95pct_range": [
+          0.00015201618953142315,
+          0.0002677141164895147
+        ]
+      },
+      "variogram_score": {
+        "mean_gan_minus_control": 3.734328129212372e-05,
+        "interior_enrichments": 6,
+        "gan_better_enrichments": 1,
+        "descriptive_enrichment_bootstrap_95pct_range": [
+          8.118239748000633e-06,
+          6.727853178745136e-05
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "design_seed": 104831,
+  "transport_seed_base": 892610131,
+  "training_cases": 36,
+  "calibration_cases": 20,
+  "interior_test_cases": 24,
+  "shifted_test_cases": 10,
+  "inputs": ["enrichment_wt_pct", "moderator_density_g_cm3", "fuel_temperature_k"],
+  "interior_bounds": [[2.5, 5.0], [0.82, 0.997], [450.0, 900.0]],
+  "shifted_bounds": [[2.5, 5.0], [0.69, 0.79], [450.0, 900.0]],
+  "targets": ["fuel_thermal_flux", "fuel_above_thermal_flux", "fuel_fission_rate_density"],
+  "thermal_cutoff_ev": 0.625,
+  "inactive_batches": 25,
+  "budgets": {
+    "train": {"active_batches": 60, "particles": 1000, "repeats": 1},
+    "direct_12k": {"active_batches": 24, "particles": 500, "repeats": 1},
+    "direct_36k": {"active_batches": 45, "particles": 800, "repeats": 1},
+    "direct_72k": {"active_batches": 60, "particles": 1200, "repeats": 1},
+    "reference": {"active_batches": 96, "particles": 1000, "repeats": 2}
+  },
+  "tolerances_pct": [1, 2, 3],
+  "required_case_pass_fraction": 0.90,
+  "reference_familywise_alpha": 0.05,
+  "gate_alpha": 0.10
+}

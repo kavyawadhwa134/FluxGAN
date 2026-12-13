@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Saved CSV bytes are part of the benchmark provenance.
+*.csv -text whitespace=cr-at-eol

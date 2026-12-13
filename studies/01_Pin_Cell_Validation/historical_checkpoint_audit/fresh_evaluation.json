@@ -1,0 +1,21 @@
+{
+  "new_cases": 6,
+  "original_checkpoint_65000": {
+    "matched": 6,
+    "mae": 0.065484441829826,
+    "mape_pct": 0.6579462877960693,
+    "worst_pct": 1.6269894378996208
+  },
+  "linear_interpolation": {
+    "matched": 6,
+    "mae": 0.014295102183060848,
+    "mape_pct": 0.14729040144904537,
+    "worst_pct": 0.39334609001097803
+  },
+  "single_replay_mape_p05_to_p95_pct": [
+    0.6277594382873564,
+    0.6965690452893386
+  ],
+  "median_openmc_reference_rel_se_pct": 0.12290820149933337,
+  "median_closest_training_enrichment_gap_pt": 0.024400265387142905
+}

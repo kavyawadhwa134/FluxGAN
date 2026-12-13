@@ -1,0 +1,7 @@
+model,initialization_seed,epoch_selected_using_validation,adversarial_weight
+mlp,4,520,0.0
+mlp,27,560,0.0
+mlp,91,600,0.0
+cgan,4,520,0.1
+cgan,27,560,0.1
+cgan,91,600,0.1

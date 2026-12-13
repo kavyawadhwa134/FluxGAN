@@ -1,0 +1,24 @@
+{
+  "evaluation_code_sha256": "760e999559d47c2252277274e3c3e05e4540b289e035a14b44361d703c390747",
+  "neural_implementation_sha256": "7f450ec887bbb88dfad444ddc3702b92d1dfa70e4f1e369152d81fe08180a8c5",
+  "neural_seeds": [
+    4,
+    27,
+    91
+  ],
+  "draws_per_case_per_seed": 128,
+  "versions": {
+    "numpy": "2.2.0",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.7.1",
+    "torch": "2.12.1"
+  },
+  "gpr_kernel": "5.5**2 * RBF(length_scale=4.21)",
+  "gpr_warnings": [],
+  "split_counts": {
+    "train": 37,
+    "test": 30,
+    "validation": 9,
+    "edge": 5
+  }
+}

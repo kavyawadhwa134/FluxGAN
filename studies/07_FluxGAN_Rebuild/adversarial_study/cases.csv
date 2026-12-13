@@ -1,0 +1,9 @@
+case_id,enrichment_wt_pct,split
+pin_192,1.92,edge
+pin_212,2.12,test
+pin_238,2.38,test
+pin_344,3.44,test
+pin_372,3.72,test
+pin_402,4.02,test
+pin_478,4.78,test
+pin_499,4.99,edge

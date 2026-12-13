@@ -1,0 +1,38 @@
+{
+  "window_sha256": "eaa7ce681242c2ece2abe5315510c3409d01993f2f4859c87a612f54801395a6",
+  "training_histories": 14400,
+  "validation_histories": 5726,
+  "holdout_histories": 11468,
+  "initializations": [
+    271,
+    947
+  ],
+  "epochs": 14,
+  "draws_per_neural_seed": 16,
+  "adversarial_weights": {
+    "lstm_control": 0.0,
+    "lstm_gan": 0.08
+  },
+  "normalizer": {
+    "energy_center": 3.2542977333068848,
+    "energy_scale": 2.7615678310394287,
+    "enrichment_center": 3.3875,
+    "enrichment_scale": 1.0579313541057378
+  },
+  "torch_version": "2.12.1",
+  "features": [
+    "x_cm",
+    "y_cm",
+    "z_cm",
+    "log10_energy_eV",
+    "ux",
+    "uy",
+    "uz"
+  ],
+  "holdout_draw_channels": [
+    "x_cm",
+    "y_cm",
+    "z_cm",
+    "log10_energy_eV"
+  ]
+}

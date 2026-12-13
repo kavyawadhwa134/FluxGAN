@@ -1,0 +1,33 @@
+{
+  "protocol_sha256": "47968505612723664406b0d4c913a1d498f32cc0d2c7a96ea7e2b407aeee8496",
+  "runner_sha256": "f6d5ba04531fb0eb99c3961d7f6d92d35077e6b9f1c0d0d1bf9f033472963e5a",
+  "pin_builder_sha256": "24a68a7b46633c5a5fd9dd86086b5142e7c061797f3056fe830a55c95ae06a8a",
+  "case_manifest_sha256": "f5ea9b8aa435decf1587376bcfcdff26e598d8628f09df3b2dc23dda95465fbf",
+  "openmc_version": "OpenMC version 0.15.1\nGit SHA1: de8132a5a431660f5ff515cc7894ea0f283d3bec\nCopyright (c) 2011-2024 MIT, UChicago Argonne LLC, and contributors\nMIT/X license at <https://docs.openmc.org/en/latest/license.html>\nBuild type:            RelWithDebInfo\nCompiler ID:           AppleClang 16.0.0.16000026\nMPI enabled:           yes\nParallel HDF5 enabled: no\nPNG support:           yes\nDAGMC support:         no\nlibMesh support:       no\nMCPL support:          no\nNCrystal support:      no\nCoverage testing:      no\nProfiling flags:       no\nUWUW support:          no",
+  "openmc_binary_sha256": "23a877f1967e6fc5afed926361162ae257ad26a6eb721984dee6ced138f1c094",
+  "openmc_python_version": "0.15.1.dev0",
+  "kernel": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "machine": "Apple M2",
+  "threads_per_run": 1,
+  "max_parallel_jobs": 7,
+  "smoke": false,
+  "nuclear_data": {
+    "index": "mcnp_endfb70/cross_sections.xml",
+    "index_sha256": "c31a541e20ff2a22123731e5d7bfaa20fce0082fbf2018bb7561411f54a06270",
+    "tables_sha256": {
+      "H1.h5": "23d201f12cff78192faf1b2a9d5806a692958671334fe9a6f68712be44dddcda",
+      "O16.h5": "71ec13d41f9766d602e1d1e51f4922109e7708155831231313041db1773dadf2",
+      "O17.h5": "04e9c5053e6ba4add0cd574a72af38c80254117b18e284c9d0cbf1baf13bfecb",
+      "Zr90.h5": "1bd5401b4a72543cf0c533eba3f50b6440a3127098830cef8a73d95faf97608f",
+      "Zr91.h5": "31adbb899cc5a86f81400c44c1b8b76a28b1bcc7bc5837638fb10bd532cd56e0",
+      "Zr92.h5": "83dfdbc130e3fd269af4a8353a9a7eb3c8526c77a4878b65d5aa1d660202e818",
+      "Zr94.h5": "73fc1c8fe494fecb402fdc23909a24d8bce5e6a8f30197b924e67fbc417857d5",
+      "Zr96.h5": "de8e619af6e0b429e3d517b5143352398077c7d4c446eeb56781acbe7d11da38",
+      "U234.h5": "732fd1c3c082e78a4dd6e6eb0f874667f15a757472d20be920242ce6d9708b1c",
+      "U235.h5": "39359eabf2d36500f605cfc06116d3aa586022c9cf5b0f96d39c69d0b695c6cd",
+      "U236.h5": "500016e508b7fe1d58a1004b28971ab38316f2930ca18f1cb64d1730c0feaf8e",
+      "U238.h5": "617c10e4add6f014d241f587587881624dee9a10235498571fbd966fb97f7e6c",
+      "c_H_in_H2O.h5": "ee8826a5c7e4815830010001786a0e1d1823da3dcb15b02395d2f60be9ff8f68"
+    }
+  }
+}

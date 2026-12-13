@@ -1,0 +1,21 @@
+{
+  "comparison_cases": 100,
+  "training_rows": 799,
+  "reported_pct": 99.68076901,
+  "recomputed_reported_pct": 99.68076901121718,
+  "first_case_abs_error": 0.022618923,
+  "quoted_reference_mean": 7.085440886,
+  "actual_reference_mean": 7.489735616831631,
+  "archived_gan": {
+    "mae": 0.018445259542452623,
+    "rmse": 0.02791304338643299,
+    "mape_pct": 0.23352181954795845,
+    "worst_pct": 1.1729488774387684
+  },
+  "linear_interpolation": {
+    "mae": 0.012019404346688977,
+    "rmse": 0.015462149008227623,
+    "mape_pct": 0.1613872678117822,
+    "worst_pct": 0.552743591816446
+  }
+}

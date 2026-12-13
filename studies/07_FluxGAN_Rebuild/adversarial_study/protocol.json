@@ -1,0 +1,26 @@
+{
+  "design": "Matched warm-start fine-tuning. Each seed and training batch sequence are shared by all arms. Both pretrained generators and the training and validation histories come from the rebuilt project, with no access to the new reference runs until checkpoint lock.",
+  "fresh": {"seed_base": 81170000, "seeds_per_enrichment": 2, "tracks_per_active_batch": 150},
+  "fit": {
+    "epochs": 7,
+    "critic_warmup_epochs": 1,
+    "generator_lr": 0.0006,
+    "critic_lr": 0.0008,
+    "max_histories_per_training_run": 900,
+    "batch_size": 160,
+    "max_adversarial_gradient_fraction": 0.10,
+    "initializations": [271, 947],
+    "validation_draws_per_seed": 16
+  },
+  "arms": {
+    "control": {"critic": "none", "coefficient": 0.0, "cap": false},
+    "legacy_fixed": {"critic": "legacy", "coefficient": 0.08, "cap": false},
+    "legacy_capped": {"critic": "legacy", "coefficient": 0.08, "cap": true},
+    "direction_capped": {"critic": "direction", "coefficient": 0.08, "cap": true}
+  },
+  "checkpoint_selection": "Choose the epoch (including 0) with lowest mean validation energy score of the two-seed ensemble for control. For GAN arms require at least one adversarial epoch. Choose one GAN arm by the same validation metric before evaluating the fresh set. Compare it with the matched fine-tuned control; display other variants as secondary comparisons.",
+  "primary_metric": "Mean joint energy score on the six interior enrichments. Research comparisons are grouped by enrichment with both independent seeds retained. Evaluate the two edge enrichments separately.",
+  "secondary_metrics": "Position RMSE, log-energy MAE, marginal coverage and width, and multivariate variogram score. Distribution and point scores use the same number of generated draws for every model.",
+  "calibration": "Report raw forecasts and, separately, a common protocol that multiplies sample deviations from their conditional mean by one validation-fitted factor per output channel. Calibration uses validation only and applies equally to the matched control and selected GAN.",
+  "holdout_draws_per_seed": 16
+}

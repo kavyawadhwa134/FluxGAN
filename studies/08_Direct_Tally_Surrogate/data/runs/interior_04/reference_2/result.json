@@ -1,0 +1,28 @@
+{
+  "id": "interior_04",
+  "split": "interior",
+  "budget": "reference",
+  "repetition": 2,
+  "seed": 892616173,
+  "active_histories": 96000,
+  "inactive_histories": 25000,
+  "targets": {
+    "fuel_thermal_flux": 3.20159605914839,
+    "fuel_above_thermal_flux": 19.30448260270232,
+    "fuel_fission_rate_density": 1.2381147919598563
+  },
+  "se": {
+    "fuel_thermal_flux": 0.014785507083252637,
+    "fuel_above_thermal_flux": 0.03719430488260117,
+    "fuel_fission_rate_density": 0.005219444422166181
+  },
+  "k_effective": [
+    1.4425675560777942,
+    0.0032018621576903467
+  ],
+  "openmc_cpu_s": 13.27,
+  "query_cpu_s": 13.305830083,
+  "process_wall_s": 15.63,
+  "query_wall_s": 15.694845291087404,
+  "statepoint_runtime_s": 15.403570334000001
+}

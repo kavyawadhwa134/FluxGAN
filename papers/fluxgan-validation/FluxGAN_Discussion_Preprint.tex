@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,headheight=16pt]{geometry}
+\usepackage{amsmath,booktabs,graphicx,float,microtype}
+\usepackage{xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{18324A}
+\definecolor{quiet}{HTML}{586575}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdftitle={FluxGAN: Adversarial Learning for Neutron Flux and Trajectory Prediction},pdfauthor={Kavya Wadhwa}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{quiet} FluxGAN: Neutron Flux and Trajectory Prediction}
+\fancyhead[R]{\small\color{quiet} Discussion preprint}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{2em}
+\input{evidence_tables.tex}
+
+\title{\bfseries\color{ink} FluxGAN: Adversarial Learning for Neutron Flux and Trajectory Prediction\\[4pt]
+  \large Validation against fresh OpenMC simulations}
+\author{Kavya Wadhwa}
+\date{13 December 2026 \quad $\vert$ \quad Discussion preprint}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We test whether adversarial training improves two neutronics surrogates for a fixed fresh-fuel light-water pin cell. A conditional generative adversarial network (GAN) predicts an energy-integrated fuel flux tally from enrichment. A stochastic long short-term memory (LSTM) GAN generates the next three recorded neutron states given five preceding states. On 12 fresh interior enrichment cases, the scalar GAN gives 0.169\% mean absolute percentage error and 0.295\% maximum error relative to independent continuous-energy OpenMC estimates. A matched non-adversarial neural network gives 0.169\% mean error and Gaussian-process regression gives 0.155\%. The median relative standard error of the references is 0.209\%. In a separate trajectory benchmark, a validation-selected, gradient-capped LSTM--GAN and an equally fine-tuned plain LSTM give joint energy scores of 0.176977 and 0.176974 on 14{,}328 held-out histories from 12 OpenMC runs at six interior enrichments. The GAN has a higher variogram score at all six enrichments. Validation-only spread adjustment brings marginal 90\% interval coverage close to nominal for both models and worsens both joint scores. The benchmarks establish that the two GANs can reproduce their defined targets over the tested range. Evidence of added predictive value from adversarial training remains insufficient.
+\end{abstract}
+
+\noindent\textbf{Keywords}\quad neutron transport, conditional GAN, OpenMC, stochastic forecasting, pin-cell flux, Monte Carlo uncertainty
+
+\section{Introduction}
+
+Machine learning can assist a neutronics calculation by predicting a specific transport output or by helping the solver reach a result faster. This study concerns the first role. We evaluate two tasks within FluxGAN with different notions of a successful forecast. The scalar task predicts the mean of one transport tally at a specified enrichment. The trajectory task predicts a distribution over the next recorded states of a single primary neutron. A low scalar error gives evidence about a smooth response of the pin cell. A low trajectory score gives evidence about a conditional distribution under the sampling protocol.
+
+Conditional GANs train a generator and discriminator jointly using information shared by both networks \cite{goodfellow,mirza}. Related neutron work has used generative models to sample source distributions from Monte Carlo particle lists \cite{robledo}. Here the conditioning variables are a reactor input for the scalar task and an observed history prefix for the trajectory task. The central comparison is with the same generator trained without the discriminator. For the scalar response, interpolation and Gaussian-process regression provide additional baselines. For trajectories, a last-state neural model distinguishes the benefit of using a recurrent prefix from the benefit of adversarial training.
+
+We revisit the earlier FluxGAN accuracy claim briefly and then report separate, freshly seeded OpenMC comparisons. The emphasis is on what a matched model gains from the adversarial objective, how far the test data resolve that gain, and what to measure before using either model in another calculation.
+
+\section{Transport model and data partitions}
+
+The transport model is a reflective, square-pitch, light-water pin cell with fresh uranium dioxide fuel, a gap, and zirconium cladding. The pitch is 1.26~cm, the fuel radius is 0.39~cm, and the modeled axial segment is 1~cm with reflective ends. The moderator density is $0.997~\mathrm{g\,cm^{-3}}$ and the modeled material temperatures are 300~K. Enrichment is the only varied input. OpenMC 0.15.1 runs continuous-energy eigenvalue transport. The local cross-section library and executable revision are recorded in the archived configuration files \cite{openmc}. Both campaigns use 800 particles per batch and 65 batches per run, with the first 25 inactive.
+
+\paragraph{Scalar response.}
+The target is the fuel-cell track-length neutron flux integrated over energy and divided by the fuel volume. It is normalized per source particle and expressed in $\mathrm{cm^{-2}}$ per source particle. The scalar training and validation data are from an earlier recovery study and contain 37 and 9 distinct enrichments, respectively. Fresh references come from 28 runs at 14 new enrichments, with two independent seeds at each case. Twelve enrichments are inside the training range and two, 1.85 and 4.95~wt\%, are outside it. The fresh enrichments do not coincide with the scalar fitting or checkpoint-selection cases.
+
+\paragraph{Trajectory response.}
+The same 28 runs supply tracks for the original trajectory experiment. Sixteen runs at eight enrichments form the training partition and four runs at two enrichments form the validation partition. Six runs at three enrichments provide the original interior holdout and two runs at the 1.85~wt\% lower edge provide a stress test. The follow-up uses 16 newly generated runs at eight other enrichments with new seeds. Its interior holdout contains 14{,}328 eligible histories at 2.12, 2.38, 3.44, 3.72, 4.02, and 4.78~wt\%. Another 4{,}773 histories at 1.92 and 4.99~wt\% form a separate edge set.
+
+Eight active batches per run supply random samples of primary histories. We use OpenMC's particle offsets to extract the primary neutron, excluding its terminal record \cite{tracks}. One window per eligible primary history consists of five observed states followed by three target states. Observations supply three coordinates, $\log_{10}(E/\mathrm{eV})$, and three direction cosines. Targets supply the coordinates and log energy of the three subsequent records. Record indices count stored events, which may include boundary records. The forecast is conditional on there being three additional nonterminal records. Whole enrichments and their runs stay together in each trajectory partition.
+
+\section{Models and evaluation}
+
+\subsection{Scalar conditional GAN}
+
+The scalar generator is a network with two 32-unit hidden layers. One standardized enrichment and four Gaussian latent coordinates enter the network. The discriminator receives enrichment and a reference or generated tally. The GAN's generator loss is the supervised squared error plus $0.10$ times a binary adversarial loss. The matched neural control trains the same generator with the squared-error term alone. A validation-only absolute-error criterion selects each checkpoint. The reported prediction averages 128 draws per model over three training seeds. The additional baselines are piecewise linear interpolation, with linear extrapolation at the edges, and Gaussian-process regression with a squared-exponential kernel and observation variances derived from the training tallies.
+
+For case $i$, the reference is the average $\bar\phi_i$ of two OpenMC estimates, with standard error $s_i=\sqrt{s_{i1}^{2}+s_{i2}^{2}}/2$. The two terms $s_{i1}$ and $s_{i2}$ are the errors of the independent runs. For predictions $\hat\phi_i$, we report
+\begin{equation}
+  \mathrm{MAPE}=\frac{100}{n}\sum_{i=1}^n
+      \frac{|\hat\phi_i-\bar\phi_i|}{\bar\phi_i}.
+  \label{eq:mape}
+\end{equation}
+We report the largest case error separately and compare the scale of these discrepancies with $100s_i/\bar\phi_i$. That comparison is a check on reference precision. It does not estimate the error against an exact transport solution.
+
+\subsection{Recurrent GAN and matched control}
+
+Both sequence models use a stochastic LSTM encoder and decoder \cite{lstm}. The decoder sees the encoded prefix, the last observed state, enrichment, a shared six-dimensional latent draw, and the forecast step. Coordinates are bounded to the modeled box and log energy is represented relative to the last observation. The generator produces all three states without access to the true continuation. Both models optimize an energy-score objective. The adversarial arm adds a discriminator that sees a prefix followed by either the true continuation or a generated continuation.
+
+The follow-up starts all arms from the same two pretrained plain-LSTM generators. It uses the same sampled histories, minibatches, latent draws, and seven fine-tuning epochs. The control uses the proper-score objective alone. The three GAN arms use a fixed adversarial weight, the same critic with a gradient cap, or a direction-aware critic with the cap. The cap limits the norm of the weighted adversarial gradient to 10\% of the proper-score gradient norm, with a maximum adversarial loss coefficient of 0.08. The original critic sees position and log energy but omits prefix directions. The upgraded critic includes them. Checkpoints and the primary GAN arm are chosen with validation joint energy score and locked before scoring the follow-up holdout. The selected GAN uses the capped original critic.
+
+\subsection{Trajectory metrics}
+
+Models supply 32 draws per target. Let $\boldsymbol{u}_j$ be one predicted trajectory in normalized coordinates and $\boldsymbol{y}$ the observed continuation. Each vector has $d=12$ entries. The finite-ensemble energy score used for evaluation is
+\begin{equation}
+  S_{\mathrm{E}}=\frac{1}{\sqrt d}
+  \left(\frac{1}{M}\sum_j \|\boldsymbol{u}_j-\boldsymbol{y}\|_2
+   -\frac{1}{2M^2}\sum_{j,k}\|\boldsymbol{u}_j-\boldsymbol{u}_k\|_2\right).
+  \label{eq:energy}
+\end{equation}
+Lower values are better. The first term measures agreement with the observation and the second rewards ensemble spread \cite{gneiting}. The variogram score checks dependence by comparing observed and ensemble-mean pairwise differences of the normalized output channels, with exponent $1/2$ and equal weight over unordered pairs \cite{scheuerer}. Point-position root-mean-square error (RMSE) is the square root of the average squared Euclidean distance between the ensemble mean and observed position across histories and forecast steps.
+
+Marginal coverage uses the 5th and 95th percentiles of the draws for each output channel and step. A separate validation-only calibration rescales sample deviations about their conditional mean using one factor per channel. The raw and rescaled forecasts are evaluated separately. The primary paired comparison averages the GAN-minus-LSTM difference within each enrichment, with its two seeds retained together. The bootstrap resamples the six enrichment means with replacement. Its percentile range describes this small holdout and does not establish model equivalence.
+
+\section{Results}
+
+\subsection{Scalar flux prediction}
+
+Table~\ref{tab:flux} reports absolute percentage errors against the fresh OpenMC references. The scalar GAN and the matched non-adversarial network deliver the same MAPE to three decimal places on the interior cases. The Gaussian process gives the smallest mean error in both partitions. The 0.014 percentage-point difference between the GAN and the Gaussian process on the interior set is small relative to the median reference standard error of 0.209\%. Per-case errors and reference precision are shown in Figure~\ref{fig:evidence}a. The two out-of-range cases have larger errors for every model and illustrate the cost of leaving the training range. An edge sample of two supports only a limited stress check.
+
+\begin{table}[H]
+\centering
+\caption{Scalar errors on 12 interior and two edge enrichments. Values are percentages.}
+\label{tab:flux}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Model & Interior MAPE & Interior maximum & Edge MAPE \\
+\midrule
+\FluxRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\subsection{Short neutron trajectory forecasts}
+
+In the original interior holdout of 8{,}602 histories, the recurrent GAN gives a joint energy score of 0.1798, compared with 0.1849 for a stochastic last-state MLP and 0.3585 for persistence. The plain LSTM gives 0.1784 and outperforms the GAN in each of the six interior runs. The recurrent models' advantage over the last-state MLP applies to the joint score. Persistence gives the lowest log-energy point error on that benchmark, showing how the conclusion changes with the target metric.
+
+Table~\ref{tab:tracks} applies the original models and the new matched models to the same fresh follow-up data. Fine-tuning improves both arms. The raw capped GAN and the matched LSTM achieve overall energy scores of 0.176977 and 0.176974. Across the six enrichment groups, the GAN wins three and has a mean difference of $+3.4\times10^{-6}$, with a descriptive 95\% enrichment-bootstrap range of $[-7.9,\,8.7]\times10^{-5}$. Its variogram score is higher at each enrichment. On the 4{,}773 edge histories, raw energy scores are 0.177801 for the GAN and 0.177775 for the matched LSTM. The wider raw-to-calibrated change in each model is more noticeable than the raw GAN-to-control difference.
+
+\begin{table}[H]
+\centering
+\caption{Trajectory results on 14{,}328 interior histories at six held-out enrichments. Lower energy score, variogram score and position RMSE are better. Coverage refers to marginal intervals with nominal 90\% coverage.}
+\label{tab:tracks}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Model & Energy score & Variogram score & Position RMSE (cm) & Coverage (\%) \\
+\midrule
+\TrajectoryRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{gan_benchmark_figure.pdf}
+\caption{Fresh OpenMC comparisons. (a) Absolute relative discrepancy of the scalar GAN and Gaussian process from the reference mean. The dashed curve is the relative standard error (SE) of the reference, shown for scale. (b) Paired raw energy-score differences for the six follow-up enrichments. A negative bar favors the GAN.}
+\label{fig:evidence}
+\end{figure}
+
+The training diagnostics show that the adversarial and proper-score gradients opposed one another in 44.4\% of minibatches in the fixed-weight arm. Flipping the prefix direction cosines left the original critic's logits unchanged, while the direction-aware critic responded. These observations identify a gradient conflict and a missing conditioning channel. The direction-aware variant did not improve the validation score, so the experiments do not identify the missing channel as the cause of the original gap.
+
+Raw marginal coverage in the follow-up is 78.26\% for the capped GAN and 79.18\% for the matched LSTM. The validation-derived spread adjustment increases coverage to 89.73\% and 89.66\%, respectively, while worsening joint energy scores for both models. Thus better marginal coverage and a better joint forecast are distinct outcomes.
+
+\section{Discussion}
+
+\paragraph{What the scalar errors establish.}
+A one-input surrogate can predict the modeled average fuel flux closely within a fixed pin-cell family. The comparisons with a Gaussian process and an otherwise matched network leave the added value of the discriminator unresolved. The reference standard errors describe the precision of the Monte Carlo tallies, and the model discrepancies are of roughly that magnitude. A stronger discrimination experiment would use additional independent high-statistics references and compare paired model errors.
+
+\paragraph{Interpreting the earlier accuracy headline.}
+As historical context, the archived 99.68\% figure used the first comparison case's absolute error and a denominator different from the 100-case reference mean. Recalculation from all archived pairs gives a GAN MAPE of 0.234\%, compared with 0.161\% for interpolation in the same archive. The archived figure and the fresh metrics use different samples and aggregations. The fresh evaluation uses the casewise relative errors in Eq.~\eqref{eq:mape} and identifies the independent reference runs.
+
+\paragraph{What the trajectory forecasts establish.}
+The prefix-conditioned networks learn more than a trivial position forecast. The original saved LSTM--GAN forecasts were reproduced from the checkpoints, and shuffling targets within the same OpenMC run increased the score from 0.180 to 0.818. This check shows that pairing a forecast with its own history matters. It says little about physical consistency along the generated path. The output parameterization enforces box bounds and positive energy, while material transitions, event types, collision kinematics, continuity along paths, and downstream transport tallies require separate tests.
+
+\paragraph{Scope and next experiment.}
+Both benchmarks use a fixed fresh-fuel geometry. The trajectory data select primary histories with enough remaining stored records and use a three-record horizon. Thousands of windows share each set of transport conditions. The independent enrichments and runs therefore determine the strength of the evidence for generalization. Practical use inside a transport solver would require another experiment. One candidate is learning an initial source for OpenMC and comparing it with conventional source reuse at identical final tally precision. The relevant outcome would be total solver wall time. The present benchmarks measure prediction quality for scalar flux and short track continuations.
+
+\section{Conclusion}
+
+The scalar GAN predicts fresh pin-cell flux estimates to 0.169\% MAPE across twelve interior enrichments, on the scale of reference uncertainty and with essentially the same mean error as its matched neural control. The capped LSTM--GAN reaches the joint trajectory score of the matched plain LSTM on a newly seeded holdout, while the plain LSTM gives better variogram scores. These findings support retaining simple baselines and testing the adversarial objective as a controlled addition. They also motivate evaluating models against quantities that matter to an actual transport calculation.
+
+\section*{Code and data availability}
+
+The recovered project archive contains the OpenMC model XML, run manifests, logs, track files and statepoints, training and evaluation code, and saved checkpoints. The scalar predictions are in the flux results folder. The trajectory follow-up stores the holdout manifest, model lock, fresh metrics, and paired bootstrap summary in the adversarial study directory. The accompanying build script regenerates Tables~\ref{tab:flux} and \ref{tab:tracks} and Figure~\ref{fig:evidence} from these saved evaluations.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{goodfellow}
+Goodfellow, I. et al. (2014). Generative Adversarial Nets. \emph{Advances in Neural Information Processing Systems} 27.
+\href{https://arxiv.org/abs/1406.2661}{arXiv:1406.2661}.
+\bibitem{mirza}
+Mirza, M. and Osindero, S. (2014). Conditional Generative Adversarial Nets.
+\href{https://arxiv.org/abs/1411.1784}{arXiv:1411.1784}.
+\bibitem{robledo}
+Robledo, J. I. et al. (2026). Machine Learning for neutron source distributions.
+\href{https://arxiv.org/abs/2605.12165}{arXiv:2605.12165}.
+\bibitem{openmc}
+Romano, P. K., Horelik, N. E., Herman, B. R., Nelson, A. G., Forget, B. and Smith, K. (2015).
+OpenMC: A state-of-the-art Monte Carlo code for research and development.
+\emph{Annals of Nuclear Energy} 82, 90--97. \href{https://doi.org/10.1016/j.anucene.2014.07.048}{doi:10.1016/j.anucene.2014.07.048}.
+\bibitem{tracks}
+OpenMC Development Team. \emph{Track File Format}.
+\href{https://docs.openmc.org/en/stable/io_formats/track.html}{OpenMC Documentation}.
+\bibitem{lstm}
+Hochreiter, S. and Schmidhuber, J. (1997). Long Short-Term Memory.
+\emph{Neural Computation} 9(8), 1735--1780. \href{https://doi.org/10.1162/neco.1997.9.8.1735}{doi:10.1162/neco.1997.9.8.1735}.
+\bibitem{gneiting}
+Gneiting, T. and Raftery, A. E. (2007). Strictly Proper Scoring Rules, Prediction, and Estimation.
+\emph{Journal of the American Statistical Association} 102(477), 359--378.
+\href{https://doi.org/10.1198/016214506000001437}{doi:10.1198/016214506000001437}.
+\bibitem{scheuerer}
+Scheuerer, M. and Hamill, T. M. (2015). Variogram-Based Proper Scoring Rules for Probabilistic Forecasts of Multivariate Quantities.
+\emph{Monthly Weather Review} 143(4), 1321--1334. \href{https://doi.org/10.1175/MWR-D-14-00269.1}{doi:10.1175/MWR-D-14-00269.1}.
+\end{thebibliography}
+\end{document}

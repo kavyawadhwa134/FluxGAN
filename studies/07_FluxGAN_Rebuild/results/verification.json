@@ -1,0 +1,50 @@
+{
+  "transport": {
+    "openmc_runs": 28,
+    "recorded_histories": 40320,
+    "windows_rechecked": 40111,
+    "window_file_sha256": "eaa7ce681242c2ece2abe5315510c3409d01993f2f4859c87a612f54801395a6"
+  },
+  "reloaded_forecasts": {
+    "lstm_control": {
+      "heldout_predictions_replayed": 11468,
+      "draws_per_history": 32,
+      "max_absolute_difference_from_saved": 0.0,
+      "interior_energy_score_with_correct_history": 0.17837466299533844,
+      "interior_energy_score_within_run_shuffled_targets": 0.8189474940299988
+    },
+    "lstm_gan": {
+      "heldout_predictions_replayed": 11468,
+      "draws_per_history": 32,
+      "max_absolute_difference_from_saved": 0.0,
+      "interior_energy_score_with_correct_history": 0.17975404858589172,
+      "interior_energy_score_within_run_shuffled_targets": 0.8179696202278137
+    },
+    "last_state_mlp": {
+      "heldout_predictions_replayed": 11468,
+      "draws_per_history": 32,
+      "max_absolute_difference_from_saved": 0.0,
+      "interior_energy_score_with_correct_history": 0.18494349718093872,
+      "interior_energy_score_within_run_shuffled_targets": 0.8113652467727661
+    }
+  },
+  "scalar_checkpoints": {
+    "mlp": {
+      "cases": 14,
+      "max_absolute_difference_from_saved": 0.0
+    },
+    "cgan": {
+      "cases": 14,
+      "max_absolute_difference_from_saved": 0.0
+    }
+  },
+  "gan_vs_lstm_interpretation": {
+    "interior_transport_runs": 6,
+    "gan_better_runs": 0,
+    "run_mean_gan_minus_control_energy_score": 0.0013794675469398499,
+    "descriptive_run_bootstrap_95pct_range": [
+      0.0011887326836585999,
+      0.001574861506621043
+    ]
+  }
+}

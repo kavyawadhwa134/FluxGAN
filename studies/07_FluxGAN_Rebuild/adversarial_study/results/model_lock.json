@@ -1,0 +1,145 @@
+{
+  "selected_gan": "legacy_capped",
+  "baseline": "control",
+  "training_windows_sha256": "eaa7ce681242c2ece2abe5315510c3409d01993f2f4859c87a612f54801395a6",
+  "frozen_sources_sha256": {
+    "adversarial_study/protocol.json": "28012088b71f3f7f8933f7f7fd1c1af99c46f27d15f2e1d2c738ffb6adec9110",
+    "adversarial_study/cases.csv": "6e340ea0855589acaaad1af39dfe2c6d6e5cfa2238cb4425e90213a3a179de7e",
+    "adversarial_study/fit.py": "c07a46950df455b766fccdf7b38be44c38f1aae37d5c0e33c4410d7e88ae96da",
+    "adversarial_study/score_fresh.py": "264ce2fac75240e1c4c178aa9e634fa5553de15c12b97305a1496bdcda2e40cb",
+    "trajectory_models.py": "948c15716a57a3fcaa447c4f4e24d51c6291779c269cad3d3777dd280c7b1297",
+    "train_trajectory.py": "e2340121ab5d98ff8f5b7638338912915e9e93599c50853a81bddb2e8dfa11d7"
+  },
+  "initializations": [
+    271,
+    947
+  ],
+  "train_windows": 14400,
+  "validation_windows": 5726,
+  "normalizer": {
+    "energy_center": 3.2542977333068848,
+    "energy_scale": 2.7615678310394287,
+    "enrichment_center": 3.3875,
+    "enrichment_scale": 1.0579313541057378
+  },
+  "arms": {
+    "control": {
+      "epoch": 7,
+      "validation": {
+        "joint_energy_score": 0.1783408522605896,
+        "marginal_90pct_coverage": 0.7891634648969612,
+        "marginal_interval_width_normalized": 0.6407928556129794
+      },
+      "calibration_scales": [
+        1.695252914403811,
+        1.7204844909298946,
+        1.703325023852308,
+        0.4661836740446039
+      ],
+      "calibrated_validation": {
+        "joint_energy_score": 0.18722181022167206,
+        "marginal_90pct_coverage": 0.8959861450692747,
+        "marginal_interval_width_normalized": 0.8334436829036586
+      },
+      "checkpoints": {
+        "control_271_epoch07.pt": "7a9892205b3a2a4e43ef027ad846db0220769faa5a834415673c17975980ef67",
+        "control_947_epoch07.pt": "025b64fc216695983b1fd787e7846c9fa5b62d0b1c03a18f81ab5e902a7ee6b4"
+      }
+    },
+    "legacy_fixed": {
+      "epoch": 7,
+      "validation": {
+        "joint_energy_score": 0.1783619076013565,
+        "marginal_90pct_coverage": 0.7793107463034114,
+        "marginal_interval_width_normalized": 0.6213237294562299
+      },
+      "calibration_scales": [
+        1.7822790742543897,
+        1.7868051617212206,
+        1.884210390656566,
+        0.4663742181801643
+      ],
+      "calibrated_validation": {
+        "joint_energy_score": 0.18745523691177368,
+        "marginal_90pct_coverage": 0.8958115030853417,
+        "marginal_interval_width_normalized": 0.8402584606998628
+      },
+      "checkpoints": {
+        "legacy_fixed_271_epoch07.pt": "901bab9458b51030841eeb7edd4a2ba313dbecb0e032560a83a977de61acfe31",
+        "legacy_fixed_947_epoch07.pt": "95fe64cbac0bb9526fe831f29b6c204396f32edc56c1ab9189d20aa3e5e2a7f7"
+      }
+    },
+    "legacy_capped": {
+      "epoch": 7,
+      "validation": {
+        "joint_energy_score": 0.17832255363464355,
+        "marginal_90pct_coverage": 0.7804313657003144,
+        "marginal_interval_width_normalized": 0.6233182067230593
+      },
+      "calibration_scales": [
+        1.770138172778309,
+        1.780199955266759,
+        1.8632203660395454,
+        0.4659411391160396
+      ],
+      "calibrated_validation": {
+        "joint_energy_score": 0.1873682290315628,
+        "marginal_90pct_coverage": 0.8958697170799861,
+        "marginal_interval_width_normalized": 0.8389396398135073
+      },
+      "checkpoints": {
+        "legacy_capped_271_epoch07.pt": "ea4ae605c31a30c4a5ad9350fe8fee8f3368fb37e5d772e8f454167dcfe917f3",
+        "legacy_capped_947_epoch07.pt": "904c5640e29c086952d1f9b6817e269538cb44bc1e21360fdb59484d998f0721"
+      }
+    },
+    "direction_capped": {
+      "epoch": 7,
+      "validation": {
+        "joint_energy_score": 0.17839162051677704,
+        "marginal_90pct_coverage": 0.7790924438234952,
+        "marginal_interval_width_normalized": 0.624487174746752
+      },
+      "calibration_scales": [
+        1.7480278274642103,
+        1.7587457799420454,
+        1.9131640051648475,
+        0.46363638523342593
+      ],
+      "calibrated_validation": {
+        "joint_energy_score": 0.1874178797006607,
+        "marginal_90pct_coverage": 0.8958697170799861,
+        "marginal_interval_width_normalized": 0.8401309065107935
+      },
+      "checkpoints": {
+        "direction_capped_271_epoch07.pt": "b8bb280464aba829459aa8a36b48c7d0418ac9caf03155e04989a39c712f9bf4",
+        "direction_capped_947_epoch07.pt": "72a1dc46ab48d9e638ebab876db8f1bf4567ea03faba06d4f92239b99aed1668"
+      }
+    }
+  },
+  "archived": {
+    "lstm_control": {
+      "validation": {
+        "joint_energy_score": 0.1797930747270584,
+        "marginal_90pct_coverage": 0.7900221213179648,
+        "marginal_interval_width_normalized": 0.6464955429640326
+      },
+      "checkpoint_sha256": {
+        "lstm_control_271.pt": "76888458c790e4bd817a76c979f46b49d06c5a946db7e8e6a4f420989824cfef",
+        "lstm_control_947.pt": "8293f36483e03ff54d7a8c2fcdead34d72f22cecfa0ba3b18ee45934c5320581"
+      }
+    },
+    "lstm_gan": {
+      "validation": {
+        "joint_energy_score": 0.18110397458076477,
+        "marginal_90pct_coverage": 0.7743188962626616,
+        "marginal_interval_width_normalized": 0.6319234745561234
+      },
+      "checkpoint_sha256": {
+        "lstm_gan_271.pt": "224c277953e1786c8ddfa2cef6995fbe447b79456d2192cba93495dc7c16dc27",
+        "lstm_gan_947.pt": "4e8ba912aafca89b50715b9e10949806178c996ffe68e709e44b638619f154ea"
+      }
+    }
+  },
+  "torch_version": "2.12.1",
+  "numpy_version": "2.2.0"
+}

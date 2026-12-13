@@ -1,0 +1,17 @@
+% Generated from the recovered project's saved benchmark data.
+\newcommand{\FluxRows}{%
+Linear interpolation & 0.173 & 0.316 & 0.732 \\
+Gaussian process & 0.155 & 0.258 & 0.304 \\
+Matched non-adversarial network & 0.169 & 0.330 & 0.568 \\
+Conditional GAN & 0.169 & 0.295 & 0.539 \\
+}
+\newcommand{\TrajectoryRows}{%
+Original LSTM & 0.178491 & 0.047307 & 0.3071 & 79.19 \\
+Original LSTM--GAN & 0.179845 & 0.048329 & 0.3091 & 77.73 \\
+Matched LSTM & 0.176974 & 0.046882 & 0.3051 & 79.18 \\
+Selected LSTM--GAN & 0.176977 & 0.046977 & 0.3053 & 78.26 \\
+\midrule
+% The following rows use validation-fitted spread adjustments.
+Matched LSTM, calibrated & 0.186320 & 0.049008 & 0.3037 & 89.66 \\
+Selected LSTM--GAN, calibrated & 0.186528 & 0.049046 & 0.3039 & 89.73 \\
+}
