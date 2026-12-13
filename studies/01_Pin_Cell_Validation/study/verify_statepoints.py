@@ -23,6 +23,7 @@ def file_hash(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run", type=Path, default=HERE / "results")
+    parser.add_argument("--cross-sections", type=Path, help="Path to the benchmark cross-section index")
     args = parser.parse_args()
     run = args.run
     config = json.loads((run / "run_config.json").read_text())
@@ -66,7 +67,7 @@ def main():
                 if not math.isclose(v, float(r[k]), rel_tol=1e-13):
                     raise ValueError(f"Incorrect {k} in {statepoint}")
 
-    library = Path(config["library_xml"])
+    library = Path(args.cross_sections or openmc.config.get("cross_sections") or config["library_xml"])
     if file_hash(library) != config["library_xml_sha256"]:
         raise ValueError("Cross-section index checksum mismatch.")
     index = ET.parse(library).getroot()

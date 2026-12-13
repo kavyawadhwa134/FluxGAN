@@ -37,4 +37,9 @@ For example, to inspect the original tracks without re-running OpenMC, extract t
     tar -xzf /path/to/fluxgan-trajectory-original.tar.gz
     python studies/07_FluxGAN_Rebuild/verify_rebuild.py
 
+For the scalar archive, extract it from the repository root and use the matching cross-section index to recheck the saved tallies.
+
+    tar -xzf /path/to/fluxgan-scalar-openmc.tar.gz
+    python studies/01_Pin_Cell_Validation/study/verify_statepoints.py --cross-sections "$OPENMC_CROSS_SECTIONS"
+
 The [validation documentation](validation.md) defines the outputs and explains how the held-out cases were scored.
