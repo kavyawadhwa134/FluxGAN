@@ -2,6 +2,20 @@
 
 The repository includes two kinds of reproducible work. Use the bundled tables, prepared windows and locked checkpoints to inspect the saved benchmark or run inference. Create a separate experiment directory to generate fresh OpenMC references, fit new models and measure this machine's runtime.
 
+## Prerequisites
+
+- **Inference and training.** Use Python 3.11–3.13 with the packages in [requirements.txt](../requirements.txt). The bundled prediction commands use CPU and load the checkpoints included in the clone.
+- **Archived replay.** Download the archive for your study from the [data guide](data.md#download-the-original-run-files). Use tar to extract it. The saved GAN verification used Python 3.13 and PyTorch 2.12.1. Allow about 3 GB if you download and unpack all four archives, plus space for the Python environment, cross-section data and new simulations.
+- **OpenMC transport.** Install both the executable and its matching Python API in the simulation environment. The benchmark used OpenMC 0.15.1, revision de8132a5a431660f5ff515cc7894ea0f283d3bec. The library must contain continuous-energy neutron tables for the pin materials and the hydrogen-in-water thermal scattering table. For the temperature sweep, use tables that bracket the requested temperatures. Exact scalar statepoint verification checks the cross-section index against the recorded checksum. [OpenMC installation](https://docs.openmc.org/en/stable/usersguide/install.html) · [Cross-section configuration](https://docs.openmc.org/en/stable/usersguide/data.html)
+
+Before generating data, activate the OpenMC environment, install the project dependencies there, and check that the executable, Python API and data index are available.
+
+    python -m pip install -r requirements.txt
+    export OPENMC_CROSS_SECTIONS=/path/to/cross_sections.xml
+    openmc --version
+    python -c "import openmc; print(openmc.__version__)"
+    test -r "$OPENMC_CROSS_SECTIONS"
+
 ## Replay the bundled evidence
 
 From the repository root, install the packages in [requirements.txt](../requirements.txt) and run the examples in the [quickstart](../README.md). The saved results used Python 3.13 and PyTorch 2.12.1. Small numerical differences may occur across platforms or PyTorch versions.
@@ -19,9 +33,7 @@ The replay reads the archived CPU times for transport and measures model inferen
 
 ## Generate fresh transport data
 
-Install the OpenMC executable, its matching Python API and a continuous-energy cross-section library. The archived study used OpenMC 0.15.1, build revision 'de8132a5a431660f5ff515cc7894ea0f283d3bec'. The run configurations specify the cross-section index checksum. A different executable build or nuclear-data library produces a new benchmark. [OpenMC installation](https://docs.openmc.org/en/stable/usersguide/install.html) · [Cross-section configuration](https://docs.openmc.org/en/stable/usersguide/data.html)
-
-In the Python environment that can import OpenMC, also install [requirements.txt](../requirements.txt). From the repository root, run the following with a real cross-section index path.
+Complete the [OpenMC setup checks](#prerequisites), then run the following from the repository root with a real cross-section index path. Record your executable build and library checksums when comparing a new benchmark with the archived one.
 
     export OPENMC_CROSS_SECTIONS=/path/to/cross_sections.xml
     python scripts/new_experiment.py ../FluxGAN-run

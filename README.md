@@ -4,9 +4,17 @@ FluxGAN studies adversarial learning for neutron flux and short trajectory predi
 
 [Validation documentation](docs/validation.md) · [Data and generation](docs/data.md) · [Reproduction guide](docs/reproduction.md)
 
-## Clone and run a prediction
+## Prerequisites
 
-Use Python 3.11–3.13. The bundled examples run on a CPU with the saved checkpoints. Regenerating reference simulations requires a separate OpenMC installation and continuous-energy nuclear data.
+| What you want to do | What you need |
+| --- | --- |
+| Run the bundled GAN predictions | Git, Python 3.11–3.13 with pip and venv, and the packages in [requirements.txt](requirements.txt). A CPU is sufficient. |
+| Verify archived results | The relevant [data archive](docs/data.md#download-the-original-run-files), tar, and the [recorded software versions](docs/reproduction.md#prerequisites) for exact checkpoint replay. Scalar statepoint verification also uses the OpenMC Python API and the matching cross-section index. |
+| Generate fresh simulations | The OpenMC executable and matching Python API, plus a continuous-energy HDF5 nuclear-data library. Set OPENMC_CROSS_SECTIONS to the library's cross_sections.xml file. |
+
+See the [setup checks](docs/reproduction.md#prerequisites) before starting a transport run.
+
+## Clone and run a prediction
 
     git clone https://github.com/kavyawadhwa134/FluxGAN.git
     cd FluxGAN
