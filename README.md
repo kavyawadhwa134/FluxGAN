@@ -2,7 +2,7 @@
 
 FluxGAN studies adversarial learning for neutron flux and short trajectory prediction. It uses continuous-energy OpenMC references for a fixed fresh-fuel light-water pin cell and compares each GAN with a matched model trained without its discriminator.
 
-[Discussion preprint](papers/fluxgan-validation/FluxGAN_Discussion_Preprint.pdf) · [GAN methods and results](studies/07_FluxGAN_Rebuild/README.md) · [Reproduction guide](docs/reproduction.md)
+[Validation documentation](docs/validation.md) · [Data and generation](docs/data.md) · [Reproduction guide](docs/reproduction.md)
 
 ## Clone and run a prediction
 
@@ -39,8 +39,10 @@ The measured GAN errors describe agreement with the OpenMC references under thes
 | [studies/01_Pin_Cell_Validation](studies/01_Pin_Cell_Validation/) | Shared OpenMC pin model, blocked enrichment study, scalar training references and archived accuracy audit |
 | [studies/07_FluxGAN_Rebuild](studies/07_FluxGAN_Rebuild/) | GAN inference and training, example inputs, prepared data, validated checkpoints and adversarial ablation |
 | [studies/08_Direct_Tally_Surrogate](studies/08_Direct_Tally_Surrogate/) | Separate three-tally Gaussian-process surrogate and cost comparison |
-| [papers/fluxgan-validation](papers/fluxgan-validation/) | Six-page paper, editable LaTeX, vector figure and table generator |
+| [docs/validation.md](docs/validation.md) | Model inputs and outputs, fresh OpenMC evaluation, benchmark results and limitations |
+| [docs/data.md](docs/data.md) | Data generators, manifests, prepared datasets and downloads for the original OpenMC runs |
+| [examples/openmc](examples/openmc/) | Complete OpenMC example inputs for each study |
 | [docs/reproduction.md](docs/reproduction.md) | Exact snapshot replay, fresh-run setup and provenance |
 | [scripts/new_experiment.py](scripts/new_experiment.py) | Copies study code and case designs into a clean workspace outside the clone |
 
-The study directory names match the original archived run manifests. The older notebooks and checkpoint sweep are available at the [previous main commit](https://github.com/kavyawadhwa134/FluxGAN/tree/b6587ff690a1ba4d2991721868c5e6f91453e960). Raw HDF5 tracks and statepoints can be regenerated and are kept out of the repository.
+The study directory names match the original archived run manifests. The older notebooks and checkpoint sweep are available at the [previous main commit](https://github.com/kavyawadhwa134/FluxGAN/tree/b6587ff690a1ba4d2991721868c5e6f91453e960). Raw HDF5 tracks and statepoints are available through the [data release](https://github.com/kavyawadhwa134/FluxGAN/releases/tag/validation-data-v1).

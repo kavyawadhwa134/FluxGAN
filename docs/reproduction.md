@@ -6,11 +6,7 @@ The repository includes two kinds of reproducible work. Use the bundled tables, 
 
 From the repository root, install the packages in [requirements.txt](../requirements.txt) and run the examples in the [quickstart](../README.md). The saved results used Python 3.13 and PyTorch 2.12.1. Small numerical differences may occur across platforms or PyTorch versions.
 
-For the preprint tables and vector figure, run the following from the repository root. Building the PDF also requires [Tectonic](https://tectonic-typesetting.github.io/).
-
-    cd papers/fluxgan-validation
-    python build_evidence.py
-    tectonic FluxGAN_Discussion_Preprint.tex
+The [validation documentation](validation.md) links the model results to the underlying OpenMC references and held-out metrics. The [data guide](data.md) explains how to retrieve the raw run files and saved forecasts for checkpoint verification.
 
 The direct tally study includes all 306 extracted OpenMC summaries and the frozen Gaussian-process checkpoint. Its original timings are recorded in the saved comparison. To recalculate the errors from a copy of the saved checkpoint without altering those results, use the OpenMC environment below and run from the repository root.
 
