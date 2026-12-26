@@ -2,6 +2,19 @@
 
 Tests whether a learned model reproduces OpenMC neutron tracks when flight geometry is built in. Straight-line flight and surface crossings are ray traced. Small networks learn the collision rate, termination, outgoing energy and scattering angle for each material. They receive no nuclear data, nuclide identities or collision kinematics.
 
+## Replay the published results
+
+From the repository root, run with Python 3.10 or newer:
+
+```sh
+python3 studies/12_Structured_Tracks/replay_results.py
+python3 studies/12_Structured_Tracks/replay_results.py --json > track-replay.json
+```
+
+The replay uses only the Python standard library. It verifies SHA-256 hashes of the frozen code and model files and of the saved replay inputs. It reconstructs each overall fair energy score from the saved collision-stratum means and counts, recomputes the flux error in every cell and bin from the paired saved tallies, and checks the five claim decisions. The pre-test freeze and the later replay-input checksums document two different stages of the study.
+
+Saved inputs include the [evaluation records](results/), the [case manifests](results/cases/), and the [post-freeze amendment](AMENDMENTS.md). The replay operates at the aggregate-results level. Per-origin draws, transport tracks and statepoints are needed to recompute energy scores directly from trajectories. No model is loaded and no OpenMC job is started.
+
 ## Final test
 
 Models, code and five claims were locked in [lock.json](results/lock.json) before the holdout was generated. All five passed ([results](results/holdout_claims.json)). One change was needed after the lock; see [AMENDMENTS.md](AMENDMENTS.md).
@@ -43,6 +56,8 @@ On the original FluxGAN holdouts, examined before, the structured network scores
 - No speedup is claimed: sampling these collisions directly in OpenMC is already cheap.
 - The study was committed after the holdout was scored, so the lock time rests on local file records.
 
-## Reproduce
+## Original experiment workflow
 
 Set the cross-section path explicitly with `--cross-sections`. In order: `transport.py --sets train validation develop`, `fit_kernel.py` per seed and material, `merge.py`, `sequence.py`, `freeze.py`, `transport.py --sets holdout holdout_shift`, `oracle_duplicates.py`, `tally.py`, `evaluate.py --histories 90000`. `score_existing.py` covers the original holdouts. Generated tracks stay in `data/`, which git ignores.
+
+See the [release and Zenodo plan](RELEASE.md) for the long-term archive.

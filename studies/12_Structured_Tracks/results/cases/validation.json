@@ -1,0 +1,61 @@
+{
+ "cross_section_index_sha256": "c31a541e20ff2a22123731e5d7bfaa20fce0082fbf2018bb7561411f54a06270",
+ "runs": [
+  {
+   "case": "validation_00",
+   "enrichment": 3.4654,
+   "pitch": 1.191,
+   "fuel_radius": 0.3988,
+   "seed": 91210001,
+   "k": 1.4006386516607516,
+   "k_se": 0.004937004987367902,
+   "openmc_s": 2.627068166009849,
+   "records": 235221,
+   "max_off_ray_cm": 6.400878204041434e-14,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.8221412347453386
+  },
+  {
+   "case": "validation_01",
+   "enrichment": 4.8408,
+   "pitch": 1.3458,
+   "fuel_radius": 0.4333,
+   "seed": 91210002,
+   "k": 1.488915678927466,
+   "k_se": 0.006294975313881885,
+   "openmc_s": 2.4305020419997163,
+   "records": 200561,
+   "max_off_ray_cm": 8.687327125121602e-14,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.789469719416837
+  },
+  {
+   "case": "validation_02",
+   "enrichment": 2.7123,
+   "pitch": 1.2587,
+   "fuel_radius": 0.3619,
+   "seed": 91210003,
+   "k": 1.3820185260358673,
+   "k_se": 0.004640733982827394,
+   "openmc_s": 2.5582888330100104,
+   "records": 217153,
+   "max_off_ray_cm": 2.497352737899468e-13,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.7537005187448137
+  },
+  {
+   "case": "validation_03",
+   "enrichment": 3.6306,
+   "pitch": 1.3306,
+   "fuel_radius": 0.4173,
+   "seed": 91210004,
+   "k": 1.45156092343385,
+   "k_se": 0.005221420754373311,
+   "openmc_s": 2.4859093749837484,
+   "records": 201358,
+   "max_off_ray_cm": 1.4461774664670692e-13,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.7752978721275723
+  }
+ ]
+}

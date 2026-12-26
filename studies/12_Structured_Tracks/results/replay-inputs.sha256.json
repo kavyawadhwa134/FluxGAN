@@ -1,0 +1,15 @@
+{
+  "results/evaluation_develop.json": "3185f63229b8b10a6d986c6075db7a6800ccc53665e5516e5ab3748398b7e650",
+  "results/evaluation_holdout.json": "c717eb476c83627b0b363e5ac8e5119ce24ddd9c81f8f6fd05f0f51a20936df5",
+  "results/evaluation_holdout_shift.json": "5e67c068f6a0d847f7258e60f061fb28256903cd328e6e2ef68040ebdfb2f544",
+  "results/existing_holdout.json": "fc1b0ef478b6231ed4981519bd4f0485f4ffd559fb2cbe3af152105ebc49baa0",
+  "results/holdout_claims.json": "f1aa8afec371d8715e55008bd7ab880aac40d56c8e51d59cba3e7fc2fbd7d1f3",
+  "results/lock.json": "77b33e2f060675bf5804bf3dafed2bbf58f8a9499bfca5b1606e8e84e8b74ccf",
+  "results/cases/develop.json": "c219839ad7424f8e5667249546ffd98ea4bf5f48def7c48e8825ed353cb8202f",
+  "results/cases/holdout.json": "800699200eb1f41c772362c5aa947460d3e93a5bbb21df84d7f71adaa0e7185d",
+  "results/cases/holdout_shift.json": "2496b9b0fd7174f90d64f73f45474e8676848f665e27f7317a1378206ca425a0",
+  "results/cases/train.json": "2d090a6515281c31b7cf0e3b671707f12cddc1af63d4028b5c1da723f0293f27",
+  "results/cases/validation.json": "000490c66346cc04b4fcc5750513f8939e5870fdc307b50edb023c6fc8756d2e",
+  "AMENDMENTS.md": "213b4a0a616c0038f5f5cdc5df6708433d81145049ec2456fec7ccab17fa6777",
+  "oracle_duplicates.py": "66aecb9339685a09dff2c25a56e7c732cabcf13088fd6b6d2e187c0b0f77bca6"
+}

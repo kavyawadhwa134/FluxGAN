@@ -1,0 +1,89 @@
+{
+ "cross_section_index_sha256": "c31a541e20ff2a22123731e5d7bfaa20fce0082fbf2018bb7561411f54a06270",
+ "runs": [
+  {
+   "case": "develop_00",
+   "enrichment": 2.4697,
+   "pitch": 1.3333,
+   "fuel_radius": 0.4065,
+   "seed": 91220001,
+   "k": 1.3487414587464095,
+   "k_se": 0.004148953618212542,
+   "openmc_s": 2.1481824580114335,
+   "records": 219953,
+   "max_off_ray_cm": 4.4245204179852055e-13,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.7562753703440985
+  },
+  {
+   "case": "develop_01",
+   "enrichment": 3.0158,
+   "pitch": 1.2527,
+   "fuel_radius": 0.369,
+   "seed": 91220002,
+   "k": 1.3976157711057855,
+   "k_se": 0.004847592595129382,
+   "openmc_s": 2.2524818750098348,
+   "records": 213034,
+   "max_off_ray_cm": 1.5928144364954312e-12,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.7628382657353233
+  },
+  {
+   "case": "develop_02",
+   "enrichment": 3.5036,
+   "pitch": 1.3075,
+   "fuel_radius": 0.4246,
+   "seed": 91220003,
+   "k": 1.4244324339621088,
+   "k_se": 0.005258834573387637,
+   "openmc_s": 2.1752643750223797,
+   "records": 218352,
+   "max_off_ray_cm": 2.007162708636694e-12,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.7919340562071254
+  },
+  {
+   "case": "develop_03",
+   "enrichment": 2.8944,
+   "pitch": 1.3962,
+   "fuel_radius": 0.3907,
+   "seed": 91220004,
+   "k": 1.4086061370063991,
+   "k_se": 0.004636070469455477,
+   "openmc_s": 2.1862678749894258,
+   "records": 197743,
+   "max_off_ray_cm": 2.805489518022228e-13,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.7207123681247867
+  },
+  {
+   "case": "develop_04",
+   "enrichment": 4.7029,
+   "pitch": 1.2069,
+   "fuel_radius": 0.433,
+   "seed": 91220005,
+   "k": 1.4153285164258436,
+   "k_se": 0.004753151421228851,
+   "openmc_s": 1.8324054999975488,
+   "records": 244011,
+   "max_off_ray_cm": 4.377232968355391e-14,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.8443177461444278
+  },
+  {
+   "case": "develop_05",
+   "enrichment": 4.3462,
+   "pitch": 1.1773,
+   "fuel_radius": 0.3763,
+   "seed": 91220006,
+   "k": 1.4635641665029042,
+   "k_se": 0.00513482385510993,
+   "openmc_s": 1.7091641250008252,
+   "records": 224771,
+   "max_off_ray_cm": 5.970635481034992e-14,
+   "flights_beyond_surface": 0,
+   "surface_fraction": 0.8089562129753595
+  }
+ ]
+}
