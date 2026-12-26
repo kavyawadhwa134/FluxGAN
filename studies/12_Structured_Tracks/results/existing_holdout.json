@@ -1,0 +1,64 @@
+{
+ "published": {
+  "original interior": {
+   "LSTM": 0.1784,
+   "LSTM-GAN": 0.1798
+  },
+  "follow-up interior": {
+   "LSTM": 0.176974,
+   "LSTM-GAN": 0.176977
+  }
+ },
+ "rows": [
+  {
+   "holdout": "original interior",
+   "model": "persistence",
+   "energy_score": 0.35842961072921753
+  },
+  {
+   "holdout": "original interior",
+   "model": "ray trace, nothing fitted",
+   "energy_score": 0.13266770541667938
+  },
+  {
+   "holdout": "original interior",
+   "model": "resampled collisions, same 14,400 windows",
+   "energy_score": 0.08470876514911652
+  },
+  {
+   "holdout": "original interior",
+   "model": "structured network, same 14,400 windows",
+   "energy_score": 0.08445799350738525
+  },
+  {
+   "holdout": "original interior",
+   "model": "structured network, new varied-geometry data",
+   "energy_score": 0.08420215547084808
+  },
+  {
+   "holdout": "follow-up interior",
+   "model": "persistence",
+   "energy_score": 0.3567318022251129
+  },
+  {
+   "holdout": "follow-up interior",
+   "model": "ray trace, nothing fitted",
+   "energy_score": 0.14319247007369995
+  },
+  {
+   "holdout": "follow-up interior",
+   "model": "resampled collisions, same 14,400 windows",
+   "energy_score": 0.08845090121030807
+  },
+  {
+   "holdout": "follow-up interior",
+   "model": "structured network, same 14,400 windows",
+   "energy_score": 0.08792869746685028
+  },
+  {
+   "holdout": "follow-up interior",
+   "model": "structured network, new varied-geometry data",
+   "energy_score": 0.08796978741884232
+  }
+ ]
+}

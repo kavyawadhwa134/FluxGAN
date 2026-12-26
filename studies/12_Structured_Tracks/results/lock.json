@@ -1,0 +1,29 @@
+{
+ "frozen_utc": "2026-12-25T20:07:07.689463+00:00",
+ "claims": [
+  "Structured kernel forecast energy score is within 0.002 of the OpenMC restart on both holdouts.",
+  "The LSTM forecast energy score is at least 0.01 above the structured kernel on both holdouts.",
+  "Structured kernel flux per source has mean absolute error below 2% and worst below 6% on the in-box holdout.",
+  "Structured kernel flux mean absolute error is lower than the enrichment-aware resampling table on the in-box holdout.",
+  "On the shifted-geometry holdout, structured kernel flux mean absolute error stays below 3%."
+ ],
+ "sha256": {
+  "pin.py": "d19d3d0f0a32acd09b7dba1dbcb3939a150b4f490cf9a842aa319d68c1c5a4ff",
+  "kernel.py": "0bd2778ef4d56723f2b539b93247fa1a7dde0f0d1807f1c9edc977d96cd4cf6c",
+  "datasets.py": "f744caa3a9b79540471bbdc4f73b280c8997eb4addbec3bd6c0166d2415ce2ab",
+  "transport.py": "819ebb9e582e322527ca20a37a3998f11bf0aea1cbaf1d9c062216d2cff7b7bc",
+  "oracle.py": "9e4f52d0c34d92e3303f6e7bf666e2df2d86a5b07e82e4c4ee31e565c0f01c88",
+  "tally.py": "4461b51c587a94501253fdbbfb39ae6dd01cfca975f0f52589aa74293b3211f1",
+  "evaluate.py": "d834e009e857d9c0973ad6f13e9e8c89cd3ad952d5daddb7640c22ab5e68fda7",
+  "sequence.py": "8fc84591abacedb1219c0e9c760fb96692377898c10cb98d9c413177c6fc77a7",
+  "fit_kernel.py": "88a5cb9a37be6d9dc54faa473fadf2acc1bf25af9aeebfd6e742a51406ca3855",
+  "merge.py": "de78b81d65da01aaea7b7c91e18a65542865e66f63eca90bdbbc8f6e3ac7ab0f",
+  "results/kernel_11.pt": "b5297d00eac16dd019ad14ea4248336aaa77195786acdf021fffe1a1ead795b3",
+  "results/kernel_12.pt": "e5b518dcbbf2dc77a7803b0269467d12fc29833c09a912c1d3556a985b78d9c6",
+  "results/kernel_13.pt": "e062da4abc6ecd86b8f09237bd7e83cf88335798f4625ee769075f216a07b339",
+  "results/lstm_1.pt": "9a1df7b00b2d68bdea71b6213080d86900146f91b1b76a19e1e1687ff40d8bee",
+  "results/lstm_2.pt": "028e274c3b8920582e0a8a4773b1553f12e9dcfc9e0a827eb2b601d2ff5659db",
+  "results/raymlp_1.pt": "f0a77dcbd9d8047163e772a9f20bfdac2154136ee12db9a7e5fdde9b95d7097a",
+  "results/raymlp_2.pt": "ef06337cba538c7c155a5c78739811b6086363f604edf4c2d1f53ebee42ba242"
+ }
+}

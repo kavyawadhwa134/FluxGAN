@@ -1,0 +1,40 @@
+[
+ {
+  "claim": "forecast within 0.002 of OpenMC, both sets",
+  "passed": true,
+  "values": [
+   -0.00023310019480474176,
+   0.0002809881093233657
+  ]
+ },
+ {
+  "claim": "LSTM at least 0.01 worse, both sets",
+  "passed": true,
+  "values": [
+   0.013905232718182114,
+   0.023374901918010643
+  ]
+ },
+ {
+  "claim": "in-range flux mean<2, worst<6",
+  "passed": true,
+  "values": [
+   0.7988758021373314,
+   3.3233671100754814
+  ]
+ },
+ {
+  "claim": "beats enrichment-aware table in range",
+  "passed": true,
+  "values": [
+   1.7642774051062686
+  ]
+ },
+ {
+  "claim": "shifted flux mean<3",
+  "passed": true,
+  "values": [
+   0.6135628763644742
+  ]
+ }
+]
