@@ -1,0 +1,82 @@
+{
+  "histories": 90000,
+  "cells": [
+    {
+      "case": "develop_00",
+      "enrichment": 2.4697,
+      "locked": {
+        "flux_mape": 0.43443812234380663,
+        "thermal_fuel_signed": -0.6106935832130622
+      },
+      "extended": {
+        "flux_mape": 0.6210246711397336,
+        "thermal_fuel_signed": -0.20502125467450893
+      }
+    },
+    {
+      "case": "develop_01",
+      "enrichment": 3.0158,
+      "locked": {
+        "flux_mape": 0.4804927141050395,
+        "thermal_fuel_signed": -0.21080058796876244
+      },
+      "extended": {
+        "flux_mape": 0.9482971138533988,
+        "thermal_fuel_signed": 1.8807795947757944
+      }
+    },
+    {
+      "case": "develop_02",
+      "enrichment": 3.5036,
+      "locked": {
+        "flux_mape": 0.7824054598252947,
+        "thermal_fuel_signed": 0.516581183655962
+      },
+      "extended": {
+        "flux_mape": 1.1428830823210903,
+        "thermal_fuel_signed": 2.3689796029038312
+      }
+    },
+    {
+      "case": "develop_03",
+      "enrichment": 2.8944,
+      "locked": {
+        "flux_mape": 0.40661902811271033,
+        "thermal_fuel_signed": 0.39306967365726475
+      },
+      "extended": {
+        "flux_mape": 0.6147100416884697,
+        "thermal_fuel_signed": 1.0395672026548564
+      }
+    },
+    {
+      "case": "develop_04",
+      "enrichment": 4.7029,
+      "locked": {
+        "flux_mape": 1.752361892378763,
+        "thermal_fuel_signed": -3.0621549569762485
+      },
+      "extended": {
+        "flux_mape": 0.8124995644716927,
+        "thermal_fuel_signed": 1.3198464001860977
+      }
+    },
+    {
+      "case": "develop_05",
+      "enrichment": 4.3462,
+      "locked": {
+        "flux_mape": 0.9551985616283404,
+        "thermal_fuel_signed": -1.1158320424687118
+      },
+      "extended": {
+        "flux_mape": 1.0448838657893356,
+        "thermal_fuel_signed": 2.073251173313584
+      }
+    }
+  ],
+  "mean_mape": {
+    "locked": 0.8019192963989924,
+    "extended": 0.86404972321062
+  },
+  "difference_pp": 0.062130426811627615
+}
