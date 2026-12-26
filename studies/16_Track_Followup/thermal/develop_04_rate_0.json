@@ -1,0 +1,12 @@
+{
+  "case": "develop_04",
+  "enrichment": 4.7029,
+  "intervention": "rate",
+  "repeat": 0,
+  "histories": 30000,
+  "reference": 1.273786209060378,
+  "reference_se": 0.004804748488708428,
+  "thermal_fuel_flux": 1.2234615320924107,
+  "signed_error_percent": -3.950794616083164,
+  "thermal_fuel_absorptions_per_source": 0.5227333333333334
+}

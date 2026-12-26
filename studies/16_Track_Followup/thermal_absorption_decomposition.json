@@ -1,0 +1,38 @@
+[
+  {
+    "enrichment": 2.0,
+    "thermal_absorption_error_percent": 5.6489733353183675,
+    "total_rate_term_pp": 2.950085927593106,
+    "termination_probability_term_pp": 2.698887407725262
+  },
+  {
+    "enrichment": 2.4697,
+    "thermal_absorption_error_percent": 1.581693869700442,
+    "total_rate_term_pp": 0.7898643663719455,
+    "termination_probability_term_pp": 0.7918295033284961
+  },
+  {
+    "enrichment": 3.5,
+    "thermal_absorption_error_percent": -0.830740539128087,
+    "total_rate_term_pp": -1.256220159143867,
+    "termination_probability_term_pp": 0.4254796200157802
+  },
+  {
+    "enrichment": 4.3462,
+    "thermal_absorption_error_percent": 0.37100039332706647,
+    "total_rate_term_pp": -0.9478003148993343,
+    "termination_probability_term_pp": 1.3188007082264008
+  },
+  {
+    "enrichment": 4.7029,
+    "thermal_absorption_error_percent": 1.2969213658990706,
+    "total_rate_term_pp": -0.3993889300937398,
+    "termination_probability_term_pp": 1.69631029599281
+  },
+  {
+    "enrichment": 5.0,
+    "thermal_absorption_error_percent": 2.1848808554564183,
+    "total_rate_term_pp": 0.22127627984205434,
+    "termination_probability_term_pp": 1.963604575614364
+  }
+]

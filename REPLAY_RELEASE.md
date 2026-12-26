@@ -28,6 +28,8 @@ The neutron-track study retains per-cell `tracks.npz`, `statepoint.60.h5`, and O
 
 The [interpolated-table comparison](studies/13_Table_Comparison/README.md) has a separate saved-results replay, per-cell tally data and original OpenMC inputs. It is a GitHub addition outside the two-study Zenodo draft archive at commit `5528c77`.
 
+The [retained neutron-track datasets](https://github.com/kavyawadhwa134/FluxGAN/releases/tag/neutron-track-evidence-v1) contain the original saved tracks, inputs, statepoints and restart draws. The [development-only follow-up](studies/16_Track_Followup/README.md) holds the isolated training and bias scripts. The retained ENDF/B-VII.0 index is identified by its checksum and its library is obtained separately.
+
 ## Future archive
 
 1. Confirm the author list, ORCIDs, affiliations, rights and licence for each artifact. Record the agreed citation metadata in `CITATION.cff` and the research data record. The preparation package leaves these fields for the authors. [Zenodo software metadata](https://help.zenodo.org/docs/vcs/describe-software/)
