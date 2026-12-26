@@ -1,0 +1,132 @@
+{
+ "varied": {
+  "estimating": {
+   "setting": {
+    "f_sd": 0.15,
+    "w_sd": 0.06,
+    "bias_sd": 0.0,
+    "walk": 0.0
+   },
+   "val": 0.09675597107012579,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": false
+  },
+  "estimating+conductance": {
+   "setting": {
+    "f_sd": 0.15,
+    "w_sd": 0.06,
+    "bias_sd": 0.1,
+    "walk": 0.01,
+    "g_sd": 0.06
+   },
+   "val": 0.1020685214451994,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": true
+  },
+  "offset": {
+   "setting": [
+    "rod",
+    0.1,
+    0.03
+   ],
+   "val": 0.12328884865749017,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": true
+  },
+  "independent": {
+   "setting": {
+    "bias_sd": 0.0,
+    "walk": 0.0
+   },
+   "val": 0.09481308178090242,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": false
+  },
+  "chosen": "independent",
+  "window": {
+   "lambda": 1.0,
+   "val": 0.11152265570762239
+  }
+ },
+ "structural": {
+  "estimating": {
+   "setting": {
+    "f_sd": 0.15,
+    "w_sd": 0.06,
+    "bias_sd": 1.0,
+    "walk": 0.003
+   },
+   "val": 0.11050789809328276,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": false
+  },
+  "estimating+conductance": {
+   "setting": {
+    "f_sd": 0.15,
+    "w_sd": 0.06,
+    "bias_sd": 0.3,
+    "walk": 0.01,
+    "g_sd": 0.06
+   },
+   "val": 0.11204877649440924,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": false
+  },
+  "offset": {
+   "setting": [
+    "rod",
+    10.0,
+    0.03
+   ],
+   "val": 0.13352893262826784,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": true
+  },
+  "independent": {
+   "setting": {
+    "bias_sd": 1.0,
+    "walk": 0.01
+   },
+   "val": 0.10878643943623273,
+   "share_at_bound_by_family": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "on_grid_edge": false
+  },
+  "chosen": "independent",
+  "window": {
+   "lambda": 1.0,
+   "val": 0.33677283385529183
+  }
+ }
+}

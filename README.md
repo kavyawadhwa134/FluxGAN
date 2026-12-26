@@ -4,6 +4,10 @@ FluxGAN studies adversarial learning for neutron flux and short trajectory predi
 
 [Validation documentation](docs/validation.md) · [Data and generation](docs/data.md) · [Reproduction guide](docs/reproduction.md)
 
+## Replay the two frozen studies
+
+Rebuild the [structured neutron-track results](studies/12_Structured_Tracks/README.md) and [reactor power forecasting results](studies/14_Reactor_Forecast_Paper/README.md) from saved files. See the [combined release instructions](REPLAY_RELEASE.md).
+
 ## Prerequisites
 
 | What you want to do | What you need |

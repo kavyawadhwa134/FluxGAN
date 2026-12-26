@@ -1,0 +1,316 @@
+frozen 141 files
+lock verified, 141 files
+lock verified, 141 files
+varied poor unknown step
+varied poor unknown ramp
+varied poor unknown load
+varied poor unknown sine
+structural poor exact step
+structural poor unknown sine
+structural poor exact sine
+varied poor unknown noise
+varied poor exact ramp
+structural poor unknown step
+structural poor unknown load
+structural poor unknown ramp
+structural poor exact load
+structural poor unknown noise
+varied poor exact load
+varied poor exact sine
+varied poor exact noise
+structural poor exact noise
+structural poor exact ramp
+varied poor exact step
+structural clean exact sine
+varied clean exact sine
+varied clean exact step
+varied clean exact load
+structural poor imperfect sine
+structural clean exact step
+varied poor imperfect step
+structural clean exact load
+structural poor imperfect step
+varied poor imperfect load
+varied poor imperfect sine
+structural poor imperfect load
+conductance only poor exact load
+conductance only poor exact step
+curvature only poor exact step
+delay only poor exact load
+curvature only poor exact sine
+delay only poor exact step
+delay only poor exact sine
+conductance only poor exact sine
+curvature only poor exact load
+poison poor exact sine
+poison poor exact step
+poison poor exact load
+outside poor exact step
+outside poor exact load
+outside poor exact sine
+P1 same filter, known / unknown rod               0.097 [0.094, 0.099]  upper limit below 0.5        p=5.2e-307 MET
+P2 filter / best learned, equations right         0.678 [0.664, 0.693]  upper limit below 0.9        p=1.1e-90 MET
+P3 filter / best learned, equations wrong         1.054 [1.035, 1.072]  upper limit below 0.95       p=1 not met
+P4 network correction / none, equations right     1.010 [1.005, 1.015]  equivalent within 0.05       p=4.7e-10 MET
+P5 linear correction / none, equations wrong      0.952 [0.947, 0.956]  upper limit below 1.0        p=1.6e-59 MET
+P6 network / linear correction, equations wrong   0.978 [0.965, 0.991]  equivalent within 0.05       p=5.1e-05 MET
+
+varied plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.081
+   filter + linear correction                developed on varied     0.082
+   filter + network correction               developed on varied     0.082
+   filter: estimating, priors x0.5           developed on varied     0.086
+   filter: estimating                        developed on varied     0.088
+   average of filter and best learned        developed on varied     0.090
+   filter: estimating, priors x2.0           developed on varied     0.097
+   filter: estimating+conductance            developed on varied     0.115
+   best learned                              developed on varied     0.120
+   lstm (all)                                developed on varied     0.121
+   mlp (all)                                 developed on varied     0.144
+   window fit                                developed on varied     0.167
+   ridge (all)                               developed on varied     0.183
+   filter: offset                            developed on varied     0.200
+
+varied plants, poor telemetry, rod unknown: pooled RMSE at +20 s (pp)
+   filter + learned rod                      developed on varied     0.842
+   filter with validation-chosen unknown pathdeveloped on varied     0.842
+   best without the rod plan                 developed on varied     0.888
+   filter + held                             developed on varied     1.059
+   filter + trend                            developed on varied     1.521
+
+structural plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.141
+   filter + network correction               developed on structural 0.147
+   best learned                              developed on structural 0.150
+   filter + linear correction                developed on structural 0.150
+   lstm (all)                                developed on structural 0.150
+   filter                                    developed on structural 0.158
+   filter: estimating, priors x0.5           developed on structural 0.160
+   filter: estimating                        developed on structural 0.163
+   filter: estimating+conductance            developed on structural 0.166
+   mlp (all)                                 developed on structural 0.172
+   filter: estimating, priors x2.0           developed on structural 0.179
+   ridge (all)                               developed on structural 0.213
+   filter: offset                            developed on structural 0.237
+   window fit                                developed on structural 0.374
+
+structural plants, poor telemetry, rod unknown: pooled RMSE at +20 s (pp)
+   filter + learned rod                      developed on structural 0.911
+   filter with validation-chosen unknown pathdeveloped on structural 0.911
+   best without the rod plan                 developed on structural 0.920
+   filter + held                             developed on structural 1.118
+   filter + trend                            developed on structural 1.604
+
+varied plants, clean telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.077
+   filter + linear correction                developed on varied     0.077
+   filter + network correction               developed on varied     0.077
+   filter: estimating, priors x0.5           developed on varied     0.081
+   average of filter and best learned        developed on varied     0.083
+   filter: estimating                        developed on varied     0.083
+   filter: estimating, priors x2.0           developed on varied     0.091
+   best learned                              developed on varied     0.107
+   lstm (all)                                developed on varied     0.108
+   filter: estimating+conductance            developed on varied     0.109
+   mlp (all)                                 developed on varied     0.119
+   window fit                                developed on varied     0.159
+   ridge (all)                               developed on varied     0.162
+   filter: offset                            developed on varied     0.189
+
+structural plants, clean telemetry, rod exact: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.130
+   best learned                              developed on structural 0.133
+   lstm (all)                                developed on structural 0.134
+   filter + network correction               developed on structural 0.136
+   filter + linear correction                developed on structural 0.142
+   mlp (all)                                 developed on structural 0.148
+   filter                                    developed on structural 0.150
+   filter: estimating, priors x0.5           developed on structural 0.155
+   filter: estimating                        developed on structural 0.157
+   filter: estimating+conductance            developed on structural 0.160
+   filter: estimating, priors x2.0           developed on structural 0.173
+   ridge (all)                               developed on structural 0.190
+   filter: offset                            developed on structural 0.223
+   window fit                                developed on structural 0.348
+
+varied plants, poor telemetry, rod imperfect: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.217
+   filter + linear correction                developed on varied     0.217
+   filter + network correction               developed on varied     0.217
+   filter: estimating, priors x0.5           developed on varied     0.219
+   average of filter and best learned        developed on varied     0.219
+   filter: estimating                        developed on varied     0.219
+   filter: estimating, priors x2.0           developed on varied     0.223
+   best learned                              developed on varied     0.232
+   lstm (all)                                developed on varied     0.232
+   filter: estimating+conductance            developed on varied     0.232
+   mlp (all)                                 developed on varied     0.238
+   window fit                                developed on varied     0.261
+   ridge (all)                               developed on varied     0.267
+   filter: offset                            developed on varied     0.280
+
+structural plants, poor telemetry, rod imperfect: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.247
+   best learned                              developed on structural 0.249
+   lstm (all)                                developed on structural 0.250
+   filter + network correction               developed on structural 0.252
+   filter + linear correction                developed on structural 0.255
+   mlp (all)                                 developed on structural 0.259
+   filter                                    developed on structural 0.259
+   filter: estimating, priors x0.5           developed on structural 0.261
+   filter: estimating+conductance            developed on structural 0.264
+   filter: estimating                        developed on structural 0.264
+   filter: estimating, priors x2.0           developed on structural 0.276
+   ridge (all)                               developed on structural 0.289
+   filter: offset                            developed on structural 0.307
+   window fit                                developed on structural 0.436
+
+conductance only plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.120
+   filter                                    developed on structural 0.130
+   filter + network correction               developed on structural 0.131
+   filter + linear correction                developed on structural 0.134
+   filter: estimating, priors x0.5           developed on structural 0.134
+   filter: estimating                        developed on structural 0.136
+   best learned                              developed on structural 0.136
+   lstm (all)                                developed on structural 0.136
+   filter: estimating+conductance            developed on structural 0.141
+   filter: estimating+conductance            developed on varied     0.152
+   mlp (all)                                 developed on structural 0.153
+   filter: estimating, priors x2.0           developed on structural 0.156
+   ridge (all)                               developed on structural 0.199
+   filter: offset                            developed on structural 0.208
+   filter: offset                            developed on varied     0.208
+   window fit                                developed on structural 0.376
+   mlp (all)                                 developed on varied     0.542
+   best learned                              developed on varied     0.610
+   lstm (all)                                developed on varied     0.613
+   ridge (all)                               developed on varied     0.647
+   window fit                                developed on varied     0.652
+   average of filter and best learned        developed on varied     1.776
+   filter + network correction               developed on varied     3.078
+   filter + linear correction                developed on varied     3.092
+   filter                                    developed on varied     3.119
+   filter: estimating, priors x2.0           developed on varied     3.249
+   filter: estimating                        developed on varied     3.251
+   filter: estimating, priors x0.5           developed on varied     3.256
+
+delay only plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.096
+   filter + linear correction                developed on varied     0.097
+   filter + network correction               developed on varied     0.098
+   filter: estimating, priors x0.5           developed on varied     0.099
+   filter: estimating                        developed on varied     0.101
+   average of filter and best learned        developed on varied     0.107
+   filter: estimating, priors x2.0           developed on varied     0.107
+   average of filter and best learned        developed on structural 0.119
+   filter + linear correction                developed on structural 0.123
+   filter + network correction               developed on structural 0.124
+   filter: estimating+conductance            developed on varied     0.131
+   filter                                    developed on structural 0.131
+   best learned                              developed on structural 0.131
+   filter: estimating, priors x0.5           developed on structural 0.131
+   lstm (all)                                developed on structural 0.133
+   best learned                              developed on varied     0.134
+   filter: estimating+conductance            developed on structural 0.134
+   filter: estimating                        developed on structural 0.134
+   lstm (all)                                developed on varied     0.137
+   filter: estimating, priors x2.0           developed on structural 0.145
+   mlp (all)                                 developed on varied     0.152
+   mlp (all)                                 developed on structural 0.153
+   window fit                                developed on varied     0.181
+   ridge (all)                               developed on structural 0.193
+   ridge (all)                               developed on varied     0.195
+   filter: offset                            developed on varied     0.216
+   filter: offset                            developed on structural 0.216
+   window fit                                developed on structural 0.255
+
+curvature only plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.116
+   filter + linear correction                developed on varied     0.116
+   filter + network correction               developed on varied     0.117
+   average of filter and best learned        developed on varied     0.117
+   filter: estimating, priors x0.5           developed on varied     0.118
+   filter: estimating                        developed on varied     0.121
+   filter: estimating, priors x2.0           developed on varied     0.127
+   average of filter and best learned        developed on structural 0.131
+   best learned                              developed on varied     0.139
+   filter: estimating, priors x0.5           developed on structural 0.139
+   filter                                    developed on structural 0.140
+   lstm (all)                                developed on varied     0.140
+   filter: estimating+conductance            developed on varied     0.141
+   filter + network correction               developed on structural 0.142
+   filter: estimating                        developed on structural 0.144
+   filter: estimating+conductance            developed on structural 0.145
+   filter + linear correction                developed on structural 0.145
+   lstm (all)                                developed on structural 0.146
+   best learned                              developed on structural 0.146
+   mlp (all)                                 developed on varied     0.154
+   filter: estimating, priors x2.0           developed on structural 0.155
+   mlp (all)                                 developed on structural 0.165
+   ridge (all)                               developed on varied     0.195
+   window fit                                developed on varied     0.196
+   ridge (all)                               developed on structural 0.205
+   filter: offset                            developed on varied     0.215
+   filter: offset                            developed on structural 0.215
+   window fit                                developed on structural 0.269
+
+poison plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter: offset                            developed on structural 0.328
+   filter: offset                            developed on varied     0.328
+   filter + linear correction                developed on structural 0.329
+   mlp (all)                                 developed on structural 0.331
+   average of filter and best learned        developed on structural 0.333
+   best learned                              developed on structural 0.335
+   lstm (all)                                developed on structural 0.335
+   ridge (all)                               developed on structural 0.339
+   filter: estimating+conductance            developed on structural 0.345
+   filter: estimating+conductance            developed on varied     0.351
+   filter + network correction               developed on structural 0.353
+   filter                                    developed on structural 0.357
+   window fit                                developed on structural 0.395
+   filter: estimating, priors x0.5           developed on structural 0.445
+   filter: estimating                        developed on structural 0.453
+   filter: estimating, priors x2.0           developed on structural 0.468
+   mlp (all)                                 developed on varied     0.645
+   window fit                                developed on varied     0.667
+   best learned                              developed on varied     0.684
+   lstm (all)                                developed on varied     0.685
+   ridge (all)                               developed on varied     0.711
+   average of filter and best learned        developed on varied     1.908
+   filter + network correction               developed on varied     3.229
+   filter + linear correction                developed on varied     3.243
+   filter                                    developed on varied     3.271
+   filter: estimating                        developed on varied     3.327
+   filter: estimating, priors x0.5           developed on varied     3.329
+   filter: estimating, priors x2.0           developed on varied     3.331
+
+outside plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter + network correction               developed on structural 0.297
+   filter + linear correction                developed on structural 0.318
+   filter                                    developed on structural 0.320
+   average of filter and best learned        developed on structural 0.323
+   lstm (all)                                developed on structural 0.361
+   mlp (all)                                 developed on structural 0.363
+   best learned                              developed on structural 0.367
+   filter: estimating+conductance            developed on structural 0.392
+   filter: estimating+conductance            developed on varied     0.412
+   window fit                                developed on structural 0.430
+   filter: estimating, priors x0.5           developed on structural 0.457
+   filter: estimating                        developed on structural 0.476
+   filter: estimating, priors x2.0           developed on structural 0.495
+   ridge (all)                               developed on structural 0.596
+   mlp (all)                                 developed on varied     0.680
+   filter: offset                            developed on structural 0.707
+   filter: offset                            developed on varied     0.707
+   best learned                              developed on varied     0.735
+   lstm (all)                                developed on varied     0.737
+   window fit                                developed on varied     0.746
+   ridge (all)                               developed on varied     0.853
+   average of filter and best learned        developed on varied     1.742
+   filter + network correction               developed on varied     2.993
+   filter + linear correction                developed on varied     3.007
+   filter                                    developed on varied     3.032
+   filter: estimating, priors x2.0           developed on varied     3.229
+   filter: estimating                        developed on varied     3.249
+   filter: estimating, priors x0.5           developed on varied     3.251

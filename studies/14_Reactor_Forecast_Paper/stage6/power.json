@@ -1,0 +1,59 @@
+{
+ "runs_per_family": 400,
+ "by_contrast": {
+  "P1 same filter, known / unknown rod": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P2 filter / best learned, equations right": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P3 filter / best learned, equations wrong": {
+   "100": 5.028516861013736e-27,
+   "200": 1.0629808983067767e-44,
+   "400": 1.9931090411789123e-75,
+   "600": 3.5425131441682382e-102,
+   "800": 5.6740742658548196e-126,
+   "1200": 8.965045663944165e-167,
+   "development_point_meets_margin": false
+  },
+  "P4 network correction / none, equations right": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P5 linear correction / none, equations wrong": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P6 network / linear correction, equations wrong": {
+   "100": 0.4635995895515941,
+   "200": 0.7398908640683826,
+   "400": 0.9238699211006121,
+   "600": 0.9693536135667971,
+   "800": 0.9844955848883372,
+   "1200": 0.9939435511260228,
+   "development_point_meets_margin": true
+  }
+ }
+}

@@ -1,3 +1,7 @@
 * text=auto eol=lf
 # Saved CSV bytes are part of the benchmark provenance.
 *.csv -text whitespace=cr-at-eol
+# Preserve the exact bytes used by the two published study locks.
+studies/12_Structured_Tracks/** -text
+studies/13_Twin_Forecast_Review/** -text
+studies/14_Reactor_Forecast_Paper/** -text

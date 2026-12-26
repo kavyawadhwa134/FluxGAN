@@ -1,0 +1,104 @@
+[
+ {
+  "contrast": "P1 same filter, known / unknown rod",
+  "df": 99.00000000000001,
+  "ratio": 0.09986939849293162,
+  "interval95": [
+   0.09464136542848785,
+   0.1055323725345819
+  ],
+  "test": "upper limit below 0.5",
+  "p": 3.281487550616765e-78,
+  "se_runs": 0.02798963788893303,
+  "se_seeds": 0.0,
+  "runs": 100,
+  "kind": "below",
+  "margin": 0.5,
+  "met_after_holm": true
+ },
+ {
+  "contrast": "P2 filter / best learned, equations right",
+  "df": 101.65417894387895,
+  "ratio": 0.6766315323827568,
+  "interval95": [
+   0.6466197266025859,
+   0.7058707999353537
+  ],
+  "test": "upper limit below 0.9",
+  "p": 9.890216776391201e-23,
+  "se_runs": 0.022989326438555932,
+  "se_seeds": 0.0027668445833285943,
+  "runs": 100,
+  "kind": "below",
+  "margin": 0.9,
+  "met_after_holm": true
+ },
+ {
+  "contrast": "P3 filter / best learned, equations wrong",
+  "df": 103.91493632007942,
+  "ratio": 1.0765727814285309,
+  "interval95": [
+   1.0440990836957886,
+   1.108632921939688
+  ],
+  "test": "upper limit below 0.95",
+  "p": 0.9999999999995314,
+  "se_runs": 0.014840097804426765,
+  "se_seeds": 0.0025433377813113786,
+  "runs": 100,
+  "kind": "below",
+  "margin": 0.95,
+  "met_after_holm": false
+ },
+ {
+  "contrast": "P4 network correction / none, equations right",
+  "df": 29.039860469223516,
+  "ratio": 1.0082962847731392,
+  "interval95": [
+   1.0037067366024894,
+   1.0141564397029343
+  ],
+  "test": "equivalent within 0.05",
+  "p": 9.347839408300892e-16,
+  "se_runs": 0.001732640783924515,
+  "se_seeds": 0.001873789472708653,
+  "runs": 100,
+  "kind": "within",
+  "margin": 0.05,
+  "met_after_holm": true
+ },
+ {
+  "contrast": "P5 linear correction / none, equations wrong",
+  "df": 99.0,
+  "ratio": 0.9444692585277271,
+  "interval95": [
+   0.9357328694671274,
+   0.9527645662334783
+  ],
+  "test": "upper limit below 1.0",
+  "p": 6.1199642098552e-22,
+  "se_runs": 0.004647949013311594,
+  "se_seeds": 6.938893903907228e-18,
+  "runs": 100,
+  "kind": "below",
+  "margin": 1.0,
+  "met_after_holm": true
+ },
+ {
+  "contrast": "P6 network / linear correction, equations wrong",
+  "df": 102.10922598485278,
+  "ratio": 0.9745416180140738,
+  "interval95": [
+   0.9536518023877772,
+   0.9976598773204619
+  ],
+  "test": "equivalent within 0.05",
+  "p": 0.013401635666897534,
+  "se_runs": 0.010213791588941132,
+  "se_seeds": 0.004285907267849369,
+  "runs": 100,
+  "kind": "within",
+  "margin": 0.05,
+  "met_after_holm": true
+ }
+]

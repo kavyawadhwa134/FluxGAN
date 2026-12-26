@@ -1,0 +1,540 @@
+codex filter   passed future-input check, 20 s RMSE 0.074 power percentage points
+window fit     passed future-input check, 20 s RMSE 0.650 power percentage points
+trend          passed future-input check, 20 s RMSE 0.217 rod percentage points
+estimating     passed future-input check, 20 s RMSE 0.061 power percentage points
+poison             power 89.9-105.4
+outside            power 86.9-108.8
+conductance only   power 89.9-105.4
+('mlp', 1, 'structural', 64, 2, 0, 0.002, 0.001, 256, 30, 0.12315518947829336, 10)
+('mlp', 1, 'varied', 64, 2, 0, 0.002, 0.001, 256, 37, 0.11548615331460456, 10)
+('mlp', 0, 'structural', 32, 2, 0, 0.002, 0.001, 256, 49, 0.12548192900024158, 10)
+('mlp', 0, 'varied', 32, 2, 0, 0.002, 0.001, 256, 49, 0.11756334301067897, 13)
+('mlp', 6, 'varied', 64, 2, 0.1, 0.002, 0.01, 256, 61, 0.11532642362525347, 15)
+('mlp', 4, 'varied', 64, 3, 0, 0.001, 0.01, 256, 49, 0.11738380951043059, 18)
+('mlp', 3, 'structural', 128, 3, 0, 0.001, 0.01, 256, 41, 0.12176662410330043, 18)
+('mlp', 6, 'structural', 64, 2, 0.1, 0.002, 0.01, 256, 51, 0.12200100523361489, 18)
+('mlp', 4, 'structural', 64, 3, 0, 0.001, 0.01, 256, 49, 0.12458281837500536, 18)
+('mlp', 7, 'structural', 64, 2, 0, 0.0005, 0.01, 128, 49, 0.12275327179126884, 20)
+('mlp', 2, 'structural', 128, 2, 0, 0.001, 0.001, 256, 47, 0.12185921487182606, 20)
+('mlp', 2, 'varied', 128, 2, 0, 0.001, 0.001, 256, 47, 0.11535471736146026, 20)
+('mlp', 7, 'varied', 64, 2, 0, 0.0005, 0.01, 128, 67, 0.11621339977528203, 23)
+('mlp', 3, 'varied', 128, 3, 0, 0.001, 0.01, 256, 61, 0.11562302065460998, 29)
+('mlp', 5, 'varied', 128, 2, 0.1, 0.001, 0.001, 256, 61, 0.1172186755009303, 31)
+('mlp', 5, 'structural', 128, 2, 0.1, 0.001, 0.001, 256, 67, 0.12311117733729073, 34)
+('mlp', 8, 'varied', 256, 2, 0.1, 0.0005, 0.01, 256, 58, 0.12157407034036462, 58)
+('mlp', 8, 'structural', 256, 2, 0.1, 0.0005, 0.01, 256, 67, 0.1203273592639487, 66)
+('lstm', 5, 'structural', 32, 2, 0, 0.003, 0.001, 256, 24, 0.12899978589843247, 72)
+('lstm', 5, 'varied', 32, 2, 0, 0.003, 0.001, 256, 91, 0.10741855893362563, 139)
+('lstm', 0, 'structural', 48, 2, 0, 0.002, 0.001, 256, 64, 0.11329600178106754, 167)
+('lstm', 3, 'varied', 64, 2, 0, 0.004, 0.01, 256, 60, 0.10639532895572879, 204)
+('lstm', 3, 'structural', 64, 2, 0, 0.004, 0.01, 256, 65, 0.11357508289135841, 219)
+('lstm', 8, 'structural', 64, 2, 0, 0.001, 0.001, 128, 65, 0.11560293727256243, 229)
+('lstm', 0, 'varied', 48, 2, 0, 0.002, 0.001, 256, 104, 0.10574486173456656, 263)
+('lstm', 4, 'varied', 96, 2, 0.1, 0.002, 0.01, 256, 39, 0.11773830223661076, 268)
+('lstm', 7, 'structural', 64, 3, 0, 0.002, 0.01, 256, 104, 0.11608941138676611, 332)
+('lstm', 2, 'structural', 96, 1, 0, 0.003, 0.001, 256, 65, 0.11232042638991312, 363)
+('lstm', 8, 'varied', 64, 2, 0, 0.001, 0.001, 128, 114, 0.10673674846004555, 357)
+('lstm', 7, 'varied', 64, 3, 0, 0.002, 0.01, 256, 104, 0.10929475122688918, 368)
+('lstm', 4, 'structural', 96, 2, 0.1, 0.002, 0.01, 256, 66, 0.12501117009592488, 377)
+('lstm', 2, 'varied', 96, 1, 0, 0.003, 0.001, 256, 74, 0.10578024694929966, 418)
+('lstm', 1, 'structural', 96, 2, 0, 0.002, 0.001, 256, 74, 0.12060136756180798, 442)
+('lstm', 1, 'varied', 96, 2, 0, 0.002, 0.001, 256, 83, 0.10634083464237132, 477)
+('lstm', 6, 'structural', 128, 2, 0, 0.001, 0.001, 256, 72, 0.11929616444910916, 614)
+('lstm', 6, 'varied', 128, 2, 0, 0.001, 0.001, 256, 95, 0.10567124027811012, 740)
+Sat Dec 26 06:04:17 UTC 2026
+Stage 6 learn
+ridge_varied_known_160_1
+ridge_varied_unknown_160_1
+mlp_varied_unknown_160_2
+mlp_varied_unknown_160_1
+mlp_varied_unknown_160_3
+ridge_structural_known_160_1
+mlp_varied_known_160_3
+mlp_varied_known_160_2
+ridge_structural_unknown_160_1
+mlp_varied_known_160_1
+mlp_varied_rod_160_2
+mlp_varied_rod_160_1
+lstm_varied_unknown_40_1
+mlp_varied_rod_160_4
+mlp_varied_rod_160_3
+mlp_varied_rod_160_5
+mlp_structural_unknown_160_3
+mlp_structural_unknown_160_1
+mlp_structural_known_160_3
+mlp_structural_unknown_160_2
+ridge_varied_known_40_1
+mlp_varied_known_40_1
+ridge_varied_unknown_40_1
+lstm_structural_unknown_40_1
+mlp_varied_unknown_40_1
+ridge_structural_known_40_1
+mlp_structural_known_40_1
+mlp_structural_rod_160_3
+ridge_structural_unknown_40_1
+mlp_structural_known_160_1
+mlp_structural_unknown_40_1
+mlp_structural_rod_160_4
+lstm_structural_known_40_1
+mlp_structural_rod_160_2
+mlp_structural_rod_160_1
+lstm_varied_known_40_1
+mlp_structural_known_160_2
+mlp_structural_rod_160_5
+lstm_structural_unknown_160_3
+lstm_structural_unknown_160_2
+lstm_structural_unknown_160_1
+lstm_structural_known_160_3
+lstm_structural_known_160_2
+lstm_structural_known_160_1
+lstm_varied_unknown_160_1
+lstm_varied_unknown_160_2
+lstm_varied_unknown_160_3
+lstm_varied_known_160_2
+lstm_varied_known_160_3
+lstm_varied_known_160_1
+Sat Dec 26 06:31:53 UTC 2026
+Stage 6 choose
+correction varied ('net', 0) 0.0943310285695037
+correction varied ('net', 1) 0.09435296719052703
+correction varied ('net', 4) 0.09427320670000446
+correction varied ('net', 6) 0.09432451644584902
+correction structural ('net', 1) 0.10610384815819444
+correction structural ('net', 0) 0.10574627729746028
+correction varied ('net', 7) 0.0942922568324023
+correction varied ('net', 2) 0.09429872843617647
+correction varied ('net', 5) 0.09428840165519872
+correction structural ('net', 4) 0.10552731522068834
+correction varied ('net', 3) 0.0942558120941535
+correction structural ('net', 6) 0.10543044672874533
+correction structural ('net', 2) 0.10544070734542126
+correction structural ('net', 5) 0.1054732466814288
+correction varied ('net', 8) 0.09426347614012577
+correction structural ('net', 7) 0.105888161983598
+correction structural ('net', 3) 0.10522377413114065
+correction structural ('net', 8) 0.10544276205329464
+{"varied": {"known": "lstm|0.0", "unknown": "lstm|0.0", "correction_config": 3}, "structural": {"known": "lstm|0.0", "unknown": "lstm|0.0", "correction_config": 3}}
+Sat Dec 26 06:41:48 UTC 2026
+Stage 6 seeds
+lstm_structural_unknown_160_5
+lstm_structural_known_160_10
+lstm_structural_unknown_160_6
+lstm_structural_unknown_160_4
+lstm_structural_known_160_7
+lstm_structural_known_160_8
+lstm_structural_known_160_4
+lstm_structural_known_160_5
+lstm_varied_unknown_160_7
+lstm_structural_known_160_6
+lstm_structural_known_160_9
+lstm_varied_unknown_160_9
+lstm_structural_unknown_160_7
+lstm_varied_unknown_160_5
+lstm_structural_unknown_160_9
+lstm_varied_unknown_160_6
+lstm_varied_unknown_160_8
+lstm_structural_unknown_160_8
+lstm_varied_unknown_160_10
+lstm_structural_unknown_160_10
+lstm_varied_unknown_160_4
+lstm_varied_known_160_6
+lstm_varied_known_160_8
+lstm_varied_known_160_4
+lstm_varied_known_160_7
+lstm_varied_known_160_5
+lstm_varied_known_160_10
+lstm_varied_known_160_9
+correction varied ('net', 3) 0.09431768595170455
+correction varied ('net', 3) 0.09428704134492419
+correction varied ('net', 3) 0.09426272941661337
+correction varied ('net', 3) 0.0942560146935561
+correction varied ('net', 3) 0.0942421453173102
+correction varied ('net', 3) 0.0942271298073011
+correction varied ('net', 3) 0.09428142644719527
+correction structural ('net', 3) 0.10549161628672454
+correction varied ('net', 3) 0.09423715558345212
+correction structural ('net', 3) 0.10519726969184301
+correction structural ('net', 3) 0.10490787248762504
+correction structural ('net', 3) 0.10544104333538797
+correction structural ('net', 3) 0.10531996418180471
+correction varied ('net', 3) 0.0942371440063434
+correction structural ('net', 3) 0.10542240881492615
+correction structural ('net', 3) 0.10550074616793556
+correction structural ('net', 3) 0.10545848896827525
+correction structural ('net', 3) 0.10536123925694692
+Sat Dec 26 07:19:35 UTC 2026
+Stage 6 devcheck
+structural poor unknown sine
+varied poor unknown sine
+varied poor unknown ramp
+structural poor unknown load
+structural poor unknown ramp
+structural poor unknown noise
+structural poor exact ramp
+structural poor unknown step
+varied poor exact ramp
+varied poor unknown step
+varied poor unknown noise
+varied poor unknown load
+structural poor exact step
+varied poor exact step
+varied clean exact load
+varied clean exact step
+varied poor exact noise
+structural poor exact load
+varied clean exact sine
+structural clean exact sine
+varied poor exact sine
+structural poor exact sine
+structural poor exact noise
+varied poor exact load
+structural clean exact step
+structural clean exact load
+structural poor imperfect load
+varied poor imperfect sine
+structural poor imperfect step
+varied poor imperfect step
+varied poor imperfect load
+structural poor imperfect sine
+conductance only poor exact step
+delay only poor exact sine
+delay only poor exact step
+conductance only poor exact sine
+curvature only poor exact load
+curvature only poor exact sine
+outside poor exact step
+outside poor exact load
+delay only poor exact load
+conductance only poor exact load
+curvature only poor exact step
+poison poor exact sine
+poison poor exact step
+outside poor exact sine
+poison poor exact load
+P1 same filter, known / unknown rod               0.100 [0.095, 0.106]  upper limit below 0.5        p=3.3e-78 MET
+P2 filter / best learned, equations right         0.677 [0.647, 0.706]  upper limit below 0.9        p=1.6e-22 MET
+P3 filter / best learned, equations wrong         1.077 [1.044, 1.109]  upper limit below 0.95       p=1 not met
+P4 network correction / none, equations right     1.008 [1.004, 1.014]  equivalent within 0.05       p=3.5e-28 MET
+P5 linear correction / none, equations wrong      0.944 [0.936, 0.953]  upper limit below 1.0        p=6.1e-22 MET
+P6 network / linear correction, equations wrong   0.975 [0.954, 0.998]  equivalent within 0.05       p=0.013 MET
+
+varied plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.082
+   filter, priors x0.5                       developed on varied     0.082
+   filter, priors x2.0                       developed on varied     0.082
+   filter + linear correction                developed on varied     0.083
+   filter + network correction               developed on varied     0.083
+   filter: estimating                        developed on varied     0.087
+   average of filter and best learned        developed on varied     0.091
+   filter: estimating+conductance            developed on varied     0.120
+   best learned                              developed on varied     0.122
+   lstm (all)                                developed on varied     0.123
+   mlp (all)                                 developed on varied     0.144
+   window fit                                developed on varied     0.165
+   ridge (all)                               developed on varied     0.182
+   filter: offset                            developed on varied     0.203
+
+varied plants, poor telemetry, rod unknown: pooled RMSE at +20 s (pp)
+   filter + learned rod                      developed on varied     0.825
+   filter with validation-chosen unknown pathdeveloped on varied     0.825
+   best without the rod plan                 developed on varied     0.871
+   filter + held                             developed on varied     1.062
+   filter + trend                            developed on varied     1.490
+
+structural plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.143
+   filter + network correction               developed on structural 0.149
+   best learned                              developed on structural 0.150
+   lstm (all)                                developed on structural 0.151
+   filter + linear correction                developed on structural 0.153
+   filter                                    developed on structural 0.162
+   filter, priors x0.5                       developed on structural 0.162
+   filter, priors x2.0                       developed on structural 0.162
+   filter: estimating                        developed on structural 0.167
+   filter: estimating+conductance            developed on structural 0.174
+   mlp (all)                                 developed on structural 0.174
+   ridge (all)                               developed on structural 0.217
+   filter: offset                            developed on structural 0.243
+   window fit                                developed on structural 0.579
+
+structural plants, poor telemetry, rod unknown: pooled RMSE at +20 s (pp)
+   filter + learned rod                      developed on structural 0.884
+   filter with validation-chosen unknown pathdeveloped on structural 0.884
+   best without the rod plan                 developed on structural 0.905
+   filter + held                             developed on structural 1.119
+   filter + trend                            developed on structural 1.559
+
+varied plants, clean telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter + linear correction                developed on varied     0.077
+   filter                                    developed on varied     0.077
+   filter, priors x0.5                       developed on varied     0.077
+   filter, priors x2.0                       developed on varied     0.077
+   filter + network correction               developed on varied     0.078
+   filter: estimating                        developed on varied     0.082
+   average of filter and best learned        developed on varied     0.084
+   best learned                              developed on varied     0.111
+   lstm (all)                                developed on varied     0.112
+   filter: estimating+conductance            developed on varied     0.113
+   mlp (all)                                 developed on varied     0.117
+   window fit                                developed on varied     0.161
+   ridge (all)                               developed on varied     0.163
+   filter: offset                            developed on varied     0.194
+
+structural plants, clean telemetry, rod exact: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.135
+   best learned                              developed on structural 0.137
+   filter + network correction               developed on structural 0.138
+   lstm (all)                                developed on structural 0.139
+   filter + linear correction                developed on structural 0.146
+   mlp (all)                                 developed on structural 0.149
+   filter                                    developed on structural 0.155
+   filter, priors x0.5                       developed on structural 0.155
+   filter, priors x2.0                       developed on structural 0.155
+   filter: estimating                        developed on structural 0.161
+   filter: estimating+conductance            developed on structural 0.168
+   ridge (all)                               developed on structural 0.194
+   filter: offset                            developed on structural 0.230
+   window fit                                developed on structural 0.535
+
+varied plants, poor telemetry, rod imperfect: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.242
+   filter, priors x0.5                       developed on varied     0.242
+   filter, priors x2.0                       developed on varied     0.242
+   filter + network correction               developed on varied     0.242
+   filter + linear correction                developed on varied     0.242
+   filter: estimating                        developed on varied     0.244
+   average of filter and best learned        developed on varied     0.244
+   best learned                              developed on varied     0.256
+   lstm (all)                                developed on varied     0.256
+   filter: estimating+conductance            developed on varied     0.259
+   mlp (all)                                 developed on varied     0.261
+   window fit                                developed on varied     0.279
+   ridge (all)                               developed on varied     0.293
+   filter: offset                            developed on varied     0.308
+
+structural plants, poor telemetry, rod imperfect: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.271
+   best learned                              developed on structural 0.274
+   lstm (all)                                developed on structural 0.274
+   filter + network correction               developed on structural 0.276
+   filter + linear correction                developed on structural 0.279
+   mlp (all)                                 developed on structural 0.282
+   filter                                    developed on structural 0.283
+   filter, priors x0.5                       developed on structural 0.283
+   filter, priors x2.0                       developed on structural 0.283
+   filter: estimating                        developed on structural 0.288
+   filter: estimating+conductance            developed on structural 0.290
+   ridge (all)                               developed on structural 0.316
+   filter: offset                            developed on structural 0.336
+   window fit                                developed on structural 0.665
+
+conductance only plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   average of filter and best learned        developed on structural 0.119
+   filter + network correction               developed on structural 0.132
+   filter                                    developed on structural 0.134
+   filter, priors x0.5                       developed on structural 0.134
+   filter, priors x2.0                       developed on structural 0.134
+   lstm (all)                                developed on structural 0.135
+   best learned                              developed on structural 0.135
+   filter + linear correction                developed on structural 0.135
+   filter: estimating                        developed on structural 0.141
+   filter: estimating+conductance            developed on structural 0.146
+   mlp (all)                                 developed on structural 0.152
+   filter: estimating+conductance            developed on varied     0.157
+   ridge (all)                               developed on structural 0.199
+   filter: offset                            developed on structural 0.216
+   filter: offset                            developed on varied     0.216
+   mlp (all)                                 developed on varied     0.539
+   best learned                              developed on varied     0.609
+   lstm (all)                                developed on varied     0.612
+   window fit                                developed on varied     0.618
+   window fit                                developed on structural 0.618
+   ridge (all)                               developed on varied     0.646
+   average of filter and best learned        developed on varied     1.737
+   filter + network correction               developed on varied     3.003
+   filter + linear correction                developed on varied     3.018
+   filter                                    developed on varied     3.044
+   filter, priors x0.5                       developed on varied     3.044
+   filter, priors x2.0                       developed on varied     3.044
+   filter: estimating                        developed on varied     3.142
+
+delay only plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.097
+   filter, priors x0.5                       developed on varied     0.097
+   filter, priors x2.0                       developed on varied     0.097
+   filter + linear correction                developed on varied     0.098
+   filter + network correction               developed on varied     0.098
+   filter: estimating                        developed on varied     0.101
+   average of filter and best learned        developed on varied     0.108
+   average of filter and best learned        developed on structural 0.121
+   filter + network correction               developed on structural 0.126
+   filter + linear correction                developed on structural 0.127
+   best learned                              developed on structural 0.131
+   lstm (all)                                developed on structural 0.132
+   best learned                              developed on varied     0.137
+   filter                                    developed on structural 0.137
+   filter, priors x0.5                       developed on structural 0.137
+   filter, priors x2.0                       developed on structural 0.137
+   filter: estimating+conductance            developed on varied     0.137
+   lstm (all)                                developed on varied     0.139
+   filter: estimating                        developed on structural 0.140
+   filter: estimating+conductance            developed on structural 0.142
+   mlp (all)                                 developed on varied     0.151
+   mlp (all)                                 developed on structural 0.151
+   window fit                                developed on varied     0.179
+   window fit                                developed on structural 0.179
+   ridge (all)                               developed on structural 0.195
+   ridge (all)                               developed on varied     0.199
+   filter: offset                            developed on varied     0.226
+   filter: offset                            developed on structural 0.226
+
+curvature only plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter                                    developed on varied     0.111
+   filter, priors x0.5                       developed on varied     0.111
+   filter, priors x2.0                       developed on varied     0.111
+   filter + linear correction                developed on varied     0.112
+   filter + network correction               developed on varied     0.112
+   average of filter and best learned        developed on varied     0.113
+   filter: estimating                        developed on varied     0.115
+   average of filter and best learned        developed on structural 0.133
+   best learned                              developed on varied     0.140
+   lstm (all)                                developed on varied     0.141
+   filter + network correction               developed on structural 0.143
+   filter                                    developed on structural 0.144
+   filter, priors x0.5                       developed on structural 0.144
+   filter, priors x2.0                       developed on structural 0.144
+   filter: estimating                        developed on structural 0.145
+   filter: estimating+conductance            developed on varied     0.146
+   filter + linear correction                developed on structural 0.147
+   lstm (all)                                developed on structural 0.147
+   best learned                              developed on structural 0.147
+   filter: estimating+conductance            developed on structural 0.151
+   mlp (all)                                 developed on varied     0.154
+   mlp (all)                                 developed on structural 0.164
+   window fit                                developed on varied     0.193
+   window fit                                developed on structural 0.193
+   ridge (all)                               developed on varied     0.200
+   ridge (all)                               developed on structural 0.207
+   filter: offset                            developed on varied     0.224
+   filter: offset                            developed on structural 0.224
+
+poison plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   mlp (all)                                 developed on structural 0.328
+   filter + linear correction                developed on structural 0.328
+   best learned                              developed on structural 0.330
+   lstm (all)                                developed on structural 0.330
+   average of filter and best learned        developed on structural 0.330
+   ridge (all)                               developed on structural 0.335
+   filter: offset                            developed on structural 0.335
+   filter: offset                            developed on varied     0.335
+   filter: estimating+conductance            developed on structural 0.345
+   filter + network correction               developed on structural 0.346
+   filter: estimating+conductance            developed on varied     0.350
+   filter                                    developed on structural 0.357
+   filter, priors x0.5                       developed on structural 0.357
+   filter, priors x2.0                       developed on structural 0.357
+   filter: estimating                        developed on structural 0.446
+   window fit                                developed on varied     0.630
+   window fit                                developed on structural 0.630
+   mlp (all)                                 developed on varied     0.632
+   best learned                              developed on varied     0.671
+   lstm (all)                                developed on varied     0.672
+   ridge (all)                               developed on varied     0.699
+   average of filter and best learned        developed on varied     1.876
+   filter + network correction               developed on varied     3.173
+   filter + linear correction                developed on varied     3.187
+   filter                                    developed on varied     3.216
+   filter, priors x0.5                       developed on varied     3.216
+   filter, priors x2.0                       developed on varied     3.216
+   filter: estimating                        developed on varied     3.219
+
+outside plants, poor telemetry, rod exact: pooled RMSE at +20 s (pp)
+   filter + network correction               developed on structural 0.292
+   filter + linear correction                developed on structural 0.311
+   filter                                    developed on structural 0.318
+   filter, priors x0.5                       developed on structural 0.318
+   filter, priors x2.0                       developed on structural 0.318
+   average of filter and best learned        developed on structural 0.325
+   lstm (all)                                developed on structural 0.365
+   filter: estimating+conductance            developed on structural 0.367
+   mlp (all)                                 developed on structural 0.367
+   best learned                              developed on structural 0.373
+   filter: estimating                        developed on structural 0.469
+   ridge (all)                               developed on structural 0.604
+   mlp (all)                                 developed on varied     0.668
+   window fit                                developed on varied     0.679
+   window fit                                developed on structural 0.679
+   filter: offset                            developed on structural 0.724
+   filter: offset                            developed on varied     0.724
+   best learned                              developed on varied     0.724
+   lstm (all)                                developed on varied     0.726
+   ridge (all)                               developed on varied     0.855
+   filter: estimating+conductance            developed on varied     1.658
+   average of filter and best learned        developed on varied     1.683
+   filter + network correction               developed on varied     2.886
+   filter + linear correction                developed on varied     2.900
+   filter                                    developed on varied     2.925
+   filter, priors x0.5                       developed on varied     2.925
+   filter, priors x2.0                       developed on varied     2.925
+   filter: estimating                        developed on varied     3.157
+Sat Dec 26 07:21:59 UTC 2026
+Stage 6 power
+{
+ "runs_per_family": 400,
+ "by_contrast": {
+  "P1 same filter, known / unknown rod": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P2 filter / best learned, equations right": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P3 filter / best learned, equations wrong": {
+   "100": 5.028516861013736e-27,
+   "200": 1.0629808983067767e-44,
+   "400": 1.9931090411789123e-75,
+   "600": 3.5425131441682382e-102,
+   "800": 5.6740742658548196e-126,
+   "1200": 8.965045663944165e-167,
+   "development_point_meets_margin": false
+  },
+  "P4 network correction / none, equations right": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P5 linear correction / none, equations wrong": {
+   "100": 1.0,
+   "200": 1.0,
+   "400": 1.0,
+   "600": 1.0,
+   "800": 1.0,
+   "1200": 1.0,
+   "development_point_meets_margin": true
+  },
+  "P6 network / linear correction, equations wrong": {
+   "100": 0.46360674660562173,
+   "200": 0.7398908641123728,
+   "400": 0.923869921100612,
+   "600": 0.9693536135667971,
+   "800": 0.9844955848883372,
+   "1200": 0.9939435511260227,
+   "development_point_meets_margin": true
+  }
+ }
+}
