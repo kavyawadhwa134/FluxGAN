@@ -1,0 +1,249 @@
+{
+ "time": "2026-12-26 18:29:29 UTC",
+ "smoke": false,
+ "cells": {
+  "test": [
+   {
+    "case": "test_00",
+    "enrichment": 3.7644,
+    "pitch": 1.1599,
+    "fuel_radius": 0.4003,
+    "seed": 17130001,
+    "state": "1B"
+   },
+   {
+    "case": "test_01",
+    "enrichment": 4.9408,
+    "pitch": 1.3189,
+    "fuel_radius": 0.3833,
+    "seed": 17130002,
+    "state": "1B"
+   },
+   {
+    "case": "test_02",
+    "enrichment": 2.5118,
+    "pitch": 1.3111,
+    "fuel_radius": 0.413,
+    "seed": 17130003,
+    "state": "1B"
+   },
+   {
+    "case": "test_03",
+    "enrichment": 2.7489,
+    "pitch": 1.352,
+    "fuel_radius": 0.3658,
+    "seed": 17130004,
+    "state": "1B"
+   },
+   {
+    "case": "test_04",
+    "enrichment": 4.5144,
+    "pitch": 1.338,
+    "fuel_radius": 0.3942,
+    "seed": 17130005,
+    "state": "1B"
+   },
+   {
+    "case": "test_05",
+    "enrichment": 4.8009,
+    "pitch": 1.1758,
+    "fuel_radius": 0.4198,
+    "seed": 17130006,
+    "state": "1B"
+   },
+   {
+    "case": "test_06",
+    "enrichment": 3.8612,
+    "pitch": 1.3959,
+    "fuel_radius": 0.3616,
+    "seed": 17130007,
+    "state": "1B"
+   },
+   {
+    "case": "test_07",
+    "enrichment": 2.136,
+    "pitch": 1.371,
+    "fuel_radius": 0.3991,
+    "seed": 17130008,
+    "state": "1B"
+   },
+   {
+    "case": "test_08",
+    "enrichment": 4.6636,
+    "pitch": 1.1992,
+    "fuel_radius": 0.4074,
+    "seed": 17130009,
+    "state": "1B"
+   },
+   {
+    "case": "test_09",
+    "enrichment": 4.064,
+    "pitch": 1.2283,
+    "fuel_radius": 0.4324,
+    "seed": 17130010,
+    "state": "1B"
+   },
+   {
+    "case": "test_10",
+    "enrichment": 4.3205,
+    "pitch": 1.2818,
+    "fuel_radius": 0.4242,
+    "seed": 17130011,
+    "state": "1B"
+   },
+   {
+    "case": "test_11",
+    "enrichment": 2.2829,
+    "pitch": 1.238,
+    "fuel_radius": 0.4284,
+    "seed": 17130012,
+    "state": "1B"
+   },
+   {
+    "case": "test_12",
+    "enrichment": 3.0997,
+    "pitch": 1.1746,
+    "fuel_radius": 0.3696,
+    "seed": 17130013,
+    "state": "1B"
+   },
+   {
+    "case": "test_13",
+    "enrichment": 3.2852,
+    "pitch": 1.2529,
+    "fuel_radius": 0.3784,
+    "seed": 17130014,
+    "state": "1B"
+   },
+   {
+    "case": "test_14",
+    "enrichment": 3.5707,
+    "pitch": 1.3806,
+    "fuel_radius": 0.4375,
+    "seed": 17130015,
+    "state": "1B"
+   },
+   {
+    "case": "test_15",
+    "enrichment": 2.9366,
+    "pitch": 1.3304,
+    "fuel_radius": 0.3861,
+    "seed": 17130016,
+    "state": "1B"
+   },
+   {
+    "case": "test_16",
+    "enrichment": 2.4055,
+    "pitch": 1.2994,
+    "fuel_radius": 0.423,
+    "seed": 17130017,
+    "state": "1B"
+   },
+   {
+    "case": "test_17",
+    "enrichment": 2.8604,
+    "pitch": 1.2035,
+    "fuel_radius": 0.3906,
+    "seed": 17130018,
+    "state": "1B"
+   },
+   {
+    "case": "test_18",
+    "enrichment": 4.1105,
+    "pitch": 1.2203,
+    "fuel_radius": 0.3738,
+    "seed": 17130019,
+    "state": "1B"
+   },
+   {
+    "case": "test_19",
+    "enrichment": 3.482,
+    "pitch": 1.2714,
+    "fuel_radius": 0.4089,
+    "seed": 17130020,
+    "state": "1B"
+   }
+  ],
+  "vera": [
+   {
+    "case": "vera_1B",
+    "enrichment": 3.1,
+    "pitch": 1.26,
+    "fuel_radius": 0.4096,
+    "seed": 17140001,
+    "state": "1B"
+   },
+   {
+    "case": "vera_1A",
+    "enrichment": 3.1,
+    "pitch": 1.26,
+    "fuel_radius": 0.4096,
+    "seed": 17140002,
+    "state": "1A"
+   },
+   {
+    "case": "vera_1C",
+    "enrichment": 3.1,
+    "pitch": 1.26,
+    "fuel_radius": 0.4096,
+    "seed": 17140003,
+    "state": "1C"
+   },
+   {
+    "case": "vera_1D",
+    "enrichment": 3.1,
+    "pitch": 1.26,
+    "fuel_radius": 0.4096,
+    "seed": 17140004,
+    "state": "1D"
+   }
+  ]
+ },
+ "sha256": {
+  "studies/17_VERA_Pin/vera.py": "78b8d11aaa2bbaeb11fd67bbc2836d65046ccab93447944ef40b37fcee416523",
+  "studies/17_VERA_Pin/gen.py": "540aa2b36de1b5aaf54f4f4d772bc44faf08cbc8f056691c057e5e74f43a45bf",
+  "studies/17_VERA_Pin/ml.py": "0d7f7ba1db6e18c6712526afbde3fdb121a3932800a144717ad3eaa70df40670",
+  "studies/17_VERA_Pin/analyse.py": "9f5f14ff938d9af186b564bbd3cf3a3d280b452d6d297ce2ee414383ee2aeab7",
+  "studies/17_VERA_Pin/PROTOCOL.md": "7bf616f710d5fde060b86188e395d4d1a0b967ad9829b396f9d3c9399a582ee0",
+  "studies/17_VERA_Pin/development_sigma.npz": "68315659d87b8e1e42ec769a8e31fcf10f6c11267adbf12f3d34b32137c12310",
+  "nuclear_data/cross_sections.xml": "5a312eab353476c7cc1bc9a56087d58a5311ff2d5ad373d6c92e940fa1207352",
+  "studies/12_Structured_Tracks/kernel.py": "0bd2778ef4d56723f2b539b93247fa1a7dde0f0d1807f1c9edc977d96cd4cf6c",
+  "studies/12_Structured_Tracks/pin.py": "d19d3d0f0a32acd09b7dba1dbcb3939a150b4f490cf9a842aa319d68c1c5a4ff",
+  "studies/12_Structured_Tracks/datasets.py": "f744caa3a9b79540471bbdc4f73b280c8997eb4addbec3bd6c0166d2415ce2ab",
+  "studies/12_Structured_Tracks/transport.py": "819ebb9e582e322527ca20a37a3998f11bf0aea1cbaf1d9c062216d2cff7b7bc",
+  "studies/12_Structured_Tracks/fit_kernel.py": "88a5cb9a37be6d9dc54faa473fadf2acc1bf25af9aeebfd6e742a51406ca3855",
+  "studies/13_Table_Comparison/common.py": "081905dd685323acaba3f19b281827d9f1c894e2bf86f5bf5ed8fbef1c6c800e",
+  "studies/13_Table_Comparison/tables.py": "5febee5d34e09a5f6892afa5e4c4c936f8efe5a29a58649ca5811ad09067007b",
+  "studies/17_VERA_Pin/models/kernel_11.pt": "3deccb49c7da089106bd12c31e7a4d925a5ede2b021f6554ab7f39a889e43efd",
+  "studies/17_VERA_Pin/models/kernel_12.pt": "69b64f388e31c9b848d5f0990d964bff16f3e2e7a379100cf9155ba04d386223",
+  "studies/17_VERA_Pin/models/kernel_13.pt": "492cba40e749bce8090cce1ec325544ad1da4192349db1ec6a2f09ea88eff495",
+  "studies/17_VERA_Pin/data/train.json": "1945c81ae58633e52679b01576cfabba0cb2d721513e2c312d1a9ce510b422b1",
+  "studies/17_VERA_Pin/data/train_00/tracks.npz": "628be7583f94b302717a3754fed266779ca9a9a19490dc3e795fbff7d751db04",
+  "studies/17_VERA_Pin/data/train_01/tracks.npz": "7ee79520b263f7076d85c751bfb7ffe03f0b726a9327ad8b0a8e45faaf09aae3",
+  "studies/17_VERA_Pin/data/train_02/tracks.npz": "6bba2a089d02a765c7833873c10f714797f07fdf66873e33c5cda8a587036433",
+  "studies/17_VERA_Pin/data/train_03/tracks.npz": "3f476f0ee6133eef6423f215a5b39a335dc76dbce29a000ad2514922e804bcb4",
+  "studies/17_VERA_Pin/data/train_04/tracks.npz": "8b0c97fa5bf042d123e9ee7fc37ec278490c900437f0742c7b385c0eade44d5b",
+  "studies/17_VERA_Pin/data/train_05/tracks.npz": "99655a38796a2c67a552ad9f0ca3901c1e159d055815509f96528842c1d796f1",
+  "studies/17_VERA_Pin/data/train_06/tracks.npz": "d6408b1f1dbfa75e7d261b831e0a532d7e6ce4c3a0d4651b4575ff8b5a2c5069",
+  "studies/17_VERA_Pin/data/train_07/tracks.npz": "76bc50ef193e2fa5b2bbebd56a1dc17cdb1596ef359376257fb142fc49c43d70",
+  "studies/17_VERA_Pin/data/train_08/tracks.npz": "c8029a78039f8b3416b3974319d2c85b27802528d88d228067bd43430214c945",
+  "studies/17_VERA_Pin/data/train_09/tracks.npz": "924373dc12cce04decc1fb06d9a094647c908807e0e24e17b02a5bed82ff5e98",
+  "studies/17_VERA_Pin/data/train_10/tracks.npz": "fb05bdec6370cb90c3acd300cae0b0032a9ba4df60757840c745dc7518b06ed3",
+  "studies/17_VERA_Pin/data/train_11/tracks.npz": "e23b737b3c2cb06b6c7b87fe7431bfe70c0c167835a28a377e7827615083b8b6",
+  "studies/17_VERA_Pin/data/train_12/tracks.npz": "aac1f08ae49ce53f6a4b11002c1168a5825410c57f4669aa840cf6f99fc583a3",
+  "studies/17_VERA_Pin/data/train_13/tracks.npz": "53eddd5d04172d615a8c27dde256d1ba1728ce7a4ed4a47dbdf9be266ee1f94e",
+  "studies/17_VERA_Pin/data/train_14/tracks.npz": "972493c2e658d7a47b2de9333d51da7a836bbc1892d7437baea93871f83b28d9",
+  "studies/17_VERA_Pin/data/train_15/tracks.npz": "8a676b8a8d148f0c87c3a9f25f7cbde6d3c05eea8dc67e3b01622e376870806b",
+  "studies/17_VERA_Pin/data/train_16/tracks.npz": "0c7db202fc8b3a252d8d203f8008ec63b2f0fd0d90c2d33c000a7696978c09ff",
+  "studies/17_VERA_Pin/data/train_17/tracks.npz": "03f2352692aa28bdb316578945050dd270e90f37795d1c00702921fee7582b5f",
+  "studies/17_VERA_Pin/data/train_18/tracks.npz": "816fd8f6f211f20ea1e0352428a73a61130126687b230be043b4ae7795c5121b",
+  "studies/17_VERA_Pin/data/train_19/tracks.npz": "86e244269d514aa82b55614a868f22990c22685a0801c797f70981017d1d4b6d",
+  "studies/17_VERA_Pin/data/train_20/tracks.npz": "313a073a1ea941d493b579b5d086baff2ddf66ac668b727b5c22807b74ed777d",
+  "studies/17_VERA_Pin/data/train_21/tracks.npz": "a2fc6605c72a94fdaaa69f29be50409430f94204fed8c0a3e763f1f9fe9de2fc",
+  "studies/17_VERA_Pin/data/train_22/tracks.npz": "99aefab90e2909f98f049d7a2153ebda2d07c044c274902cc1ad8a3ab5dc5eb9",
+  "studies/17_VERA_Pin/data/train_23/tracks.npz": "af0058abceeac77fe1bfac476b2104c84de1eefc01054f9c6163579969fde8fd",
+  "studies/12_Structured_Tracks/results/kernel_11.pt": "b5297d00eac16dd019ad14ea4248336aaa77195786acdf021fffe1a1ead795b3",
+  "studies/12_Structured_Tracks/results/kernel_12.pt": "e5b518dcbbf2dc77a7803b0269467d12fc29833c09a912c1d3556a985b78d9c6",
+  "studies/12_Structured_Tracks/results/kernel_13.pt": "e062da4abc6ecd86b8f09237bd7e83cf88335798f4625ee769075f216a07b339"
+ }
+}
