@@ -1,0 +1,164 @@
+[
+  {
+    "material": "fuel",
+    "group": "thermal",
+    "model": "network",
+    "flights": 20181,
+    "observed_collisions": 7023,
+    "predicted_collisions": 7126.02403088234,
+    "predicted_over_observed": 1.0146695188498278
+  },
+  {
+    "material": "fuel",
+    "group": "thermal",
+    "model": "interpolated_table",
+    "flights": 20181,
+    "observed_collisions": 7023,
+    "predicted_collisions": 7149.273077164639,
+    "predicted_over_observed": 1.0179799340972004
+  },
+  {
+    "material": "fuel",
+    "group": "epithermal",
+    "model": "network",
+    "flights": 59643,
+    "observed_collisions": 17609,
+    "predicted_collisions": 17758.76550610526,
+    "predicted_over_observed": 1.0085050545803431
+  },
+  {
+    "material": "fuel",
+    "group": "epithermal",
+    "model": "interpolated_table",
+    "flights": 59643,
+    "observed_collisions": 17609,
+    "predicted_collisions": 17818.391286668753,
+    "predicted_over_observed": 1.0118911514946194
+  },
+  {
+    "material": "fuel",
+    "group": "fast",
+    "model": "network",
+    "flights": 65723,
+    "observed_collisions": 13382,
+    "predicted_collisions": 13308.471166534786,
+    "predicted_over_observed": 0.9945053928063657
+  },
+  {
+    "material": "fuel",
+    "group": "fast",
+    "model": "interpolated_table",
+    "flights": 65723,
+    "observed_collisions": 13382,
+    "predicted_collisions": 13317.140951134457,
+    "predicted_over_observed": 0.9951532619290433
+  },
+  {
+    "material": "cladding",
+    "group": "thermal",
+    "model": "network",
+    "flights": 33091,
+    "observed_collisions": 1105,
+    "predicted_collisions": 1091.6185148681961,
+    "predicted_over_observed": 0.98789005870425
+  },
+  {
+    "material": "cladding",
+    "group": "thermal",
+    "model": "interpolated_table",
+    "flights": 33091,
+    "observed_collisions": 1105,
+    "predicted_collisions": 1082.4818630805305,
+    "predicted_over_observed": 0.9796215955479914
+  },
+  {
+    "material": "cladding",
+    "group": "epithermal",
+    "model": "network",
+    "flights": 97468,
+    "observed_collisions": 3645,
+    "predicted_collisions": 3710.841415550547,
+    "predicted_over_observed": 1.0180634884912338
+  },
+  {
+    "material": "cladding",
+    "group": "epithermal",
+    "model": "interpolated_table",
+    "flights": 97468,
+    "observed_collisions": 3645,
+    "predicted_collisions": 3716.987682623423,
+    "predicted_over_observed": 1.01974970716692
+  },
+  {
+    "material": "cladding",
+    "group": "fast",
+    "model": "network",
+    "flights": 111520,
+    "observed_collisions": 3503,
+    "predicted_collisions": 3481.701491764898,
+    "predicted_over_observed": 0.9939199234270334
+  },
+  {
+    "material": "cladding",
+    "group": "fast",
+    "model": "interpolated_table",
+    "flights": 111520,
+    "observed_collisions": 3503,
+    "predicted_collisions": 3465.3761082763017,
+    "predicted_over_observed": 0.9892595227737088
+  },
+  {
+    "material": "water",
+    "group": "thermal",
+    "model": "network",
+    "flights": 91470,
+    "observed_collisions": 40975,
+    "predicted_collisions": 41115.70047901269,
+    "predicted_over_observed": 1.0034338127885951
+  },
+  {
+    "material": "water",
+    "group": "thermal",
+    "model": "interpolated_table",
+    "flights": 91470,
+    "observed_collisions": 40975,
+    "predicted_collisions": 41088.3004026345,
+    "predicted_over_observed": 1.0027651104974862
+  },
+  {
+    "material": "water",
+    "group": "epithermal",
+    "model": "network",
+    "flights": 196993,
+    "observed_collisions": 59243,
+    "predicted_collisions": 59613.192061761896,
+    "predicted_over_observed": 1.006248705530812
+  },
+  {
+    "material": "water",
+    "group": "epithermal",
+    "model": "interpolated_table",
+    "flights": 196993,
+    "observed_collisions": 59243,
+    "predicted_collisions": 59606.79447684884,
+    "predicted_over_observed": 1.0061407166559566
+  },
+  {
+    "material": "water",
+    "group": "fast",
+    "model": "network",
+    "flights": 172693,
+    "observed_collisions": 20714,
+    "predicted_collisions": 20711.72170349628,
+    "predicted_over_observed": 0.999890011755155
+  },
+  {
+    "material": "water",
+    "group": "fast",
+    "model": "interpolated_table",
+    "flights": 172693,
+    "observed_collisions": 20714,
+    "predicted_collisions": 20719.19897907797,
+    "predicted_over_observed": 1.00025098865878
+  }
+]

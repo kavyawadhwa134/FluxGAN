@@ -1,0 +1,182 @@
+[
+  {
+    "material": "fuel",
+    "group": "thermal",
+    "model": "network",
+    "collisions": 7023,
+    "observed_termination": 0.3919977217713228,
+    "generated_termination": 0.39769329346433147,
+    "log_energy_change_ks": 0.05150453158824279,
+    "scattering_cosine_ks": 0.012853433432435874
+  },
+  {
+    "material": "fuel",
+    "group": "thermal",
+    "model": "interpolated_table",
+    "collisions": 7023,
+    "observed_termination": 0.3919977217713228,
+    "generated_termination": 0.3928520575252741,
+    "log_energy_change_ks": 0.027527560404409665,
+    "scattering_cosine_ks": 0.01607488872582835
+  },
+  {
+    "material": "fuel",
+    "group": "epithermal",
+    "model": "network",
+    "collisions": 17609,
+    "observed_termination": 0.10693395422795161,
+    "generated_termination": 0.09960815492077915,
+    "log_energy_change_ks": 0.01801152205502199,
+    "scattering_cosine_ks": 0.009579445352657645
+  },
+  {
+    "material": "fuel",
+    "group": "epithermal",
+    "model": "interpolated_table",
+    "collisions": 17609,
+    "observed_termination": 0.10693395422795161,
+    "generated_termination": 0.10460559940939293,
+    "log_energy_change_ks": 0.009476916892595666,
+    "scattering_cosine_ks": 0.008148900946660431
+  },
+  {
+    "material": "fuel",
+    "group": "fast",
+    "model": "network",
+    "collisions": 13382,
+    "observed_termination": 0.022343446420564936,
+    "generated_termination": 0.02488417276939172,
+    "log_energy_change_ks": 0.01626139825730033,
+    "scattering_cosine_ks": 0.018103694863240705
+  },
+  {
+    "material": "fuel",
+    "group": "fast",
+    "model": "interpolated_table",
+    "collisions": 13382,
+    "observed_termination": 0.022343446420564936,
+    "generated_termination": 0.025183081751606634,
+    "log_energy_change_ks": 0.012027170806479526,
+    "scattering_cosine_ks": 0.016524435623405886
+  },
+  {
+    "material": "cladding",
+    "group": "thermal",
+    "model": "network",
+    "collisions": 1105,
+    "observed_termination": 0.011764705882352941,
+    "generated_termination": 0.01085972850678733,
+    "log_energy_change_ks": 0.05188026368264246,
+    "scattering_cosine_ks": 0.028669790106203647
+  },
+  {
+    "material": "cladding",
+    "group": "thermal",
+    "model": "interpolated_table",
+    "collisions": 1105,
+    "observed_termination": 0.011764705882352941,
+    "generated_termination": 0.013574660633484163,
+    "log_energy_change_ks": 0.027227207043720805,
+    "scattering_cosine_ks": 0.03189333602177639
+  },
+  {
+    "material": "cladding",
+    "group": "epithermal",
+    "model": "network",
+    "collisions": 3645,
+    "observed_termination": 0.006858710562414266,
+    "generated_termination": 0.015363511659807956,
+    "log_energy_change_ks": 0.02126887096699707,
+    "scattering_cosine_ks": 0.017753987398573604
+  },
+  {
+    "material": "cladding",
+    "group": "epithermal",
+    "model": "interpolated_table",
+    "collisions": 3645,
+    "observed_termination": 0.006858710562414266,
+    "generated_termination": 0.009327846364883402,
+    "log_energy_change_ks": 0.018198384004675706,
+    "scattering_cosine_ks": 0.018495282217778398
+  },
+  {
+    "material": "cladding",
+    "group": "fast",
+    "model": "network",
+    "collisions": 3503,
+    "observed_termination": 0.0017128175849272054,
+    "generated_termination": 0.004567513559805881,
+    "log_energy_change_ks": 0.024673367044340273,
+    "scattering_cosine_ks": 0.025924388137515388
+  },
+  {
+    "material": "cladding",
+    "group": "fast",
+    "model": "interpolated_table",
+    "collisions": 3503,
+    "observed_termination": 0.0017128175849272054,
+    "generated_termination": 0.003140165572366543,
+    "log_energy_change_ks": 0.016061058390418756,
+    "scattering_cosine_ks": 0.024850051475966473
+  },
+  {
+    "material": "water",
+    "group": "thermal",
+    "model": "network",
+    "collisions": 30000,
+    "observed_termination": 0.0167,
+    "generated_termination": 0.0148,
+    "log_energy_change_ks": 0.008398228491322768,
+    "scattering_cosine_ks": 0.005039498644827001
+  },
+  {
+    "material": "water",
+    "group": "thermal",
+    "model": "interpolated_table",
+    "collisions": 30000,
+    "observed_termination": 0.0167,
+    "generated_termination": 0.0175,
+    "log_energy_change_ks": 0.006168531007261502,
+    "scattering_cosine_ks": 0.009453320839702406
+  },
+  {
+    "material": "water",
+    "group": "epithermal",
+    "model": "network",
+    "collisions": 30000,
+    "observed_termination": 0.0012333333333333332,
+    "generated_termination": 0.0016666666666666668,
+    "log_energy_change_ks": 0.012089679664463171,
+    "scattering_cosine_ks": 0.014135909524919388
+  },
+  {
+    "material": "water",
+    "group": "epithermal",
+    "model": "interpolated_table",
+    "collisions": 30000,
+    "observed_termination": 0.0012333333333333332,
+    "generated_termination": 0.0016666666666666668,
+    "log_energy_change_ks": 0.0099395208458824,
+    "scattering_cosine_ks": 0.0072737166044019586
+  },
+  {
+    "material": "water",
+    "group": "fast",
+    "model": "network",
+    "collisions": 20714,
+    "observed_termination": 0.0005310418074732066,
+    "generated_termination": 0.0005310418074732066,
+    "log_energy_change_ks": 0.013234796889339706,
+    "scattering_cosine_ks": 0.007197024585808842
+  },
+  {
+    "material": "water",
+    "group": "fast",
+    "model": "interpolated_table",
+    "collisions": 20714,
+    "observed_termination": 0.0005310418074732066,
+    "generated_termination": 0.0004827652795210968,
+    "log_energy_change_ks": 0.004853484729680613,
+    "scattering_cosine_ks": 0.00670169162515627
+  }
+]
