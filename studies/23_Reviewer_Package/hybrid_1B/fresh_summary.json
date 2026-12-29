@@ -1,0 +1,85 @@
+{
+  "candidate": "termination+energy",
+  "cells": 12,
+  "scores": {
+    "network": {
+      "flux_mape": 2.0668321244215035,
+      "fuel_thermal_flux": 4.496394269852263,
+      "fuel_absorption": -1.0449680287133016,
+      "fission": 4.502335047569175,
+      "fuel_thermal_flux_mape": 4.496394269852263,
+      "fuel_absorption_mape": 1.0449680287133016,
+      "fission_mape": 4.502335047569175,
+      "worst_flux": 6.320382534524183,
+      "flux_mape_change": 0.0,
+      "paired_cell_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "cells_improved": 0,
+      "by_repeat_flux_mape": [
+        2.1286403041519013,
+        2.0050239446911062
+      ],
+      "counts": {
+        "fuel_survivors": 0,
+        "energy_fallback": 0,
+        "angle_fallback": 0
+      }
+    },
+    "termination+energy": {
+      "flux_mape": 0.8587234356693347,
+      "fuel_thermal_flux": -0.057309399130785664,
+      "fuel_absorption": -0.47340476803090875,
+      "fission": 0.5149793375367552,
+      "fuel_thermal_flux_mape": 0.8610825387247205,
+      "fuel_absorption_mape": 0.5810221859518904,
+      "fission_mape": 0.9161009015977065,
+      "worst_flux": 2.5440569180339767,
+      "flux_mape_change": -1.208108688752169,
+      "paired_cell_bootstrap_95": [
+        -1.457477359057312,
+        -0.8881251902149981
+      ],
+      "cells_improved": 11,
+      "by_repeat_flux_mape": [
+        0.851110453251664,
+        0.8663364180870056
+      ],
+      "counts": {
+        "fuel_survivors": 8225748,
+        "energy_fallback": 0,
+        "angle_fallback": 0
+      }
+    },
+    "interpolated_table": {
+      "flux_mape": 0.8729577886650208,
+      "fuel_thermal_flux": 1.19431750839208,
+      "fuel_absorption": -0.30554187945459427,
+      "fission": 1.5541607685038512,
+      "fuel_thermal_flux_mape": 1.6174289082501037,
+      "fuel_absorption_mape": 0.31409177942151406,
+      "fission_mape": 1.7140262111120228,
+      "worst_flux": 3.975055700514485,
+      "flux_mape_change": -1.193874335756483,
+      "paired_cell_bootstrap_95": [
+        -1.46920975403388,
+        -0.8847905960558977
+      ],
+      "cells_improved": 12,
+      "by_repeat_flux_mape": [
+        0.8604579564384284,
+        0.8854576208916131
+      ],
+      "counts": {
+        "fuel_survivors": 0,
+        "energy_fallback": 0,
+        "angle_fallback": 0
+      }
+    }
+  },
+  "python": "3.13.1",
+  "numpy": "2.2.0",
+  "torch": "2.12.1",
+  "openmc_reference": "OpenMC version 0.15.3\nCommit hash: 27e38e894697bb32a1dac7848d2618818b6b8daf\nCopyright (c) 2011-2025 MIT, UChicago Argonne LLC, and contributors\nMIT/X license at <https://docs.openmc.org/en/latest/license.html>\nBuild type:            Release\nCompiler ID:           Clang 19.1.7\nMPI enabled:           no\nParallel HDF5 enabled: no\nPNG support:           yes\nDAGMC support:         no\nlibMesh support:       no\nMCPL support:          no\nCoverage testing:      no\nProfiling flags:       no\nUWUW support:          no"
+}

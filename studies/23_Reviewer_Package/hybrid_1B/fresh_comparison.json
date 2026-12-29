@@ -1,0 +1,9 @@
+{
+  "hybrid_minus_interpolated_table_flux_mape_pp": -0.01423435299568617,
+  "paired_cell_bootstrap_95_pp": [
+    -0.2866289541582343,
+    0.26809591402064453
+  ],
+  "cells_with_lower_hybrid_error": 7,
+  "verified_rollouts": 72
+}

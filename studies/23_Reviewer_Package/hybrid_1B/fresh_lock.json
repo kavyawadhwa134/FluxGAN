@@ -1,0 +1,162 @@
+{
+  "candidate": "termination+energy",
+  "selection": "Lowest development flux MAPE across all six cells and two repeats; ties favor fewer substitutions, then lexicographic order.",
+  "original_lock": "55a6ef50fa6a1fae92ba5001bd0091a8df6b65deffcc18f135ba09944c1b3e03",
+  "reference_index": "5a312eab353476c7cc1bc9a56087d58a5311ff2d5ad373d6c92e940fa1207352",
+  "reference_index_matches_original": true,
+  "reference_data": {
+    "neutron/B10.h5": "dab256fa4794c8077ccca28a5f8e254d2ee99a1c0d95d11453cdc5b1cf01190e",
+    "neutron/B11.h5": "3e365572b89b55494c7671d89472c6daf8ff5ab67b57d1b75b5ff3233d7edb18",
+    "neutron/Cr50.h5": "6d61fc89964ff8f0aefe157fa7cac5a7c2083657b194a5bcea016f579d433a6a",
+    "neutron/Cr52.h5": "be679fbe9beb6d53232656d879a8072300866eb2c15998a303047d11cc29265f",
+    "neutron/Cr53.h5": "d4e0f7f390916afb9ff45ac3c69d00f26f0776252ef32c4c7c8c65c66d7eed87",
+    "neutron/Cr54.h5": "6927022411d6814b0dfb3408b297b31aa436ce5f5b915fd0aa9b0a448509c36b",
+    "neutron/Fe54.h5": "9342a61e06c94428ff860e9d3e35179575897da9036cbbbb9312f4224b879b65",
+    "neutron/Fe56.h5": "afda738f1ce679b7c528ecf12414c5a3dc3b34dd1e9f5db7f4573c89f3a40fd4",
+    "neutron/Fe57.h5": "db2c4825ba74f476c1a839e4c5df283f61fc56a8cf28ad157307111c02a90ddd",
+    "neutron/Fe58.h5": "c71d1d63304b50f5cf1400afc9eda5185596645d6e9d6d730f89da5a3f2419dd",
+    "neutron/H1.h5": "5252b5e931c7d5aa6bab34867e77b158b9d3dafbf99ecd5c6758379955eebe2b",
+    "neutron/He4.h5": "c9881783d3efbb2693a6ebe99f17d939c8a8f8184e4e79e884e7c1039a18ea52",
+    "neutron/Hf174.h5": "7bfab35ae90742731354f63aaefa9c1ef5a6fd3f98538961683013b13c67ff02",
+    "neutron/Hf176.h5": "63d30ae291401bb4dd1aceca1eb61c31ae2097fcf51385e913782de231b98af5",
+    "neutron/Hf177.h5": "a74fba3622623dc9764f399ed8ddc58b5f54788aeb75b023f84587ad2bf98086",
+    "neutron/Hf178.h5": "3006a94d83b5add5c6dab22cc9a3ce95fed4e6ddcc4d29349aa30cb07843976d",
+    "neutron/Hf179.h5": "cb6c641029232f4455ed8b1a5e5c41a302b48e83a6d1c51c771f17c18f2f3a63",
+    "neutron/Hf180.h5": "2eaef728e94dd3a6eefe6b1c6c86b0907f845ef2a6f80e53de95d90991edb214",
+    "neutron/O16.h5": "161ce942105208ed6a45ce4b94fc0eeb842aa1083193af3a3cd280d149d4159e",
+    "neutron/Sn112.h5": "c929c91ab963942be2737576613786b7213f5fb319fb0e15db7d9a318986d36c",
+    "neutron/Sn114.h5": "ea0157f4061e5786968fc59a2b615672ccbcf0ac36b94ebcf9434bc1745327de",
+    "neutron/Sn115.h5": "6a729437ce150fa39dea41515551c679288a30aa5ba2fe599ebcf684654fb7b8",
+    "neutron/Sn116.h5": "e6a5a0fe38dbc5a7c63c9b8a5276c16a1b66b1e06ebc04bb0a7393e83cf3eb12",
+    "neutron/Sn117.h5": "a0cbb2d1082a2118f18237059870f32300c1e9d064e9175ca4528f2db64a9639",
+    "neutron/Sn118.h5": "aedeaead699bce4e57424df913719abaafce630dce8c07e15077744a319e470e",
+    "neutron/Sn119.h5": "2dd3f042f7f61be852afc3f7801c3d88572000c39fe76baac680ab7e8235e876",
+    "neutron/Sn120.h5": "45b0fc588c0faa21af59987a023f84ca3072ac5b9c6bbac23f0b6397009bb912",
+    "neutron/Sn122.h5": "9a1447e17f7ff872af6beeabf4afd7cd16c6047f676219d84a6862884e63accb",
+    "neutron/Sn124.h5": "950b98dc97954d7653f55bab94093ecc432707bef8f27d59e9c4ea7fcad2453c",
+    "neutron/U234.h5": "b80f906730b537f1dcfbaf7cf6f16569a6e41bc2e1e3a2f0b3304e5fb26da21a",
+    "neutron/U235.h5": "5ac04ffb1f75bf6e854d8e05c0bd5141168b38b3f06c0121490a18e913ae9069",
+    "neutron/U236.h5": "8605941ed587daa13f8d7c32a679368b0da32acf046e9be9a0379c940a1b34d8",
+    "neutron/U238.h5": "1a2f9d80c3d2b9c003e9c6acb0abff6ddcd83cdb806054c976654a96e3d97313",
+    "neutron/Zr90.h5": "51d2fc25053d0cda9a772ea0c01cfdbff64d79c06182028a869ea6116c73e4f6",
+    "neutron/Zr91.h5": "39feb2f880393cbd4fde4b58f71ae2ac2b102fca97fc8c86d91c41ffe23d27e2",
+    "neutron/Zr92.h5": "2aff1e65c4c36a93ba39024918a431f886e975d52569c4f4edb642d579f7c382",
+    "neutron/Zr94.h5": "e9893b25f167aab06ac1140d632758e8fd3ec0c50b4513d23a77d830d3054542",
+    "neutron/Zr96.h5": "522daed595e62ef0b0b70fc8fadd6ef006710029e4e3cfd2d2bca5b9ca137a39",
+    "thermal/c_H_in_H2O.h5": "248f977348877692937aec26f11612d9693824ae30e0e9376471864aac6c5f63"
+  },
+  "openmc_executable": "5c53e2f7cd93d457bd58f27b7ca6b42bb1b6ee77997cfea694367bb86f88112e",
+  "surrogate_histories_per_repeat": 60000,
+  "reference_histories": 300000,
+  "repeats": 2,
+  "cases": [
+    {
+      "case": "fresh_00",
+      "enrichment": 4.0031,
+      "pitch": 1.3764,
+      "fuel_radius": 0.395,
+      "seed": 19110001,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_01",
+      "enrichment": 3.2309,
+      "pitch": 1.1613,
+      "fuel_radius": 0.4352,
+      "seed": 19110002,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_02",
+      "enrichment": 2.7867,
+      "pitch": 1.2945,
+      "fuel_radius": 0.4017,
+      "seed": 19110003,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_03",
+      "enrichment": 4.8422,
+      "pitch": 1.2659,
+      "fuel_radius": 0.4307,
+      "seed": 19110004,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_04",
+      "enrichment": 3.9583,
+      "pitch": 1.3886,
+      "fuel_radius": 0.4098,
+      "seed": 19110005,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_05",
+      "enrichment": 2.1766,
+      "pitch": 1.3453,
+      "fuel_radius": 0.3601,
+      "seed": 19110006,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_06",
+      "enrichment": 3.2529,
+      "pitch": 1.1845,
+      "fuel_radius": 0.4141,
+      "seed": 19110007,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_07",
+      "enrichment": 3.607,
+      "pitch": 1.3283,
+      "fuel_radius": 0.3879,
+      "seed": 19110008,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_08",
+      "enrichment": 2.5704,
+      "pitch": 1.2042,
+      "fuel_radius": 0.4212,
+      "seed": 19110009,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_09",
+      "enrichment": 2.2984,
+      "pitch": 1.2196,
+      "fuel_radius": 0.3825,
+      "seed": 19110010,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_10",
+      "enrichment": 4.2606,
+      "pitch": 1.2407,
+      "fuel_radius": 0.3704,
+      "seed": 19110011,
+      "state": "1B"
+    },
+    {
+      "case": "fresh_11",
+      "enrichment": 4.5551,
+      "pitch": 1.3011,
+      "fuel_radius": 0.3777,
+      "seed": 19110012,
+      "state": "1B"
+    }
+  ],
+  "arms": [
+    "network",
+    "termination+energy",
+    "interpolated_table"
+  ],
+  "code": {
+    "components.py": "e544224e904a05e041279f32bf56ae46781fbeacfcdafb39e73d005f93935513",
+    "protocol.py": "b866f9b32e932b6efa506df367e7e42180101163a5b68054242edeeafa3e66e1",
+    "evaluate.py": "431308b989a7c391201cbb13f94c362a6c25f83eec7527e4a4e6bc86fbdf3aaa",
+    "reference.py": "e3d5ee871e4bcfe7ad0306c49d10230e71974bac1933df9317c065f98c1412f0"
+  },
+  "development_summary": "790a6a49ddc8ee6fe35b5517cd59863201b6c0528f35452d31b2455f53f0e990"
+}

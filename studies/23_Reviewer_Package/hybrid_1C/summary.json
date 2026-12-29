@@ -1,0 +1,91 @@
+{
+  "cells": 12,
+  "models": {
+    "hybrid": {
+      "fuel_thermal_flux": {
+        "mean_absolute_percent": 1.5980029000353895,
+        "mean_signed_percent": 0.7079808489858874
+      },
+      "fuel_absorption": {
+        "mean_absolute_percent": 0.6837510598954607,
+        "mean_signed_percent": -0.5607680969974705
+      },
+      "fuel_fission": {
+        "mean_absolute_percent": 2.005133207525554,
+        "mean_signed_percent": 1.3609039276180548
+      },
+      "fuel_fission_three_nuclides": {
+        "mean_absolute_percent": 2.008144852525259,
+        "mean_signed_percent": 1.3643094797058861
+      },
+      "flux_mape": {
+        "mean_absolute_percent": 0.9435424143122634,
+        "mean_signed_percent": 0.9435424143122634
+      }
+    },
+    "interpolated_table": {
+      "fuel_thermal_flux": {
+        "mean_absolute_percent": 2.7047296086770145,
+        "mean_signed_percent": 2.0983009478056367
+      },
+      "fuel_absorption": {
+        "mean_absolute_percent": 0.4210686142056159,
+        "mean_signed_percent": -0.28177544169630575
+      },
+      "fuel_fission": {
+        "mean_absolute_percent": 3.0825281509309868,
+        "mean_signed_percent": 2.596282359449843
+      },
+      "fuel_fission_three_nuclides": {
+        "mean_absolute_percent": 3.085583779681914,
+        "mean_signed_percent": 2.5997357792682423
+      },
+      "flux_mape": {
+        "mean_absolute_percent": 1.137271384484989,
+        "mean_signed_percent": 1.137271384484989
+      }
+    }
+  },
+  "comparisons": {
+    "fuel_thermal_flux": {
+      "hybrid_minus_table_pp": -1.106726708641625,
+      "bootstrap_95_pp": [
+        -1.8397480552224847,
+        -0.32909524904031795
+      ],
+      "cells_favoring_hybrid": 9
+    },
+    "fuel_absorption": {
+      "hybrid_minus_table_pp": 0.26268244568984495,
+      "bootstrap_95_pp": [
+        0.1560315371222622,
+        0.3747372622295713
+      ],
+      "cells_favoring_hybrid": 1
+    },
+    "fuel_fission": {
+      "hybrid_minus_table_pp": -1.0773949434054335,
+      "bootstrap_95_pp": [
+        -1.7376013731386728,
+        -0.42360974269738144
+      ],
+      "cells_favoring_hybrid": 10
+    },
+    "fuel_fission_three_nuclides": {
+      "hybrid_minus_table_pp": -1.0774389271566551,
+      "bootstrap_95_pp": [
+        -1.7376776267347418,
+        -0.42362188868990197
+      ],
+      "cells_favoring_hybrid": 10
+    },
+    "flux_mape": {
+      "hybrid_minus_table_pp": -0.19372897017272586,
+      "bootstrap_95_pp": [
+        -0.4776054419334211,
+        0.11415313982919086
+      ],
+      "cells_favoring_hybrid": 8
+    }
+  }
+}

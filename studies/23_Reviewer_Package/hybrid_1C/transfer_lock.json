@@ -1,0 +1,131 @@
+{
+  "parent_lock": "18727ddceaf85cdbfc9f7e46510598170b43acbbe66c9daefc09f8bcc2137a79",
+  "source": "673ce46a909fc002c1b1104078be2aededa9cf1719490269fc651f78020ca5d3",
+  "candidate": "termination+energy",
+  "arms": [
+    "hybrid",
+    "interpolated_table"
+  ],
+  "cases": [
+    {
+      "case": "transfer_00",
+      "enrichment": 4.3303,
+      "pitch": 1.3248,
+      "fuel_radius": 0.4242,
+      "seed": 20310001,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_01",
+      "enrichment": 2.5701,
+      "pitch": 1.3703,
+      "fuel_radius": 0.4273,
+      "seed": 20310002,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_02",
+      "enrichment": 3.8379,
+      "pitch": 1.2095,
+      "fuel_radius": 0.4082,
+      "seed": 20310003,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_03",
+      "enrichment": 4.8975,
+      "pitch": 1.3154,
+      "fuel_radius": 0.4388,
+      "seed": 20310004,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_04",
+      "enrichment": 3.6182,
+      "pitch": 1.3537,
+      "fuel_radius": 0.3753,
+      "seed": 20310005,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_05",
+      "enrichment": 4.7058,
+      "pitch": 1.3935,
+      "fuel_radius": 0.3921,
+      "seed": 20310006,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_06",
+      "enrichment": 2.7786,
+      "pitch": 1.1802,
+      "fuel_radius": 0.4186,
+      "seed": 20310007,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_07",
+      "enrichment": 4.0336,
+      "pitch": 1.1559,
+      "fuel_radius": 0.4047,
+      "seed": 20310008,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_08",
+      "enrichment": 3.3244,
+      "pitch": 1.2344,
+      "fuel_radius": 0.3727,
+      "seed": 20310009,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_09",
+      "enrichment": 2.2908,
+      "pitch": 1.2804,
+      "fuel_radius": 0.3834,
+      "seed": 20310010,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_10",
+      "enrichment": 3.2046,
+      "pitch": 1.267,
+      "fuel_radius": 0.3628,
+      "seed": 20310011,
+      "state": "1C"
+    },
+    {
+      "case": "transfer_11",
+      "enrichment": 2.0483,
+      "pitch": 1.2181,
+      "fuel_radius": 0.3963,
+      "seed": 20310012,
+      "state": "1C"
+    }
+  ],
+  "fuel_K": 900,
+  "moderator_K": 600,
+  "fixed_source_batches": 20,
+  "openmc_histories": 300000,
+  "rollout_histories": 60000,
+  "rollout_repeats": 2,
+  "rollout_seed_base": 20320000,
+  "primary_endpoints": [
+    "fuel_thermal_flux",
+    "fuel_absorption",
+    "fuel_fission"
+  ],
+  "primary_metric": "Mean across cells of the absolute two-repeat mean relative error for each endpoint.",
+  "comparison": "Hybrid minus table, paired cell bootstrap. An interval entirely below zero favors the hybrid, entirely above zero favors the table, otherwise unresolved. Intervals are descriptive and unadjusted; no equivalence or overall pass claim.",
+  "secondary_endpoints": [
+    "three-group nine-bin flux MAPE",
+    "matched-isotope folded fission error"
+  ],
+  "reference_fission": "Direct integrated all-nuclide OpenMC fission tally; same three nuclides as the frozen 600 K fold also scored separately for the sensitivity check.",
+  "reference_io_repair": {
+    "previous_source": "9c74efff75b635ef79e64f6a41da25c407ac4ab6f6db2ff63d9b0ace3fd2ff25",
+    "time_utc": "2026-12-27T17:54:31.549829+00:00",
+    "change": "Point exported OpenMC FileSource at the fixed-source run directory. No statepoints or direct reference results existed for the fixed-source runs when repaired. The scientific design was unchanged."
+  }
+}
