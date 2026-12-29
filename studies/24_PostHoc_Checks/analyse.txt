@@ -1,0 +1,62 @@
+== pipeline check: rerun frozen ensemble minus saved tallies, largest relative flux difference (%)
+   vera 0.0
+   cold 1.122096
+== VERA pin (signed fuel absorption and fission)
+  frozen  flux 2.57  worst 6.61  fuelabs -1.29  fission 6.11  thfuel 6.61  lowflux 18.27  lowfis 1.56
+  water   flux 1.72  worst 2.84  fuelabs -1.72  fission 6.23  thfuel 2.84  lowflux 26.66  lowfis 2.61
+  seed11  flux 1.26  worst 2.03  fuelabs -0.72  fission 1.73  thfuel 1.42  lowflux 18.26  lowfis 1.59
+  seed12  flux 1.66  worst 2.74  fuelabs -0.81  fission 2.34  thfuel 2.74  lowflux 14.91  lowfis 1.29
+  seed13  flux 5.18  worst 14.71  fuelabs -2.11  fission 13.73  thfuel 14.71  lowflux 22.19  lowfis 1.84
+  fine    flux 2.55  worst 6.19  fuelabs -1.20  fission 5.01  thfuel 6.19  lowflux 2.45  lowfis 0.13
+== VERA 20 unseen cells (means; abs of signed fission)
+  table   flux 0.88 absorb 2.36 fission 2.01 fission_signed 1.82 thfuel 1.55 lowfis 0.33 pass 10/20
+  frozen  flux 2.15 absorb 4.30 fission 4.95 fission_signed 4.95 thfuel 4.92 lowfis 1.48 pass 2/20 | flux-table +1.27 [+0.89,+1.66] | absorb-table +1.94 [+1.34,+2.54] | fission-table +2.93 [+1.84,+4.03]
+  water   flux 1.70 absorb 5.38 fission 5.33 fission_signed 5.33 thfuel 1.76 lowfis 2.55 pass 1/20 | flux-table +0.82 [+0.53,+1.10] | absorb-table +3.02 [+2.49,+3.55] | fission-table +3.32 [+2.13,+4.51]
+  seed11  flux 1.50 absorb 5.34 fission 2.49 fission_signed 1.76 thfuel 1.12 lowfis 1.54 pass 6/20 | flux-table +0.62 [+0.35,+0.89] | absorb-table +2.98 [+2.33,+3.63] | fission-table +0.48 [-0.12,+1.08]
+  seed12  flux 1.75 absorb 3.45 fission 3.15 fission_signed 2.46 thfuel 2.63 lowfis 1.23 pass 3/20 | flux-table +0.87 [+0.48,+1.26] | absorb-table +1.08 [+0.08,+2.08] | fission-table +1.13 [+0.36,+1.91]
+  seed13  flux 4.13 absorb 6.42 fission 10.85 fission_signed 10.85 thfuel 11.25 lowfis 1.66 pass 0/20 | flux-table +3.25 [+2.53,+3.98] | absorb-table +4.06 [+3.39,+4.73] | fission-table +8.83 [+6.75,+10.91]
+  fine    flux 2.14 absorb 4.51 fission 4.08 fission_signed 4.08 thfuel 4.79 lowfis 0.11 pass 3/20 | flux-table +1.26 [+0.90,+1.62] | absorb-table +2.15 [+1.65,+2.65] | fission-table +2.07 [+1.07,+3.06]
+== cold water (means over cells)
+  in_range table   flux 0.63 absorb 1.74 fission 1.37 fission_signed 0.67 lowflux 1.54 lowfis 0.23
+  in_range frozen  flux 0.73 absorb 1.44 fission 1.81 fission_signed 1.63 lowflux 7.61 lowfis 3.79
+  in_range seed11  flux 0.71 absorb 2.20 fission 1.96 fission_signed 1.86 lowflux 7.80 lowfis 3.84
+  in_range seed12  flux 1.07 absorb 1.99 fission 1.44 fission_signed 1.22 lowflux 7.70 lowfis 3.83
+  in_range seed13  flux 0.63 absorb 1.62 fission 1.95 fission_signed 1.77 lowflux 7.39 lowfis 3.69
+  in_range fine    flux 0.76 absorb 1.41 fission 1.06 fission_signed -0.93 lowflux 1.26 lowfis 0.26
+  shifted  table   flux 0.58 absorb 2.82 fission 1.46 fission_signed 0.96 lowflux 1.50 lowfis 0.34
+  shifted  frozen  flux 0.51 absorb 1.49 fission 3.37 fission_signed 3.37 lowflux 7.82 lowfis 5.76
+  shifted  seed11  flux 0.50 absorb 2.70 fission 2.86 fission_signed 2.86 lowflux 8.00 lowfis 5.85
+  shifted  seed12  flux 0.89 absorb 1.75 fission 3.92 fission_signed 3.92 lowflux 7.89 lowfis 5.80
+  shifted  seed13  flux 0.55 absorb 1.99 fission 3.40 fission_signed 3.40 lowflux 7.68 lowfis 5.67
+  shifted  fine    flux 0.51 absorb 1.56 fission 0.77 fission_signed -0.01 lowflux 1.30 lowfis 0.41
+== paired cold-water differences, network arm minus interpolated table, 98.33% t interval (post hoc)
+  in_range frozen  flux     +0.10 [-0.04, +0.25]
+  in_range frozen  absorb   -0.31 [-0.76, +0.15]
+  in_range frozen  fission  +0.44 [-0.20, +1.08]
+  in_range seed11  flux     +0.07 [-0.06, +0.21]
+  in_range seed11  absorb   +0.45 [-0.10, +1.01]
+  in_range seed11  fission  +0.59 [-0.09, +1.26]
+  in_range seed12  flux     +0.44 [+0.25, +0.62]
+  in_range seed12  absorb   +0.25 [-0.24, +0.75]
+  in_range seed12  fission  +0.07 [-0.56, +0.69]
+  in_range seed13  flux     -0.00 [-0.14, +0.14]
+  in_range seed13  absorb   -0.12 [-0.61, +0.37]
+  in_range seed13  fission  +0.58 [-0.14, +1.30]
+  in_range fine    flux     +0.13 [-0.03, +0.29]
+  in_range fine    absorb   -0.33 [-0.70, +0.04]
+  in_range fine    fission  -0.31 [-0.72, +0.10]
+  shifted  frozen  flux     -0.07 [-0.18, +0.05]
+  shifted  frozen  absorb   -1.33 [-1.77, -0.89]
+  shifted  frozen  fission  +1.91 [+1.12, +2.69]
+  shifted  seed11  flux     -0.08 [-0.20, +0.04]
+  shifted  seed11  absorb   -0.12 [-0.74, +0.50]
+  shifted  seed11  fission  +1.40 [+0.68, +2.12]
+  shifted  seed12  flux     +0.31 [+0.20, +0.42]
+  shifted  seed12  absorb   -1.07 [-1.49, -0.65]
+  shifted  seed12  fission  +2.45 [+1.62, +3.28]
+  shifted  seed13  flux     -0.03 [-0.12, +0.05]
+  shifted  seed13  absorb   -0.83 [-1.43, -0.23]
+  shifted  seed13  fission  +1.94 [+1.03, +2.84]
+  shifted  fine    flux     -0.07 [-0.19, +0.05]
+  shifted  fine    absorb   -1.25 [-1.65, -0.86]
+  shifted  fine    fission  -0.69 [-1.00, -0.38]
